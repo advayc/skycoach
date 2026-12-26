@@ -25,13 +25,22 @@ function element() {
     hidden:false,dataset:{},style:{},children:[],width:540,height:960,
     classList:{add(){},remove(){},toggle(){},contains(){return false}},
     setAttribute(){},getAttribute(){},removeAttribute(){},addEventListener(){},removeEventListener(){},
-    append(){},replaceChildren(){},replaceWith(){},querySelector(){return element()},
+    append(...children){this.children.push(...children);this.firstElementChild=this.children[0]??null;this.lastElementChild=this.children.at(-1)??null},
+    replaceChildren(...children){this.children=children;this.firstElementChild=this.children[0]??null;this.lastElementChild=this.children.at(-1)??null},
+    replaceWith(){},querySelector(){return element()},
     getContext:()=>({drawImage(){}}),
     toBlob:done=>done(new Blob(['jpeg'])),
     load(){},click(){},
+    showModal(){this.open=true},close(){this.open=false},
   };
   e.firstElementChild=e.lastElementChild=e.parentElement=e;
   return e;
+}
+async function startMirror() {
+  byId('mirrorButton').onclick();
+  byId('menuBody').children.at(-1).children[0].onclick();
+  await window.receiveNative('connected');
+  await tick();
 }
 const nodes=new Map();
 const byId=id=>nodes.get(id)??nodes.set(id,element()).get(id);
@@ -46,6 +55,7 @@ movie.cancelVideoFrameCallback=()=>{};
 
 const decoders=[];
 const sent=[];
+const documentListeners={};
 globalThis.document={
   getElementById:byId,
   createElement:tag=>{
@@ -55,7 +65,7 @@ globalThis.document={
   },
   createElementNS:element,createTextNode:element,
   querySelector:s=>s==='dialog[open]'?null:element(),
-  querySelectorAll:()=>[],addEventListener(){},body:element(),
+  querySelectorAll:()=>[],addEventListener:(name,listener)=>{documentListeners[name]=listener},body:element(),
 };
 globalThis.window={
   webkit:{messageHandlers:{coach:{postMessage:m=>sent.push(m)}}},
@@ -73,6 +83,7 @@ globalThis.WebSocket=class {
   reply(row){this.onmessage({data:JSON.stringify(row)})}
 };
 globalThis.fetch=async()=>({ok:true,json:async()=>({cards:{},backend:'test'})});
+globalThis.createImageBitmap=async()=>({width:540,height:960,close(){}});
 
 const {Voice}=await import('../web/bridge.js');
 const {scanVideo}=await import('../web/scan.js');
@@ -191,4 +202,39 @@ test('Cancelling a scan closes its reader and ignores the late reply',async()=>{
   assert.equal(socket.closed,true);
   assert.equal(socket.out.length,frames);
   assert.equal(updates,0);
+});
+
+test('Hiding the page pauses recordings but not mirror coaching',async()=>{
+  await startMirror();
+  sent.length=0;
+  document.hidden=true;
+  documentListeners.visibilitychange();
+  assert.notEqual(sent.at(-1)?.command,'pause');
+  await importVideo();
+  await answer(blank(0));
+  byId('play').onclick();
+  settlePlay.resolve();
+  await tick();
+  documentListeners.visibilitychange();
+  assert.equal(sent.filter(m=>m.command==='pause').at(-1)?.value,true);
+  document.hidden=false;
+});
+
+test('Mirror staleness follows frame arrival and reconnect clears its timer',async()=>{
+  await startMirror();
+  let decoded;
+  const original=Uint8Array.fromBase64;
+  Uint8Array.fromBase64=value=>{decoded=value;return new Uint8Array([1,2,3])};
+  await window.receiveNative('frame','AQID');
+  assert.equal(decoded,'AQID');
+  await new Promise(resolve=>realTimeout(resolve,900));
+  assert.equal(view.shown,'Waiting for video');
+
+  await window.receiveNative('frame','AQID');
+  live.close();
+  await tick();
+  assert.equal(view.shown,'Reconnecting…');
+  await new Promise(resolve=>realTimeout(resolve,900));
+  assert.equal(view.shown,'Reconnecting…');
+  Uint8Array.fromBase64=original;
 });

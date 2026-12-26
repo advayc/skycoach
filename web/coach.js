@@ -294,22 +294,23 @@ function received(row,frame,ms) {
   }
   lastObservation=row.t;
   view.observe(row,frame,displayMarkers,true);
-  if(active.kind==='mirror'&&playing) {
-    clearTimeout(staleTimer);
-    staleTimer=setTimeout(()=>{
-      if(active?.kind!=='mirror'||!playing)return;
-      view.pending('Waiting for video','The mirrored window has stopped updating.');
-      voice.hush();
-    },850);
-  }
   if(playing&&isCoach()&&movie.playbackRate<=1.5)voice.consider(row);
 }
 function connected(ready) {
   status();
   if (!active||active.stored)return;
   if(!ready) {
+    clearTimeout(staleTimer);
     voice.hush();view.pending('Reconnecting…','Waiting for the local reader.');
   } else if(hasFrame&&!playing)draw(frameSource(),currentTime(),true);
+}
+function armMirrorStaleTimer() {
+  clearTimeout(staleTimer);
+  staleTimer=setTimeout(()=>{
+    if(active?.kind!=='mirror'||!playing)return;
+    view.pending('Waiting for video','The mirrored window has stopped updating.');
+    voice.hush();
+  },850);
 }
 function cancelWatch() {
   clearTimeout(timer);
@@ -438,12 +439,18 @@ window.receiveNative=async(event,value)=>{
     notify(value||'Window sharing ended.');
     return;
   }
-  if(event!=='frame'||active?.kind!=='mirror'||!playing||inDialog()||!isCoach())return;
+  if(event!=='frame'||active?.kind!=='mirror'||!playing)return;
+  armMirrorStaleTimer();
+  if(inDialog()||!isCoach())return;
   const id=sequence;
   try {
-    const raw=atob(value);
-    const bytes=new Uint8Array(raw.length);
-    for(let i=0;i<raw.length;i++)bytes[i]=raw.charCodeAt(i);
+    let bytes;
+    if(typeof Uint8Array.fromBase64==='function')bytes=Uint8Array.fromBase64(value);
+    else {
+      const raw=atob(value);
+      bytes=new Uint8Array(raw.length);
+      for(let i=0;i<raw.length;i++)bytes[i]=raw.charCodeAt(i);
+    }
     const blob=new Blob([bytes],{type:'image/jpeg'});
     const bitmap=await createImageBitmap(blob);
     if(id!==sequence||!playing||inDialog()){bitmap.close();return}
@@ -704,7 +711,7 @@ function bind() {
       $(e.key==='.'?'step':e.key==='ArrowLeft'?'back':'ahead').click();
     }
   });
-  document.addEventListener('visibilitychange',()=>{if(document.hidden)pause()});
+  document.addEventListener('visibilitychange',()=>{if(document.hidden&&active?.kind!=='mirror')pause()});
   document.addEventListener('dragover',e=>{
     if(!e.dataTransfer?.types.includes('Files'))return;
     e.preventDefault();document.body.classList.add('dropping');

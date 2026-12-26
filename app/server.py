@@ -1,6 +1,6 @@
 """Loopback-only web transport. Incoming frames are decoded in memory and discarded."""
 from __future__ import annotations
-import argparse,asyncio,contextlib,json,logging,os,socket,struct,sys
+import argparse,asyncio,contextlib,json,logging,os,signal,socket,struct,sys
 from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import urlparse
 
@@ -202,5 +202,8 @@ def main():
             task=asyncio.create_task(monitor())
             try:await server.serve(sockets=[sock])
             finally:task.cancel()
+        signal.signal(signal.SIGTERM,lambda *_:None)
         asyncio.run(run())
+        sys.stdout.flush();sys.stderr.flush()
+        os._exit(0)
 if __name__=='__main__':main()

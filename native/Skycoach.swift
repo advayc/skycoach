@@ -17,10 +17,11 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate, WKNa
     private var regularBehavior: NSWindow.CollectionBehavior = []
     private lazy var englishVoice = AVSpeechSynthesisVoice(language:"en-US")
     private let stoppedMessage = "Local analysis stopped. Reopen Skycoach to load the models again."
-    // The analyzer prints its URL before the models finish loading. The margin covers a slow first launch.
-    private let startupLimit: TimeInterval = 60
+    // The analyzer prints its URL before the models finish loading. Allow time for a first-launch Gatekeeper scan.
+    private let startupLimit: TimeInterval = 120
     private var startupTimeout: DispatchWorkItem?
     private var startupTimedOut = false
+    private var webContentTerminations: [Date] = []
     #if DIAGNOSTICS
     private let importTestDir: String? = {
         let env=ProcessInfo.processInfo.environment
@@ -255,6 +256,13 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate, WKNa
         #if DIAGNOSTICS
         finishImportTest(["ok":false,"stage":"webcontent","error":"The web content process terminated."])
         #endif
+        let now=Date()
+        webContentTerminations.removeAll{$0 < now.addingTimeInterval(-60)}
+        webContentTerminations.append(now)
+        guard webContentTerminations.count < 3 else {
+            fail("The coach page crashed repeatedly. Quit and reopen Skycoach to try again.")
+            return
+        }
         capture.stop()
         voice.stopSpeaking(at:.immediate)
         floatingCoach(false)
@@ -330,7 +338,12 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate, WKNa
         capture.stop()
         voice.stopSpeaking(at:.immediate)
         output.fileHandleForReading.readabilityHandler=nil
-        if service.isRunning {service.terminate()}
+        if service.isRunning {
+            service.terminate()
+            let deadline=Date().addingTimeInterval(1)
+            while service.isRunning && Date()<deadline {Thread.sleep(forTimeInterval:0.05)}
+            if service.isRunning {kill(service.processIdentifier,SIGKILL)}
+        }
     }
     #if DIAGNOSTICS
     /// Imports the public practice replay through the page's own file input, then checks live analysis.

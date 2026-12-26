@@ -1,8 +1,25 @@
 import AppKit
 import AVFoundation
 import CoreImage
+import CoreGraphics
 import ScreenCaptureKit
 import os
+
+private final class FrameGateRelease {
+    private let semaphore: DispatchSemaphore
+    private let lock = NSLock()
+    private var released = false
+
+    init(_ semaphore: DispatchSemaphore) { self.semaphore = semaphore }
+
+    func release() {
+        lock.lock()
+        defer { lock.unlock() }
+        guard !released else { return }
+        released = true
+        semaphore.signal()
+    }
+}
 
 /// Native single-window capture. Never lists all windows or uses Accessibility.
 final class Capture: NSObject, SCStreamOutput, SCStreamDelegate, SCContentSharingPickerObserver {
@@ -88,6 +105,7 @@ final class Capture: NSObject, SCStreamOutput, SCStreamDelegate, SCContentSharin
         config.width = max(2, Int(size.width * factor) / 2 * 2)
         config.height = max(2, Int(size.height * factor) / 2 * 2)
         config.pixelFormat = kCVPixelFormatType_32BGRA
+        config.colorSpaceName = CGColorSpace.sRGB
         config.minimumFrameInterval = CMTime(value: 1, timescale: 12)
         config.queueDepth = 3
         config.showsCursor = false
@@ -141,7 +159,7 @@ final class Capture: NSObject, SCStreamOutput, SCStreamDelegate, SCContentSharin
               let pixels = sampleBuffer.imageBuffer, frameGate.wait(timeout:.now()) == .success else { return }
         let started = DispatchTime.now().uptimeNanoseconds
         let image = CIImage(cvPixelBuffer:pixels)
-        guard let data = context.jpegRepresentation(of: image, colorSpace: CGColorSpaceCreateDeviceRGB(),
+        guard let data = context.jpegRepresentation(of: image, colorSpace: CGColorSpace(name: CGColorSpace.sRGB)!,
             options: [kCGImageDestinationLossyCompressionQuality as CIImageRepresentationOption: 0.92]) else {
             frameGate.signal()
             return
@@ -151,7 +169,9 @@ final class Capture: NSObject, SCStreamOutput, SCStreamDelegate, SCContentSharin
             guard self.enabled,stream === self.stream,
                   DispatchTime.now().uptimeNanoseconds - started < 240_000_000,
                   let send = self.send else { self.frameGate.signal();return }
-            send("frame",value,{ self.frameGate.signal() })
+            let release=FrameGateRelease(self.frameGate)
+            DispatchQueue.main.asyncAfter(deadline:.now()+1) { release.release() }
+            send("frame",value,{ release.release() })
         }
     }
 }
