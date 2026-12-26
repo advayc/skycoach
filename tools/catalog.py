@@ -17,6 +17,8 @@ def rows(name):return {k:r['columns'] for k,r in load(TABLES/(name+'.json'))['ro
 def slug(s):return s.lower().replace('.','').replace(' ','-')
 
 def catalog():
+    from tools.restore import fetch
+    fetch('api_cards.json')
     items=json.loads(re.sub(r',\s*([}\]])',r'\1',(CACHE/'api_cards.json').read_text()))["items"]
     names={i['id']:i['name'] for i in items}
     names.update({26000106:'Ronin',26000107:'Minion Giant',26000108:'Barbarian King',28000025:'Spirit Empress'})

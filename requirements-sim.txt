@@ -1,0 +1,9 @@
+# Headless simulator (CRForge + TowerBench) and policy export. macOS arm64, CPython 3.11.
+# Versions match the environment that produced the reports in reports/.
+-r requirements.txt
+torch==2.16.0
+onnx==1.24.0
+jpype1==1.8.1
+gymnasium==1.4.0
+pettingzoo==1.28.0
+matplotlib==3.11.2

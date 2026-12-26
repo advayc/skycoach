@@ -9,8 +9,8 @@ from dataclasses import dataclass
 from pathlib import Path
 import numpy as np
 from tools.catalog import CACHE,INSTALL,TABLES
-from app import ROOT
-from tools import visible_sim, advanced_sim
+from app import ROOT,MODEL,DATA
+from tools import visible_sim, advanced_sim, provenance
 from app.catalog import CARDS, DECKS, ROWS,FORMS
 from app.policy import Policy,initial,best_tile
 from crforge_env import VectorBattle,LadderConfig,SideSetup,ScriptedBot
@@ -163,6 +163,19 @@ def batch(v,st,matches,net,enemy,bot):
         if not active:return
     raise TimeoutError('An episode failed to terminate by tick 9000.')
 
+def record(args):
+    """Provenance for this process: settings, imported code, model/data files and simulator inputs."""
+    import crforge_env
+    settings={k:(str(v) if isinstance(v,Path) else v) for k,v in sorted(vars(args).items()) if k not in ('output','resume')}
+    inputs={'models/planc-action.onnx':MODEL/'planc-action.onnx','models/planc-place.onnx':MODEL/'planc-place.onnx',
+        'models/anticipation.onnx':MODEL/'anticipation.onnx','models/anticipation.json':MODEL/'anticipation.json',
+        **{'data/'+p.name:p for p in sorted(DATA.iterdir()) if p.is_file()},
+        'crforge/tables':TABLES,'crforge/install':INSTALL,'crforge/python':Path(crforge_env.__file__).parent,
+        'towerbench/planc':Path(pc.__file__).parent}
+    if 'kylmaro' in args.opponents:
+        inputs|={'.cache/kplan-action.onnx':ROOT/'.cache/kplan-action.onnx','.cache/kplan-place.onnx':ROOT/'.cache/kplan-place.onnx'}
+    return provenance.snapshot(settings,inputs,{'crforge':CACHE/'crforge','towerbench':CACHE/'towerbench-eval'})
+
 def run(args):
     start=time.perf_counter()
     games=list(slate(args))
@@ -170,6 +183,9 @@ def run(args):
     net=Policy(threads=args.threads)
     enemy=Policy(ROOT/'.cache/kplan',args.threads) if 'kylmaro' in args.opponents else None
     if total%args.batch:raise ValueError('Choose a batch size dividing the number of games.')
+    meta=record(args)
+    meta.update(games=total,complete=0,started=provenance.now())
+    base=0.
     results=[]
     if args.resume and args.output.is_file():
         previous=json.loads(args.output.read_text())
@@ -179,10 +195,22 @@ def run(args):
         stored=lambda r:tuple(r[k] for k in ('seed','seat','deck','other','level','opponent','mode'))
         if sorted(map(stored,results))!=sorted(map(batch_keys,games[:len(results)])):
             raise ValueError('Previous results use a different schedule.')
+        old_path=provenance.path_for(args.output)
+        if not old_path.is_file():
+            raise ValueError('The previous results have no provenance record. Start a new output file.')
+        old=json.loads(old_path.read_text())
+        changed=provenance.differences(old,meta)
+        if changed:
+            raise ValueError('Previous results came from different code, inputs or settings ('+'; '.join(changed)+'). Start a new output file.')
+        meta.update(started=old['started'],resumed=old.get('resumed',[])+[provenance.now()],code={**meta['code'],**old['code']})
+        base=old.get('seconds',0.)
         print('Resuming after',len(results), 'complete games',flush=True)
+    meta['complete']=len(results)
+    provenance.write(args.output,meta)
     with VectorBattle(args.batch,2,install=INSTALL,tables=TABLES,config=LadderConfig(decision_ticks=5,level=11,tower_level=11)) as v:
         st=load_static(v);bot=ScriptedBot().bind(v)
         print('Games',total,'engine',v.data_version,'draw',v.schema.winner_draw,flush=True)
+        meta['engine']=v.data_version
         for i in range(len(results),total,args.batch):
             for line in batch(v,st,games[i:i+args.batch],net,enemy,bot):
                 results.append(line)
@@ -190,6 +218,11 @@ def run(args):
                 tmp=Path(str(args.output)+'.tmp')
                 tmp.write_text(json.dumps(results,indent=1)+'\n')
                 tmp.replace(args.output)
+            meta.update(complete=len(results),seconds=round(base+time.perf_counter()-start,1))
+            provenance.write(args.output,meta)
+    for k,digest in provenance.code().items():meta['code'].setdefault(k,digest)
+    meta.update(finished=provenance.now(),seconds=round(base+time.perf_counter()-start,1))
+    provenance.write(args.output,meta)
 if __name__=='__main__':
     p=argparse.ArgumentParser()
     p.add_argument('--resume',action='store_true')

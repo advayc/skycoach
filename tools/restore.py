@@ -22,6 +22,7 @@ YOLO='https://huggingface.co/SudhishNeel/clash-royale-detector/resolve/5cebaf527
 PLAN='https://github.com/kylmaroclash/kylmaro-ai/releases/download/models/'
 GAME='https://huggingface.co/datasets/chrisrca/clash-royale-tv-replays/resolve/f3a750881e008e0daf237afd45736231b51a955a/'
 PHONE='https://huggingface.co/datasets/josefbednar/alphaclash-replays/resolve/cfcf165fa6fb0499aa75b49fc5936efec556ca61/'
+NAMES='https://huggingface.co/datasets/WYINGE/Clash-Royale-Cards-Data/resolve/d1bcae165dfb549dd58de2612ed8c15d73e3bae6/'
 FILES={
 'kata-frames.tar.gz':('https://codeload.github.com/wty-yy/Clash-Royale-Detection-Dataset/tar.gz/31b4151fedb1b914e99c3c122c16dca61cb2b905','5cd5af650643f4fddf0164d71906c3d7333828c8dfaad47194eeb00ac0db2862'),
 'y8.pt':(YOLO+'v8/best.pt','af0046fcd640965f0527e798615824928bf6e7360fe1d17b09e51b0492391cfa'),
@@ -31,6 +32,8 @@ FILES={
 'kplan.pt':(PLAN+'Kylmaro-PlanC-u280.pt','bae7ce0d1844835ef3d23a3d1c50fb1904f0fe83687a3a8293a01549ec49d676'),
 'tv-87.pq':(GAME+'arena_31/9c44ce10-9c78-4523-a704-70b088323bd7/frames.parquet','7d348d499477ebf657d66c860ac62b208e03cda99264652cef3049f08dd17d2c'),
 '790.mp4':(PHONE+'replays/shard-0001/20260731-073356_0100010101010101.mp4','1d34169c50090a64f18f227ff670e6da48261df41ecf08cb2f608cbdc663abcb'),
+# Card names and IDs for tools.catalog (CC BY-NC-SA 4.0, see licenses/).
+'api_cards.json':(NAMES+'clash_royale_cards_1.json','9204bce0db1e7b18a32b97bb1573c1ddce5d31dfd9ab8acb4df3a2a4eda80c4b'),
 }
 def sha(path):
     with path.open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
@@ -134,6 +137,11 @@ def main(args):
         for key in FILES:
             print(key,fetch(key).relative_to(ROOT))
         return
+    if args.sim_only:
+        policy('entityv2')
+        policy('u280')
+        print('Ready for simulation: models/planc-*.onnx and .cache/kplan-*.onnx.')
+        return
     policy('entityv2')
     detector('y8','field',True)
     if sys.platform=='darwin':
@@ -155,5 +163,6 @@ if __name__=='__main__':
     parser.add_argument('--rescan',action='store_true',help='Rebuild the example timelines with the installed reader')
     parser.add_argument('--adapt',action='store_true',help='Train and export the tuned field detector locally (additional ~1.45 GB download and 2,400 steps)')
     parser.add_argument('--simulator',action='store_true',help='Also restore the comparison policy for the simulator')
+    parser.add_argument('--sim-only',action='store_true',help='Restore only the coach and opponent policies the headless simulator needs')
     parser.add_argument('--verify-cache',action='store_true',help='Fetch and check all pinned third-party inputs without conversion')
     main(parser.parse_args())
