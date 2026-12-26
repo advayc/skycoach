@@ -1,6 +1,6 @@
 """Loopback-only web transport. Incoming frames are decoded in memory and discarded."""
 from __future__ import annotations
-import argparse,asyncio,contextlib,json,logging,os,signal,socket,struct,sys
+import argparse,asyncio,contextlib,json,logging,os,socket,struct,sys
 from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import urlparse
 
@@ -187,7 +187,7 @@ def main():
         url=f'http://127.0.0.1:{sock.getsockname()[1]}/'
         server=uvicorn.Server(uvicorn.Config(make_app(),host='127.0.0.1',port=0,loop='asyncio',http='h11',
             ws='websockets-sansio',ws_per_message_deflate=False,ws_max_size=MAX_IMAGE,access_log=False,
-            log_level='warning',timeout_graceful_shutdown=2,proxy_headers=False))
+            log_level='warning',timeout_graceful_shutdown=.5,proxy_headers=False))
         async def monitor():
             while not server.started:
                 await asyncio.sleep(.03)
@@ -202,8 +202,16 @@ def main():
             task=asyncio.create_task(monitor())
             try:await server.serve(sockets=[sock])
             finally:task.cancel()
-        signal.signal(signal.SIGTERM,lambda *_:None)
-        asyncio.run(run())
-        sys.stdout.flush();sys.stderr.flush()
-        os._exit(0)
+        # Model loading runs on a worker thread that interpreter shutdown would wait for. Exit directly.
+        code=0
+        try:asyncio.run(run())
+        except SystemExit as exc:code=exc.code if isinstance(exc.code,int) else 1
+        except KeyboardInterrupt:code=130
+        except BaseException:
+            LOG.exception('The analyzer stopped')
+            code=1
+        finally:
+            with contextlib.suppress(Exception):
+                sys.stdout.flush();sys.stderr.flush()
+            os._exit(code)
 if __name__=='__main__':main()

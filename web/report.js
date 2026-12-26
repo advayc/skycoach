@@ -81,7 +81,11 @@ function simulation(data,rows) {
   }
   const runs=Object.entries(data.provenance||{});
   if(runs.length){
-    const when=x=>new Date(x.finished.replace(/([+-]\d{2})(\d{2})$/,'$1:$2')).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});
+    // The local date of the run, independent of the viewer's time zone.
+    const when=x=>{
+      const m=typeof x.finished==='string'&&/^(\d{4})-(\d{2})-(\d{2})/.exec(x.finished);
+      return m?new Date(Date.UTC(+m[1],m[2]-1,+m[3])).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'}):'date unknown';
+    };
     sim.append(paragraph('Recorded runs: '+runs.map(([k,x])=>names[k]+' · '+x.games+' games · code '+x.commit+(x.dirty?' with local changes':'')+' · '+when(x)).join('; ')+'. Each report has a provenance file with the code, model and simulator digests.'));
   }
   const basic=trials(set,Object.keys(names));

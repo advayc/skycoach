@@ -17,7 +17,7 @@ let cache=[],active=null,sequence=0,playing=false,picker=false,scanner=null;
 let importId=0;
 let displayMarkers=!!restore('markers',false);
 let lastRequest=-10,lastObservation=-10,presented=-1,hasFrame=false,scrub=false,startPlayback=false;
-let lastMs=0,lastServer=0,late=0,timer,dragTimer,staleTimer,videoCallback;
+let lastMs=0,lastServer=0,late=0,timer,dragTimer,staleTimer,videoCallback,frameArrivals=0,frameDrawn=0;
 const MAX_AGE=540;
 const CACHE_START=498;
 const currentTime=()=>active?.kind==='mirror'?(performance.now()-active.started)/1000:(active?.kind==='image'?0:movie.currentTime||0);
@@ -307,7 +307,8 @@ function connected(ready) {
 function armMirrorStaleTimer() {
   clearTimeout(staleTimer);
   staleTimer=setTimeout(()=>{
-    if(active?.kind!=='mirror'||!playing)return;
+    // While the reader reconnects, keep saying so.
+    if(active?.kind!=='mirror'||!playing||!transport?.ready)return;
     view.pending('Waiting for video','The mirrored window has stopped updating.');
     voice.hush();
   },850);
@@ -321,6 +322,7 @@ function watch() {
   if(!playing||!active||active.kind==='image'||(active.kind==='mirror'&&native))return;
   const id=sequence;
   const onFrame=()=>{
+    if(active?.kind==='mirror')armMirrorStaleTimer();
     if(!playing||sequence!==id)return;
     if(!movie.seeking&&!scrub&&movie.readyState>=2)draw(movie,currentTime());
     watch();
@@ -442,7 +444,7 @@ window.receiveNative=async(event,value)=>{
   if(event!=='frame'||active?.kind!=='mirror'||!playing)return;
   armMirrorStaleTimer();
   if(inDialog()||!isCoach())return;
-  const id=sequence;
+  const id=sequence,arrival=++frameArrivals;
   try {
     let bytes;
     if(typeof Uint8Array.fromBase64==='function')bytes=Uint8Array.fromBase64(value);
@@ -453,7 +455,9 @@ window.receiveNative=async(event,value)=>{
     }
     const blob=new Blob([bytes],{type:'image/jpeg'});
     const bitmap=await createImageBitmap(blob);
-    if(id!==sequence||!playing||inDialog()){bitmap.close();return}
+    // Decoding can finish out of order. Never replace a newer frame with an older one.
+    if(id!==sequence||!playing||inDialog()||arrival<frameDrawn){bitmap.close();return}
+    frameDrawn=arrival;
     active.latest?.close?.();
     active.latest=bitmap;
     draw(bitmap,currentTime(),false,blob);
@@ -711,7 +715,8 @@ function bind() {
       $(e.key==='.'?'step':e.key==='ArrowLeft'?'back':'ahead').click();
     }
   });
-  document.addEventListener('visibilitychange',()=>{if(document.hidden&&active?.kind!=='mirror')pause()});
+  // The Mac app keeps coaching while iPhone Mirroring covers it. A hidden browser tab stops delivering frames.
+  document.addEventListener('visibilitychange',()=>{if(document.hidden&&!(active?.kind==='mirror'&&native))pause()});
   document.addEventListener('dragover',e=>{
     if(!e.dataTransfer?.types.includes('Files'))return;
     e.preventDefault();document.body.classList.add('dropping');

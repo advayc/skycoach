@@ -70,6 +70,21 @@ def summarize(path):
                             unmodelled=total('not_modelled'),refused=total('refused'),decks=len({r['deck'] for r in rows})))
     return results
 
+def finished(name):
+    """The provenance record of a complete series whose report holds every game, or None."""
+    meta,report=REPORTS/(name+'.meta.json'),REPORTS/(name+'.json')
+    if not (meta.is_file() and report.is_file()):return None
+    m=read(meta)
+    games=m.get('games')
+    if not m.get('finished') or not games or m.get('complete')!=games or len(read(report))!=games:return None
+    return m
+
+def comparable(a,b):
+    """Paired series must share every setting except the coaching mode, and the simulator."""
+    strip=lambda m:{k:v for k,v in (m.get('settings') or {}).items() if k!='modes'}
+    same=lambda field:a.get(field)==b.get(field)
+    return strip(a)==strip(b) and all(map(same,('engine','inputs','packages','python','java','machine')))
+
 def build():
     hud=read(REPORTS/'hud.json')
     field=read(REPORTS/'field.json')
@@ -81,18 +96,20 @@ def build():
         counts=dict(cards=len(CARDS),evo=sum(bool(c['cycles']) for c in CARDS.values()),hero=sum(c['hero'] for c in CARDS.values()),
             policy=sum(c['policy']!=1 for c in CARDS.values()),presets=len(DECKS)))
     result['sim']={k:summarize(REPORTS/(k+'.json')) for k in SERIES}
-    # A partially written run is never a headline statistic.
+    # A partially written run, or one without a finished provenance record, is never a headline statistic.
     result['provenance']={}
+    records={}
     for k in ('coach-control','coach-final','coach-final-mixed'):
         result['sim'][k]=[s for s in result['sim'][k] if s['n']==40 and s['pairs']==20]
-        meta=REPORTS/(k+'.meta.json')
-        if meta.is_file():
-            m=read(meta)
-            if m.get('finished') and m['complete']==m['games']:
-                result['provenance'][k]=dict(commit=(m['git'].get('commit') or '')[:7],dirty=m['git'].get('dirty'),
-                    finished=m['finished'],seconds=m.get('seconds'),engine=m.get('engine'),games=m['games'])
-        if k not in result['provenance']:result['sim'][k]=[]
-    if all((REPORTS/(name+'.json')).is_file() for name in ('coach-control','coach-final')):
+        m=finished(k)
+        if m:
+            records[k]=m
+            git=m.get('git') or {}
+            result['provenance'][k]=dict(commit=(git.get('commit') or '')[:7],dirty=git.get('dirty'),
+                finished=m['finished'],seconds=m.get('seconds'),engine=m.get('engine'),games=m['games'])
+        else:result['sim'][k]=[]
+    a,b=records.get('coach-control'),records.get('coach-final')
+    if a and b and comparable(a,b):
         result['paired']=paired(read(REPORTS/'coach-control.json'),read(REPORTS/'coach-final.json'))
     result['decks']=deck_validation()
     result['vitals']=read(REPORTS/'vitals.json')['test']

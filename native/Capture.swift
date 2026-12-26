@@ -12,12 +12,14 @@ private final class FrameGateRelease {
 
     init(_ semaphore: DispatchSemaphore) { self.semaphore = semaphore }
 
-    func release() {
+    /// Returns true for the call that actually released the gate.
+    @discardableResult func release() -> Bool {
         lock.lock()
         defer { lock.unlock() }
-        guard !released else { return }
+        guard !released else { return false }
         released = true
         semaphore.signal()
+        return true
     }
 }
 
@@ -29,6 +31,8 @@ final class Capture: NSObject, SCStreamOutput, SCStreamDelegate, SCContentSharin
     private let context = CIContext(options: [.cacheIntermediates: false])
     private let frameGate = DispatchSemaphore(value: 1)
     private var generation = 0
+    // Frames whose page call outlived the fallback in a row. Main queue only.
+    private var stalls = 0
     private var expectingSelection = false
     // SCStream delivers frames on a background queue. Paused sessions should
     // avoid the JPEG conversion altogether, including just after a switch.
@@ -112,6 +116,7 @@ final class Capture: NSObject, SCStreamOutput, SCStreamDelegate, SCContentSharin
         config.capturesAudio = false
         config.ignoreShadowsSingleWindow = true
         config.scalesToFit = true
+        stalls = 0
         let next = SCStream(filter: filter, configuration: config, delegate: self)
         stream = next
         do {
@@ -166,12 +171,13 @@ final class Capture: NSObject, SCStreamOutput, SCStreamDelegate, SCContentSharin
         }
         let value = data.base64EncodedString()
         DispatchQueue.main.async {
-            guard self.enabled,stream === self.stream,
+            // A page that stops answering gets no more frames until a late reply arrives.
+            guard self.enabled,stream === self.stream,self.stalls < 2,
                   DispatchTime.now().uptimeNanoseconds - started < 240_000_000,
                   let send = self.send else { self.frameGate.signal();return }
             let release=FrameGateRelease(self.frameGate)
-            DispatchQueue.main.asyncAfter(deadline:.now()+1) { release.release() }
-            send("frame",value,{ release.release() })
+            DispatchQueue.main.asyncAfter(deadline:.now()+1) { if release.release() { self.stalls += 1 } }
+            send("frame",value,{ release.release(); self.stalls = 0 })
         }
     }
 }
