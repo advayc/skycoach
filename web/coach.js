@@ -34,11 +34,9 @@ function fit() {
 }
 new ResizeObserver(fit).observe(stage);
 function status() {
-  const ok=transport?.ready||active?.stored;
-  $('light').classList.toggle('ok',!!ok);
-  let txt=transport?.ready?'Local · '+engineText():'Reconnecting…';
-  if(active?.stored)txt=active.scanned?'Scanned locally · '+cache.length.toLocaleString()+' frames':'Saved analysis · TV Royale';
-  else if(lastMs>0&&transport?.ready)txt+=' · '+Math.round(lastMs)+' ms';
+  let txt=transport?.ready?'Local analysis ('+engineText()+')':'Connecting to local analyzer…';
+  if(active?.stored)txt=active.scanned?'Local scan ('+cache.length.toLocaleString()+' frames)':'Demo replay with saved analysis';
+  else if(lastMs>0&&transport?.ready)txt+=' / '+Math.round(lastMs)+' ms';
   $('engine').textContent=txt;
 }
 function setPlayback(on) {
@@ -93,7 +91,7 @@ function stopSession() {
   $('emptyStage').lastElementChild.textContent='Import a recording or choose a mirrored window.';
   if(transport)transport.reset(deck.preferred);
   if(view) {
-    view.duration=0;view.reset();
+    view.reset();
     view.pending('Ready for footage','Open a recorded battle, a screenshot or a mirrored iPhone window.');
   }
   lastRequest=-10;lastObservation=-10;lastMs=0;late=0;presented=-1;
@@ -117,7 +115,6 @@ function controls() {
   const isVideo=active?.kind==='video',live=active?.kind==='mirror';
   $('fileName').textContent=sourceName();
   $('fileName').title=sourceName();
-  $('sources').firstElementChild.replaceWith(icon(live?'mirror':active?.kind==='image'?'photo':'film'));
   $('stop').hidden=!live;
   $('float').hidden=!live||!native;
   $('mirrorButton').disabled=!!live||picker;
@@ -343,7 +340,6 @@ function openMovie(source,name,stored=false,stream=null,sample=null) {
     if(sequence!==id)return;
     if(!stream&&Number.isFinite(movie.duration)) {
       $('position').max=movie.duration;
-      view.duration=movie.duration;view.list();
       controls();
       if(stored)movie.currentTime=cache[Math.min(sample==='bridge'?240:CACHE_START,cache.length-1)].t+.01;
     }
@@ -360,10 +356,19 @@ function openMovie(source,name,stored=false,stream=null,sample=null) {
     stream.getVideoTracks()[0].onended=()=>{if(sequence===id)stopSession()};
   } else movie.src=source;
 }
-function practice(fresh=false,sample='practice'){
-  showCoach();
+function practice(fresh=false,sample='practice',navigate=true){
+  if(navigate)showCoach();
   if(!setup[sample])return notify('The sample is missing. Import a recording to start.');
-  openMovie('/api/'+sample+'.mp4',sample==='bridge'?'TV Royale · Golden Knight':'TV Royale · Practice replay',!fresh&&saved[sample]?.length>0,null,sample);
+  openMovie('/api/'+sample+'.mp4',sample==='bridge'?'Golden Knight replay':'Practice replay',!fresh&&saved[sample]?.length>0,null,sample);
+}
+function openDemo(){
+  if(setup.practice||setup.bridge){
+    full(false);
+    view.switch('calls');
+    practice(false,setup.practice?'practice':'bridge');
+  } else {
+    modal('Demo replay',paragraph('The demo is not installed. Run “bash tools/setup.sh --examples” from the Skycoach folder, then reopen the app.'));
+  }
 }
 async function openFile(file) {
   if(!file)return;
@@ -524,7 +529,6 @@ async function scanAll(){
     cache=rows;
     active.stored=true;
     active.scanned=true;
-    view.duration=movie.duration;
     view.reset(cache,true);
     view.switch('calls');
     controls();status();
@@ -546,10 +550,10 @@ function showSources(){
   else options.push(option('mirror','Mirror iPhone','Analyze a single window on this Mac',mirrorPrompt));
   if(active?.kind==='video'&&hasFrame)options.push(option('model',active.scanned?'Scan recording again':'Scan full recording','Build a timeline using the selected deck and crop',scanAll));
   if(setup.practice) {
-    options.push(option('film','Public practice replay','P.E.K.K.A bridge spam · TV Royale',()=>practice()));
-    if(setup.bridge)options.push(option('film','Golden Knight vs. bait','Seven cards from P.E.K.K.A Bridge Spam · Battle Ram replaces Royal Ghost',()=>practice(false,'bridge')));
+    options.push(option('film','Public practice replay','P.E.K.K.A bridge spam from TV Royale',()=>practice()));
     if(active?.sample&&active.stored)options.push(option('model','Analyze example again','Run the local models as this recording plays',()=>practice(true,active.sample)));
   }
+  if(setup.bridge)options.push(option('film','Golden Knight vs. bait','Battle Ram replaces Royal Ghost in the Bridge Spam deck',()=>practice(false,'bridge')));
   if(active)options.push(option('x','Close footage','Clear this session and timeline',stopSession));
   modal('Footage',...options);
 }
@@ -653,6 +657,7 @@ function bind() {
   });
   $('notice').querySelector('button').onclick=()=>notify('');
   $('importButton').onclick=()=>{pause();$('file').click()};
+  $('demo').onclick=openDemo;
   $('file').onchange=e=>{const file=e.target.files[0];e.target.value='';openFile(file)};
   $('mirrorButton').onclick=mirrorPrompt;
   $('stop').onclick=stopSession;
@@ -757,8 +762,7 @@ async function init() {
     transport.deck=deck.preferred;
     drawResults(setup);
     bind();go();
-    if(setup.practice)openMovie('/api/practice.mp4','TV Royale · Practice replay',saved.practice.length>0,null,'practice');
-    else if(setup.bridge)practice(false,'bridge');
+    if(setup.practice||setup.bridge)practice(false,setup.practice?'practice':'bridge',false);
     else stopSession();
   } catch(e) {
     $('engine').textContent='Analysis unavailable';

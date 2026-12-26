@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="color-scheme" content="dark">
-  <title>Skycoach · Replay coach</title>
+  <title>Skycoach — Clash Royale replay coach</title>
   <link rel="icon" type="image/svg+xml" href="/mark.svg">
   <link rel="preload" href="/fonts/Inter.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="/style.css">
@@ -14,21 +14,22 @@
   <header class="top">
     <a class="brand" href="#coach" aria-label="Skycoach home"><img width="34" height="34" src="/mark.svg" alt="">Skycoach</a>
     <nav aria-label="Workspace">
-      <a href="#coach" aria-current="page"><i data-i="coach"></i>Coach</a>
-      <a href="#deck"><i data-i="stack"></i>Deck</a>
-      <a href="#results"><i data-i="chart"></i>Benchmarks</a>
+      <a href="#coach" aria-current="page">Replay coach</a>
+      <a href="#deck">Deck</a>
+      <a href="#results">Benchmarks</a>
     </nav>
     <div class="actions">
       <input id="file" type="file" accept="video/*,image/*,.mov,.mp4,.m4v" hidden>
-      <button class="secondary" id="mirrorButton" aria-label="Mirror iPhone" title="Mirror iPhone"><i data-i="mirror"></i><span>Mirror iPhone</span></button>
-      <button class="primary" id="importButton"><i data-i="open"></i><span>Import <span class="long">recording</span></span></button>
+      <button id="mirrorButton" aria-label="Mirror iPhone" title="Mirror iPhone"><i data-i="mirror"></i><span>Mirror iPhone</span></button>
+      <button class="secondary" id="importButton">Import recording</button>
+      <button class="primary" id="demo">Open demo</button>
     </div>
   </header>
   <div id="notice" role="status" hidden><span></span><button aria-label="Dismiss"><i data-i="x"></i></button></div>
   <main id="coach" class="workspace">
     <section class="screen" aria-label="Practice footage">
       <div class="screenbar">
-        <button id="sources" aria-haspopup="dialog" title="Source and recognition settings"><i data-i="film"></i><span id="fileName">Opening replay…</span><i data-i="down"></i></button>
+        <button id="sources" aria-haspopup="dialog" title="Change footage"><span id="fileName">Opening replay…</span><i data-i="down"></i></button>
         <div class="tools">
           <button id="stop" class="stop" hidden><i data-i="stop"></i>Stop</button>
           <button id="float" class="square" title="Float the coach beside iPhone Mirroring" aria-label="Float the coach" aria-pressed="false" hidden><i data-i="float"></i></button>
@@ -49,7 +50,7 @@
       </div>
       <div class="transport">
         <div class="strip" id="strip">
-          <div class="track"><div id="progress"></div><div id="ticks"></div></div>
+          <div class="track"><div id="progress"></div></div>
           <input type="range" aria-label="Recording position" value="0" min="0" max="1" step=".01" id="position">
         </div>
         <div class="buttons">
@@ -68,11 +69,7 @@
     <section class="bench" aria-label="Coach">
       <div class="decision">
         <div class="info">
-          <div class="facts" id="facts">
-            <span title="Time remaining on the match clock"><i data-i="timer"></i><b id="clock">–:––</b></span>
-            <span title="Available elixir"><i data-i="drop" class="dropicon"></i><b id="elixir">–</b><span class="max">/ 10</span></span>
-            <span id="phase" title="Elixir rate">–</span>
-          </div>
+          <h2 id="callHeading">Coach’s call</h2>
           <button id="listen" aria-pressed="false" title="Speak short cues during playback"><i data-i="mute"></i><span>Voice off</span></button>
         </div>
         <div class="call" id="call" role="status" aria-atomic="true">
@@ -81,21 +78,28 @@
           <p id="why">Keep the clock, the field and all four cards in view.</p>
         </div>
         <div id="flags" hidden></div>
+        <div class="matchline">
+          <div class="facts" id="facts">
+            <span>Clock <b id="clock">–:––</b></span>
+            <span>Elixir <b id="elixir">–</b><span class="max">/ 10</span></span>
+            <span>Rate <b id="phase">–</b></span>
+          </div>
+        </div>
         <div class="handheading">
-          <h2>In hand</h2><button id="activeDeck" title="Which deck is in use?"><span>Reading deck</span><i data-i="right"></i></button>
+          <h2>In hand</h2><button id="activeDeck" title="Which deck is in use?"><span>Reading deck</span></button>
         </div>
         <div id="hand" aria-label="Four cards in hand and next card"></div>
       </div>
       <div class="evidence">
         <div class="panelbar">
-          <div class="switch" aria-label="Review details">
+          <div class="switch" role="group" aria-label="Review details">
             <button data-panel="calls" aria-pressed="true">Timeline</button>
             <button data-panel="opponent" aria-pressed="false">Opponent</button>
             <button data-panel="field" aria-pressed="false">Arena</button>
           </div>
           <div class="tools">
-            <button id="scan" class="link" title="Analyze the entire recording" aria-label="Scan full recording" hidden><i data-i="model"></i><span>Scan all</span></button>
-            <button id="recap" class="link" title="Compare calls with plays in the recording" aria-label="Review this recording" hidden><i data-i="chart"></i><span>Review</span></button>
+            <button id="scan" class="link" title="Analyze the entire recording" aria-label="Scan full recording" hidden>Scan all</button>
+            <button id="recap" class="link" title="Compare calls with plays in the recording" aria-label="Review this recording" hidden>Review</button>
             <button id="export" class="square" title="Export coaching timeline as CSV" aria-label="Export timeline"><i data-i="download"></i></button>
           </div>
         </div>
@@ -118,7 +122,7 @@
           <span class="avg"><i data-i="drop" class="dropicon"></i><b id="avg"></b> avg.</span>
         </div>
         <ol id="deckList"></ol>
-        <div class="footerline"><button id="resetDeck" class="link"><i data-i="reset"></i>Restore main deck</button><button id="autoDeck" class="link">Detect from footage<i data-i="right"></i></button></div>
+        <div class="footerline"><button id="resetDeck" class="link">Restore main deck</button><button id="autoDeck" class="link">Detect from footage</button></div>
         <p id="deckInfo"></p>
       </section>
       <section class="library">
@@ -138,8 +142,8 @@
     <div id="report">Loading measurements…</div>
   </main>
   <footer>
-    <button id="status" title="Local analysis details"><span id="light"></span><span id="engine">Starting models</span></button>
-    <button id="about"><i data-i="help"></i>Practice &amp; fair play</button>
+    <button id="status" title="Local analysis details"><span id="engine">Starting models</span></button>
+    <button id="about">Practice &amp; fair play</button>
   </footer>
   <dialog id="menu" aria-labelledby="menuTitle">
     <div class="dialogtop"><h2 id="menuTitle">Footage</h2><button class="square close" aria-label="Close"><i data-i="x"></i></button></div>

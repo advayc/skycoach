@@ -114,7 +114,7 @@ export class Readout {
     $('clock').textContent=row.clock;
     $('elixir').textContent=Math.floor(row.elixir);
     $('phase').textContent=row.phase+'×';
-    $('activeDeck').firstElementChild.textContent=row.inferred?'Detected deck · '+Object.keys(row.deck).length+'/8':'Selected deck';
+    $('activeDeck').firstElementChild.textContent=row.inferred?'Detected deck ('+Object.keys(row.deck).length+'/8)':'Selected deck';
     const warnings=[...row.limitations];
     if (row.ability && row.ability!==a.reason)warnings.push(row.ability);
     const msg=warnings.join(' · ');
@@ -191,22 +191,13 @@ export class Readout {
     const block=$('calls');
     const old=block.scrollTop;
     this.index=-1;
-    $('ticks').replaceChildren();
-    this.logButtons=this.log.map((row,i)=>{
+    this.logButtons=this.log.map(row=>{
       const a=row.advice;
       const el=make(this.seekable?'button':'div','logline');
-      const symbol=isMove(row)?(a.urgency==='defend'||a.action==='ability'?'defend':'aim'):'wait';
-      const hint=a.where||row.clock+' · '+Math.floor(row.elixir)+' elixir';
-      el.append(make('time','',clock(row.t)),icon(symbol),make('b','',a.title),make('span','hint',hint));
+      el.append(make('time','',clock(row.t)),make('b','',a.title),make('span','hint',a.where||''));
       el.title=a.reason;
       if (this.seekable) {
-        el.append(icon('right'));
         el.onclick=()=>{this.jump(row.t,row);this.highlight(row.t,true)};
-      }
-      if (isMove(row)&&this.duration>0) {
-        const tick=make('span');
-        tick.style.left=(100*row.t/this.duration)+'%';
-        $('ticks').append(tick);
       }
       return el;
     });

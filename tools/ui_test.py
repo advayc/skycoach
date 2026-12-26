@@ -165,6 +165,15 @@ def smoke(page,deck_image):
     expect(get('report')).to_contain_text('Match clock')
     with p.expect_download() as bench:enter('downloadReport')
     assert bench.value.path().stat().st_size>300
+    enter('demo')
+    expect(get('coach')).to_be_visible()
+    expect(get('engine')).to_have_text('Demo replay with saved analysis')
+    expect(get('calls')).to_be_visible()
+    expect(get('recap')).to_be_visible()
+    for width in (820, 390, 320):
+        p.set_viewport_size({'width':width,'height':780})
+        assert p.evaluate('document.documentElement.scrollWidth <= innerWidth')
+        assert get('paper').bounding_box()['height']>250
     print('Deck, actual scans, cue jumps and two CSV exports OK',flush=True)
     p.close()
 
