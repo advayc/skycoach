@@ -82,8 +82,16 @@ def build():
             policy=sum(c['policy']!=1 for c in CARDS.values()),presets=len(DECKS)))
     result['sim']={k:summarize(REPORTS/(k+'.json')) for k in SERIES}
     # A partially written run is never a headline statistic.
+    result['provenance']={}
     for k in ('coach-control','coach-final','coach-final-mixed'):
         result['sim'][k]=[s for s in result['sim'][k] if s['n']==40 and s['pairs']==20]
+        meta=REPORTS/(k+'.meta.json')
+        if meta.is_file():
+            m=read(meta)
+            if m.get('finished') and m['complete']==m['games']:
+                result['provenance'][k]=dict(commit=(m['git'].get('commit') or '')[:7],dirty=m['git'].get('dirty'),
+                    finished=m['finished'],seconds=m.get('seconds'),engine=m.get('engine'),games=m['games'])
+        if k not in result['provenance']:result['sim'][k]=[]
     if all((REPORTS/(name+'.json')).is_file() for name in ('coach-control','coach-final')):
         result['paired']=paired(read(REPORTS/'coach-control.json'),read(REPORTS/'coach-final.json'))
     result['decks']=deck_validation()

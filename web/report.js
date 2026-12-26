@@ -77,7 +77,12 @@ function simulation(data,rows) {
       sim.append(paragraph(opponent(x.opponent)+' opponent · '+x.coach+' wins vs. '+x.control+' for the baseline in '+x.n+' matched games. The difference was '+pp(x.delta)+' percentage points (95% interval '+ci+').'));
       rows.push(['Paired change',opponent(x.opponent),x.coach,x.n,rate(x.coach,x.n),'','',pp(x.delta),'percentage points',pp(x.ci[0]),pp(x.ci[1])]);
     }
-    sim.append(paragraph('Both versions used the same decks, seeds, seats and delay. Intervals resample entire two-seat matchups together. An interval crossing zero leaves the direction uncertain. These trials cannot predict a player’s win rate.'));
+    sim.append(paragraph('Both versions used the same decks, seeds, seats and 0.5 second delay. The baseline is the earlier recommender. It also treated every unit as full health, did not project movement, never used abilities and paused longer after each play, so the difference covers all of these changes together. Intervals resample entire two-seat matchups together. An interval crossing zero leaves the direction uncertain. These trials cannot predict a player’s win rate.'));
+  }
+  const runs=Object.entries(data.provenance||{});
+  if(runs.length){
+    const when=x=>new Date(x.finished.replace(/([+-]\d{2})(\d{2})$/,'$1:$2')).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});
+    sim.append(paragraph('Recorded runs: '+runs.map(([k,x])=>names[k]+' · '+x.games+' games · code '+x.commit+(x.dirty?' with local changes':'')+' · '+when(x)).join('; ')+'. Each report has a provenance file with the code, model and simulator digests.'));
   }
   const basic=trials(set,Object.keys(names));
   const detail=scoreTable('All series and controls · '+num(basic.reduce((a,g)=>a+g.n,0))+' games',basic);
