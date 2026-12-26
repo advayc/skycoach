@@ -397,6 +397,29 @@
     "unmodelled": 0,
     "refused": 0,
     "decks": 1
+   },
+   {
+    "mode": "delay",
+    "opponent": "kylmaro",
+    "level": 13,
+    "n": 40,
+    "wins": 1,
+    "losses": 39,
+    "draws": 0,
+    "faults": 0,
+    "pairs": 20,
+    "ci": [
+     0.0,
+     0.075
+    ],
+    "decisions": 29317,
+    "played": 969,
+    "blocked": 91,
+    "abilities": 0,
+    "illegal": 0,
+    "unmodelled": 0,
+    "refused": 0,
+    "decks": 1
    }
   ],
   "coach-final": [
@@ -422,9 +445,105 @@
     "unmodelled": 0,
     "refused": 0,
     "decks": 1
+   },
+   {
+    "mode": "projection",
+    "opponent": "kylmaro",
+    "level": 13,
+    "n": 40,
+    "wins": 14,
+    "losses": 26,
+    "draws": 0,
+    "faults": 0,
+    "pairs": 20,
+    "ci": [
+     0.175,
+     0.525
+    ],
+    "decisions": 30289,
+    "played": 967,
+    "blocked": 67,
+    "abilities": 112,
+    "illegal": 0,
+    "unmodelled": 0,
+    "refused": 0,
+    "decks": 1
    }
   ],
-  "coach-final-mixed": []
+  "coach-final-mixed": [
+   {
+    "mode": "projection",
+    "opponent": "scripted",
+    "level": 11,
+    "n": 40,
+    "wins": 39,
+    "losses": 1,
+    "draws": 0,
+    "faults": 0,
+    "pairs": 20,
+    "ci": [
+     0.925,
+     1.0
+    ],
+    "decisions": 26979,
+    "played": 1006,
+    "blocked": 131,
+    "abilities": 31,
+    "illegal": 0,
+    "unmodelled": 0,
+    "refused": 0,
+    "decks": 20
+   },
+   {
+    "mode": "projection",
+    "opponent": "kylmaro",
+    "level": 11,
+    "n": 40,
+    "wins": 4,
+    "losses": 36,
+    "draws": 0,
+    "faults": 0,
+    "pairs": 20,
+    "ci": [
+     0.025,
+     0.2
+    ],
+    "decisions": 34401,
+    "played": 1451,
+    "blocked": 111,
+    "abilities": 45,
+    "illegal": 0,
+    "unmodelled": 0,
+    "refused": 0,
+    "decks": 20
+   }
+  ]
+ },
+ "provenance": {
+  "coach-control": {
+   "commit": "c621ca7",
+   "dirty": false,
+   "finished": "2026-12-25T22:06:47-0500",
+   "seconds": 559.0,
+   "engine": "17.456.261213",
+   "games": 80
+  },
+  "coach-final": {
+   "commit": "c621ca7",
+   "dirty": false,
+   "finished": "2026-12-25T22:06:43-0500",
+   "seconds": 554.1,
+   "engine": "17.456.261213",
+   "games": 80
+  },
+  "coach-final-mixed": {
+   "commit": "c621ca7",
+   "dirty": false,
+   "finished": "2026-12-25T22:08:19-0500",
+   "seconds": 650.1,
+   "engine": "17.456.261213",
+   "games": 80
+  }
  },
  "paired": [
   {
@@ -440,6 +559,20 @@
    "coach": 39,
    "gained": 4,
    "lost": 1
+  },
+  {
+   "opponent": "kylmaro",
+   "n": 40,
+   "pairs": 20,
+   "delta": 0.325,
+   "ci": [
+    0.175,
+    0.5
+   ],
+   "control": 1,
+   "coach": 14,
+   "gained": 13,
+   "lost": 0
   }
  ],
  "decks": {
@@ -697,6 +830,140 @@
    "roster_possible": 2380,
    "unknown": 337
   }
+ },
+ "latency": {
+  "n": 480,
+  "mean": 19.02,
+  "p50": 17.66,
+  "p95": 24.06,
+  "p99": 25.99,
+  "max": 29.79,
+  "hz": 12.0,
+  "backend": "Core ML",
+  "warmup": 32,
+  "parts": {
+   "encode": {
+    "n": 480,
+    "mean": 1.35,
+    "p50": 1.32,
+    "p95": 1.47,
+    "p99": 1.53,
+    "max": 2.76
+   },
+   "decode": {
+    "n": 480,
+    "mean": 1.69,
+    "p50": 1.68,
+    "p95": 1.74,
+    "p99": 1.92,
+    "max": 2.52
+   },
+   "hud": {
+    "n": 480,
+    "mean": 1.37,
+    "p50": 1.35,
+    "p95": 1.53,
+    "p99": 1.84,
+    "max": 2.67
+   },
+   "field": {
+    "n": 480,
+    "mean": 12.44,
+    "p50": 12.12,
+    "p95": 15.01,
+    "p99": 16.04,
+    "max": 19.38
+   },
+   "decision": {
+    "n": 480,
+    "mean": 1.69,
+    "p50": 0.11,
+    "p95": 6.69,
+    "p99": 6.99,
+    "max": 7.28
+   },
+   "server": {
+    "n": 480,
+    "mean": 17.21,
+    "p50": 15.86,
+    "p95": 22.34,
+    "p99": 23.9,
+    "max": 27.28
+   },
+   "roundtrip": {
+    "n": 480,
+    "mean": 17.67,
+    "p50": 16.32,
+    "p95": 22.8,
+    "p99": 24.47,
+    "max": 28.12
+   },
+   "total": {
+    "n": 480,
+    "mean": 19.02,
+    "p50": 17.66,
+    "p95": 24.06,
+    "p99": 25.99,
+    "max": 29.79
+   }
+  },
+  "active": 480,
+  "played": 255,
+  "over_budget": 0,
+  "throughput": 52.58,
+  "sources": {
+   "practice": {
+    "n": 256,
+    "mean": 19.22,
+    "p50": 17.71,
+    "p95": 24.4,
+    "p99": 27.68,
+    "max": 29.79
+   },
+   "bridge": {
+    "n": 224,
+    "mean": 18.79,
+    "p50": 17.58,
+    "p95": 23.55,
+    "p99": 24.92,
+    "max": 25.42
+   }
+  },
+  "description": "Sequential reads at 12 Hz of media time, JPEG encode to parsed WebSocket reply. Video/phone acquisition, video decoding, rendering and speech are outside the timer. Source frames can repeat when video frame rate is lower.",
+  "platform": "Darwin",
+  "os_version": "27.2.1",
+  "chip": "Apple M3",
+  "load_start": [
+   11.36,
+   8.84,
+   17.64
+  ],
+  "detector": {
+   "onnx": {
+    "n": 160,
+    "mean": 53.46,
+    "p50": 50.62,
+    "p95": 72.33,
+    "p99": 82.13,
+    "max": 102.57
+   },
+   "coreml": {
+    "n": 160,
+    "mean": 3.4,
+    "p50": 3.3,
+    "p95": 4.3,
+    "p99": 4.78,
+    "max": 5.23
+   },
+   "same_count": 142,
+   "median_ratio": 15.34,
+   "description": "Paired base detector only, same input, same resolution, alternating order. ONNX CPU (3 threads) and Core ML (float16). Counts are a sanity check, not numerical equivalence."
+  },
+  "load_end": [
+   9.47,
+   8.56,
+   17.33
+  ]
  },
  "video": {
   "frames": 1022,

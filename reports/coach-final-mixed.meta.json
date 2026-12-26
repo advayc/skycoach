@@ -1,0 +1,91 @@
+{
+ "code": {
+  "app/__init__.py": "c5fd7cd354320c02c5661092601ae6e6af0e46c19baa1291e37a1e90187017b7",
+  "app/advice.py": "806c6dbee4329707822dc52c9d3d324b79a7bc17538bfc7dec4bff77eb4bbf4a",
+  "app/anticipation.py": "51becd0e539d9af68aa2dc9edbc95a73f7b08305b2552def7c40c4823acff0d6",
+  "app/arena.py": "0b1a96a6ee24f2f60443cfa371c3024594503f86ef27f585a5fcf18c71c296fb",
+  "app/catalog.py": "21915e06dc24efdf1b27f3111d0613e2657f161e0c52c23998f0f2045ce83b53",
+  "app/coreml.py": "71650c838ed3890b8bf81efc4513fb0c8ace485a0d63d6a461ba2f7676a5b325",
+  "app/crops.py": "d9d3450b081c155484a58a0f41fdbcbb7186dad6a5136c5d2df9355c2a5059bc",
+  "app/detector.py": "a6210c50097545a817027a3e150a7f4648dba7e73a4abbc2ef4e3a5592d46ae1",
+  "app/digits.py": "fd4b01fa0ecb3985e3ad8bf8f938b53be11bdb18c507ed6d6b472c98e6749829",
+  "app/evidence.py": "8795808504d48cd949b140f0629aa340787a10c0fdb1aaaf5cdb67aac72126a1",
+  "app/features.py": "79344ddcc56394fcddffcef879424814dcf5e9d18a4028af718d144ba0cb040e",
+  "app/fusion.py": "8f8b14715915853a428fc7a434b1a9fe7806bf0270d31e58b3f426257b68f7aa",
+  "app/hud.py": "1f84de179ac00655afcc05a0e982ce6dca93ef338d5b7e7ab7b33d638825a2d9",
+  "app/king.py": "fb26cd4aa5e9285969ee181fc10b96c699e895ebea970490ba03147b25b345ce",
+  "app/policy.py": "7217b0342ef96d9cdc578046076a7ae01ebb3b18ed375fd78a76552ddb1132d5",
+  "app/runtime.py": "beb5be7ffaaf85e30064f17c42a772bc73e7a0605bd1d35c7887743f111d6d7e",
+  "app/state.py": "0fc088290ffb69cc8d942826395d3fde53e3fd3413a25931c6279ab629444eba",
+  "app/tactics.py": "1b6012a82e6ac11483fdc1364d6c888fff1f303574018f0e843e006538eac389",
+  "app/team.py": "821058bf1331f6d635edc9e7446f1eb4885fc5736df2f216621595115dda4bd5",
+  "app/vitals.py": "bed6cdac37d2d2c035a5b52783d0abf27a7c48566fdea07fae13d2109dd568ca",
+  "tools/advanced_sim.py": "1dbb7c21773dbe3e2cbbfd87197fe8ccb4aa696907dd9f07029b10f2a96a6d8b",
+  "tools/catalog.py": "daa047d23112b0537e07e05f486f46bcfe0b6310d4c6ce0db7ee01ea7c334039",
+  "tools/provenance.py": "45d1c210866579835d3691feb0d1902450c42a87f84c84ae2194d37f5fe33665",
+  "tools/simulate.py": "36d7020cb1cfa310ea2293a6dcde570761010c4c66f23d56600837344495f282",
+  "tools/visible_sim.py": "8dd001f367c0969bf1757ca7f1b477017dbd0dc1833f1f8e8b0b913493c59faa"
+ },
+ "complete": 80,
+ "engine": "17.456.261213",
+ "finished": "2026-12-25T22:08:19-0500",
+ "games": 80,
+ "git": {
+  "commit": "c621ca790cf173fdc99f806757ee1eb729119714",
+  "dirty": false
+ },
+ "inputs": {
+  ".cache/kplan-action.onnx": "2442244132def571ebb103dcf0daec3fcf91e01724f8645928099b2db563ad03",
+  ".cache/kplan-place.onnx": "1374606203186f46a7732031d9ac8a62d3d857078f94a3796b15a7751de5f739",
+  "crforge/install": "88a21a85f5bb3e00612917d64563c35e56218ecd68e1604e03ed369390d76809",
+  "crforge/python": "b0e9074b12c99c609ce53bc6bbd64573828d8498c99f2035d0e537932b236209",
+  "crforge/tables": "35c4b411bcf0208cad47dce5c78ccae0ced0d50d904f4937901d8ef88c31ccdd",
+  "data/adapter.json": "ee246ff79d022a03d2e2c333751b996f378e7c52aa65f4808d7bd8a6c6e3c189",
+  "data/cards.json": "ef179e37d13875c611e06b9a0251c6f153f5e7bc8a68027dcb78232a9b92b208",
+  "data/decks.json": "7e85c36162ad33674b2d64ec93c33b8e15ff6ccaa721323938b34ad50bec96fd",
+  "data/placements.npz": "22d26fa706d2d048c281c4e8757967ac51c3b570f2b720e4a53bfad25c460240",
+  "data/transitions.npz": "b3820d84a1d42eccca7d249f0e4cff42722967e9e0c681632930954660c8f139",
+  "models/anticipation.json": "2e9004155969fa1793b199012dfcb16281305d239970d886e09173639864e1a3",
+  "models/anticipation.onnx": "ac4d7f1ba7169cdf3ecfa4a81bdabf6a37447e3bfec1ba0fea06a4066a3b325f",
+  "models/planc-action.onnx": "053d11e59951a3cb1d220146d5199d054ee18d3210e61ce08be68564346922a8",
+  "models/planc-place.onnx": "894ffbdeafd1268ee811784bc442e6c150372e577c650a6e4240fe363ee76d26",
+  "towerbench/python": "1dc28e8f5020616488fe935d018fb8ce4c51c8f1c64b9813ae4f112b22ddd647"
+ },
+ "java": "21.0.13.1+2-LTS",
+ "machine": "arm64",
+ "packages": {
+  "crforge-env": "0.1.0",
+  "gymnasium": "1.4.0",
+  "jpype1": "1.8.1",
+  "numpy": "2.4.6",
+  "onnxruntime": "1.32.0",
+  "pettingzoo": "1.28.0",
+  "towerbench": "0.2.0"
+ },
+ "python": "3.11.15",
+ "seconds": 650.1,
+ "settings": {
+  "batch": 8,
+  "levels": [
+   11
+  ],
+  "mixed": true,
+  "modes": [
+   "projection"
+  ],
+  "opponents": [
+   "scripted",
+   "kylmaro"
+  ],
+  "pairs": 20,
+  "repeat": 1,
+  "seed": 85049,
+  "threads": 1
+ },
+ "sources": {
+  "crforge": "5bcfbf1349887d03c7da6f0b3face06115a0455d",
+  "towerbench": "faae63ffd67e909775046df1395c458d971e086b"
+ },
+ "started": "2026-12-25T21:57:29-0500",
+ "system": "27.2.1"
+}
