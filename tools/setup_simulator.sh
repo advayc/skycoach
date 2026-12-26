@@ -18,7 +18,8 @@ INSTALL="$CRFORGE/env/build/install/env"
 CRFORGE_COMMIT="5bcfbf1349887d03c7da6f0b3face06115a0455d"
 TOWERBENCH_COMMIT="faae63ffd67e909775046df1395c458d971e086b"
 # Digest of the generated table directory, computed by tools/provenance.py.
-TABLES_DIGEST="8240c47cc92af1502ac97f36b6915562d9e9f76d4767976d9ff7ac9c8873c25b"
+TABLES_DIGEST="35c4b411bcf0208cad47dce5c78ccae0ced0d50d904f4937901d8ef88c31ccdd"
+JDK_VERSION="21.0.13.1+2-LTS"
 JDK_URL="https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jdk_aarch64_mac_hotspot_21.0.13.1_2.tar.gz"
 JDK_SHA256="48067f2b7c958ed104a9d8a5749be7d25220b0a356b4d2d1bcfaab3e16ad0b14"
 
@@ -38,8 +39,13 @@ check_git_commit() {
 
 check_java() {
   [ -x "$JDK_HOME/bin/java" ] || fail "JDK 21 is missing at $JDK_HOME"
-  "$JDK_HOME/bin/java" -version 2>&1 | grep -Eq 'version "(21([."].*)?)' ||
-    fail "JDK at $JDK_HOME is not Java 21"
+  grep -qx "JAVA_RUNTIME_VERSION=\"$JDK_VERSION\"" "$JDK_HOME/release" 2>/dev/null ||
+    fail "the JDK at $JDK_HOME is not Temurin $JDK_VERSION. Remove $JDK and run setup again"
+}
+
+check_venv() {
+  "$VENV/bin/python" -c 'import platform,sys; sys.exit(sys.version_info[:2]!=(3,11) or platform.machine()!="arm64")' ||
+    fail "$VENV must use arm64 Python 3.11. Remove it and run setup again"
 }
 
 check_local() {
@@ -48,6 +54,7 @@ check_local() {
   check_java
 
   [ -x "$VENV/bin/python" ] || fail "Python 3.11 venv is missing at $VENV"
+  check_venv
   [ -x "$INSTALL/bin/env" ] || fail "CRForge env install is missing at $INSTALL"
   [ -d "$TABLES" ] || fail "CRForge tables are missing at $TABLES"
   for f in models/planc-action.onnx models/planc-place.onnx .cache/kplan-action.onnx .cache/kplan-place.onnx; do
@@ -57,10 +64,8 @@ check_local() {
   (
     cd "$ROOT"
     JAVA_HOME="$JDK_HOME" TABLES="$TABLES" TABLES_DIGEST="$TABLES_DIGEST" "$VENV/bin/python" - <<'PY'
-import importlib.metadata as md, os, re, sys
+import importlib.metadata as md, os, re
 from pathlib import Path
-if sys.version_info[:2] != (3, 11):
-    raise SystemExit("Python 3.11 is required")
 import crforge_env, towerbench  # noqa: F401
 from tools.provenance import digest
 bad = []
@@ -69,8 +74,11 @@ def pins(path):
         line = line.split('#')[0].strip()
         if line.startswith('-r '):
             yield from pins(Path(path).parent / line[3:].strip())
-        elif '==' in line and ';' not in line:
-            yield line.split('==')
+        elif line:
+            m = re.fullmatch(r'([A-Za-z0-9_.-]+)(\[[^]]*\])?\s*==\s*([^;\s]+)\s*(;.*)?', line)
+            if not m:
+                raise SystemExit(f'Unpinned requirement in {path}: {line}')
+            yield m.group(1), m.group(3)
 for name, want in pins('requirements-sim.txt'):
     try:
         have = md.version(name)
@@ -86,6 +94,9 @@ if found != os.environ['TABLES_DIGEST']:
 PY
   ) || fail "the Python environment does not match the reference setup"
 
+  if [ -n "${JAVA_HOME:-}" ] && [ "$JAVA_HOME" != "$JDK_HOME" ]; then
+    printf 'WARNING: JAVA_HOME is %s. tools.simulate will use it instead of the pinned JDK.\n' "$JAVA_HOME" >&2
+  fi
   printf 'Simulator setup check passed.\n'
   printf '  crforge: %s\n' "$CRFORGE_COMMIT"
   printf '  towerbench: %s\n' "$TOWERBENCH_COMMIT"
@@ -102,10 +113,15 @@ clone_pinned() {
     return
   fi
 
+  # Clone beside the target and move it into place only once the pinned commit is checked out,
+  # so an interrupted clone can simply be re-run.
+  local tmp="$repo.partial"
+  rm -rf "$tmp"
   mkdir -p "$(dirname "$repo")"
-  git clone --quiet --filter=blob:none "$url" "$repo"
-  git -C "$repo" fetch --quiet --depth 1 origin "$commit"
-  git -C "$repo" checkout --quiet --detach "$commit"
+  git clone --quiet --filter=blob:none "$url" "$tmp"
+  git -C "$tmp" fetch --quiet --depth 1 origin "$commit"
+  git -C "$tmp" checkout --quiet --detach "$commit"
+  mv "$tmp" "$repo"
 }
 
 install_jdk() {
@@ -134,6 +150,7 @@ command -v git >/dev/null || fail "git is required"
 command -v curl >/dev/null || fail "curl is required"
 command -v python3.11 >/dev/null || fail "python3.11 is required"
 [ "$(uname -s)-$(uname -m)" = "Darwin-arm64" ] || fail "the pinned JDK and packages are for Apple silicon macOS"
+if [ -x "$VENV/bin/python" ]; then check_venv; fi
 
 install_jdk
 clone_pinned "$CRFORGE" "https://github.com/voonhous/crforge.git" "$CRFORGE_COMMIT"
@@ -142,6 +159,7 @@ clone_pinned "$TOWERBENCH" "https://github.com/ofthevalley/towerbench-eval.git" 
 if [ ! -x "$VENV/bin/python" ]; then
   python3.11 -m venv "$VENV"
 fi
+check_venv
 "$VENV/bin/python" -m pip install --disable-pip-version-check -r "$ROOT/requirements-sim.txt"
 # Regular installs from the pinned checkouts, as in the reference environment.
 "$VENV/bin/python" -m pip install --disable-pip-version-check --no-deps "$CRFORGE/python" "$TOWERBENCH"

@@ -165,16 +165,19 @@ def batch(v,st,matches,net,enemy,bot):
 
 def record(args):
     """Provenance for this process: settings, imported code, model/data files and simulator inputs."""
-    import crforge_env
+    import crforge_env, towerbench
     settings={k:(str(v) if isinstance(v,Path) else v) for k,v in sorted(vars(args).items()) if k not in ('output','resume')}
     inputs={'models/planc-action.onnx':MODEL/'planc-action.onnx','models/planc-place.onnx':MODEL/'planc-place.onnx',
         'models/anticipation.onnx':MODEL/'anticipation.onnx','models/anticipation.json':MODEL/'anticipation.json',
         **{'data/'+p.name:p for p in sorted(DATA.iterdir()) if p.is_file()},
         'crforge/tables':TABLES,'crforge/install':INSTALL,'crforge/python':Path(crforge_env.__file__).parent,
-        'towerbench/planc':Path(pc.__file__).parent}
+        'towerbench/python':Path(towerbench.__file__).parent}
     if 'kylmaro' in args.opponents:
         inputs|={'.cache/kplan-action.onnx':ROOT/'.cache/kplan-action.onnx','.cache/kplan-place.onnx':ROOT/'.cache/kplan-place.onnx'}
-    return provenance.snapshot(settings,inputs,{'crforge':CACHE/'crforge','towerbench':CACHE/'towerbench-eval'})
+    # Reports are outputs. Other series running at the same time rewrite them, so they never count as local changes.
+    out=args.output.resolve()
+    own=['reports']+([out.relative_to(ROOT).as_posix(),provenance.path_for(out).relative_to(ROOT).as_posix()] if ROOT in out.parents else [])
+    return provenance.snapshot(settings,inputs,{'crforge':CACHE/'crforge','towerbench':CACHE/'towerbench-eval'},tuple(own))
 
 def run(args):
     start=time.perf_counter()
@@ -202,22 +205,32 @@ def run(args):
         changed=provenance.differences(old,meta)
         if changed:
             raise ValueError('Previous results came from different code, inputs or settings ('+'; '.join(changed)+'). Start a new output file.')
-        meta.update(started=old['started'],resumed=old.get('resumed',[])+[provenance.now()],code={**meta['code'],**old['code']})
+        if len(results)==total and old.get('finished'):
+            print('All',total,'games are already complete.',flush=True)
+            return
+        # The first segment's repository state stays on top. Each resume adds its own.
+        resumed=old.get('resumed',[])+[dict(at=meta['started'],git=meta['git'])]
+        meta.update(started=old['started'],resumed=resumed,git=old['git'],sources=old['sources'],code={**meta['code'],**old['code']})
         base=old.get('seconds',0.)
         print('Resuming after',len(results), 'complete games',flush=True)
-    meta['complete']=len(results)
-    provenance.write(args.output,meta)
+        meta['complete']=len(results)
+        provenance.write(args.output,meta)
     with VectorBattle(args.batch,2,install=INSTALL,tables=TABLES,config=LadderConfig(decision_ticks=5,level=11,tower_level=11)) as v:
         st=load_static(v);bot=ScriptedBot().bind(v)
         print('Games',total,'engine',v.data_version,'draw',v.schema.winner_draw,flush=True)
         meta['engine']=v.data_version
         for i in range(len(results),total,args.batch):
             for line in batch(v,st,games[i:i+args.batch],net,enemy,bot):
+                if not results:
+                    # A fresh run replaces the old record only once it replaces the old report.
+                    provenance.write(args.output,meta)
                 results.append(line)
                 print(f'{len(results)}/{total}',round(time.perf_counter()-start,1),json.dumps(line),flush=True)
                 tmp=Path(str(args.output)+'.tmp')
                 tmp.write_text(json.dumps(results,indent=1)+'\n')
                 tmp.replace(args.output)
+            # Modules imported during the batch join the record before a later resume compares it.
+            for k,digest in provenance.code().items():meta['code'].setdefault(k,digest)
             meta.update(complete=len(results),seconds=round(base+time.perf_counter()-start,1))
             provenance.write(args.output,meta)
     for k,digest in provenance.code().items():meta['code'].setdefault(k,digest)

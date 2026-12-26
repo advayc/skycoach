@@ -1,0 +1,14 @@
+Clash-Royale-Cards-Data
+https://huggingface.co/datasets/WYINGE/Clash-Royale-Cards-Data
+Revision d1bcae165dfb549dd58de2612ed8c15d73e3bae6, file clash_royale_cards_1.json
+
+License: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+(CC BY-NC-SA 4.0), https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+tools/catalog.py reads card names and IDs from this file to label the cards in
+data/cards.json. The other card facts come from the CRForge data tables. The
+file itself is downloaded during setup and is not part of this repository.
+
+The dataset card states that all original game data and images belong to
+Supercell and that the aggregation is for research, learning and non-commercial
+analysis. Skycoach is unofficial and is not endorsed by Supercell.

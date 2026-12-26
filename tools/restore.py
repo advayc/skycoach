@@ -32,7 +32,7 @@ FILES={
 'kplan.pt':(PLAN+'Kylmaro-PlanC-u280.pt','bae7ce0d1844835ef3d23a3d1c50fb1904f0fe83687a3a8293a01549ec49d676'),
 'tv-87.pq':(GAME+'arena_31/9c44ce10-9c78-4523-a704-70b088323bd7/frames.parquet','7d348d499477ebf657d66c860ac62b208e03cda99264652cef3049f08dd17d2c'),
 '790.mp4':(PHONE+'replays/shard-0001/20260731-073356_0100010101010101.mp4','1d34169c50090a64f18f227ff670e6da48261df41ecf08cb2f608cbdc663abcb'),
-# Card names and IDs for tools.catalog (CC BY-NC-SA 4.0, see licenses/).
+# Card names and IDs for tools.catalog (CC BY-NC-SA 4.0, see licenses/Clash-Royale-Cards-Data.txt).
 'api_cards.json':(NAMES+'clash_royale_cards_1.json','9204bce0db1e7b18a32b97bb1573c1ddce5d31dfd9ab8acb4df3a2a4eda80c4b'),
 }
 def sha(path):

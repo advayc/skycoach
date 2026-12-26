@@ -7,95 +7,70 @@ command from the project root, in one shell.
 ## Requirements
 
 - Apple silicon Mac, macOS 14 or later.
-- `python3.11` (arm64) on `PATH`. The reference environment used 3.11.15.
-- `git`, `curl` and the Xcode command line tools (`clang`, `swiftc`, `codesign`).
-  `tools/setup.sh` also compiles the Core ML bridge and packages the app.
-- Network access during setup, for PyPI, GitHub, the model hosts, Gradle, Maven
-  and the CRForge asset CDN.
+- `python3.11` (arm64), `git` and `curl` on `PATH`. The reference environment used
+  Python 3.11.15. Xcode tools are not needed for the simulation.
+- Network access during setup, for Adoptium (JDK), PyPI, GitHub (sources and the
+  policy checkpoints), Gradle, Maven and the CRForge asset CDN. `tools.catalog`
+  also fetches a pinned card list from Hugging Face, but the series do not need it.
 
 ## Setup
-
-### 1. JDK 21
-
-This is the Temurin build used for the reference environment. The checksum
-matches the one Adoptium publishes.
-
-```bash
-mkdir -p .cache/research/jdk
-curl -fSL -o .cache/research/jdk.tar.gz \
-  'https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jdk_aarch64_mac_hotspot_21.0.13.1_2.tar.gz'
-echo '48067f2b7c958ed104a9d8a5749be7d25220b0a356b4d2d1bcfaab3e16ad0b14  .cache/research/jdk.tar.gz' | shasum -a 256 -c -
-tar -xzf .cache/research/jdk.tar.gz -C .cache/research/jdk --strip-components=1
-
-export JAVA_HOME="$PWD/.cache/research/jdk/Contents/Home"
-export PATH="$JAVA_HOME/bin:$PATH"
-java -version
-```
-
-Export `JAVA_HOME` again in every new shell. `tools/catalog.py` only sets it when
-it is unset, so a different JDK already in `JAVA_HOME` would be used.
-
-### 2. Application environment and weights
-
-```bash
-bash tools/setup.sh --simulator
-```
-
-This creates `.venv`, installs `requirements-train.txt` (which includes
-`requirements.txt`) and TowerBench, restores the pinned weights, converts them
-and packages the app. `--simulator` also builds the `kylmaro` opponent in
-`.cache/kplan-{action,place}.onnx`.
-
-To restore weights again in an existing environment, run it as a module:
-
-```bash
-.venv/bin/python -m tools.restore --simulator
-```
-
-`python tools/restore.py` does not work: the project packages are not on the
-import path, and `tools/numbers.py` shadows a standard library module.
-
-### 3. CRForge
 
 ```bash
 bash tools/setup_simulator.sh
 bash tools/setup_simulator.sh --check
 ```
 
-Run this after `tools/setup.sh`. It does not install the application
-requirements. It checks out the pinned sources, installs them in editable mode,
-builds the CRForge environment and builds the data tables.
+The setup script runs these steps and stops at the first failure:
 
-`--check` needs no network. It checks the two checkout commits, the JDK, the
-venv's Python version, the installed environment, the table directory and two
-imports. It does not check weights, package versions or table contents.
+1. Downloads Temurin JDK 21.0.13.1+2 into `.cache/research/jdk` and checks the
+   SHA-256 that Adoptium publishes.
+2. Clones `voonhous/crforge` and `ofthevalley/towerbench-eval` at the pinned commits.
+3. Creates `.venv` if needed and installs `requirements-sim.txt`, then installs the
+   two checkouts without changing those pins.
+4. Builds the CRForge environment and the `17.456.261213` data tables with Gradle.
+5. Runs `.venv/bin/python -m tools.restore --sim-only`, which downloads and checks
+   both policy checkpoints and converts them to `models/planc-*.onnx` (coach) and
+   `.cache/kplan-*.onnx` (the `kylmaro` opponent).
+
+`--check` needs no network. It checks both checkout commits, the exact JDK build,
+arm64 Python 3.11, the CRForge install, that the four policy files exist, every
+version pinned in `requirements-sim.txt`, and a SHA-256 digest of the generated
+table directory. It warns when `JAVA_HOME` points somewhere else. Setup stops early
+if an existing `.venv` uses another Python version or architecture, or if an existing
+`.cache/research/jdk` is a different JDK build.
 
 | Input | Version |
 | --- | --- |
 | `voonhous/crforge` | `5bcfbf1349887d03c7da6f0b3face06115a0455d` |
 | `ofthevalley/towerbench-eval` | `faae63ffd67e909775046df1395c458d971e086b` |
-| Simulator data | `17.456.261213` |
+| Simulator data | `17.456.261213`, digest `35c4b411bcf0…` |
+| JDK | Temurin 21.0.13.1+2, aarch64 |
 | Gradle (downloaded by the wrapper) | 9.9.3 |
 
-`setup.sh` and `setup_simulator.sh` leave these packages unpinned. The reference
-environment had:
+`tools/catalog.py` regenerates `data/cards.json` and `data/decks.json` from the
+same tables and a pinned card list. The series do not need it, because `data/`
+already holds the generated files.
 
-```bash
-.venv/bin/python -m pip install jpype1==1.8.1 gymnasium==1.4.0 pettingzoo==1.28.0
-```
-
-Run that line after setup to match them.
-
-### 4. Preflight
+The simulator uses `.cache/research/jdk` when `JAVA_HOME` is unset. An existing
+`JAVA_HOME` takes precedence, so select the pinned JDK explicitly in any shell
+that has one:
 
 ```bash
 export JAVA_HOME="$PWD/.cache/research/jdk/Contents/Home"
-bash tools/setup_simulator.sh --check
-.venv/bin/python -m tools.simulate --help
-test -f .cache/kplan-action.onnx && test -f .cache/kplan-place.onnx && echo 'opponent ok'
 ```
 
-For a short end-to-end test (two games), run:
+To restore the weights again in an existing environment, run it as a module:
+
+```bash
+.venv/bin/python -m tools.restore --sim-only
+```
+
+`python tools/restore.py` does not work: the project packages are not on the
+import path, and `tools/numbers.py` shadows a standard library module.
+
+### Smoke test
+
+Two games, about five seconds on an idle M3 and longer under load:
 
 ```bash
 .venv/bin/python -u -m tools.simulate --levels 13 --modes projection \
@@ -105,10 +80,12 @@ For a short end-to-end test (two games), run:
 
 ## The series
 
-Each command plays 80 games: 20 matchups, two seats, two opponents. Run the
-commands one at a time. A command without `--resume` replaces its output file, so
-copy any reports you want to keep first. Never run two processes with the same
-`--output`.
+Each command plays 80 games: 20 matchups, two seats, two opponents. A command
+without `--resume` replaces its output file and its provenance record, so copy any
+reports you want to keep first. Never run two processes with the same `--output`.
+The three series are independent and can run at the same time in separate
+processes. A game's result depends on its seed and the settings, including
+`--batch` and `--threads`, not on other processes.
 
 ```bash
 mkdir -p reports
@@ -133,15 +110,30 @@ Set every option shown. The tool defaults differ: `--levels 11`,
 `--modes sample`, `--seed 43021`, `--batch 4`, `--threads 2`, `--repeat 1`,
 `--output reports/public-state.json`, and both opponents.
 
+### Provenance
+
+Each report gets a record beside it, for example `reports/coach-final.meta.json`.
+It holds the settings (every option except `--output` and `--resume`) and SHA-256
+digests of the project modules the process imported, the policy and forecast
+models, the `data/` files, the CRForge tables, install and Python package, and the
+installed TowerBench package. The opponent policy is included when `kylmaro` is
+one of the opponents. The record also holds package versions, the Python and Java
+versions, the machine type, both source commits, this repository's commit and
+whether tracked files outside `reports/` had local changes, the start and
+finish times and the elapsed seconds. Modules imported during a run are added after
+each batch. A fresh run replaces an existing record only when it writes its first
+game.
+
 ### Resume
 
 To continue an interrupted run, repeat the same command with `--resume` added.
-It keeps complete batches, replays any partial batch and stops with an error if
-the stored schedule differs. It starts from zero if the output file is missing.
-
-Resume compares only seed, seat, decks, level, opponent and mode. It does not
-detect changes to code, weights, data, packages, `--batch` or `--threads`. Keep
-all of these unchanged, or start a new output file.
+It keeps complete batches and replays any partial batch. It stops with an error if
+the stored schedule differs, if the provenance record is missing, or if any
+setting, input, package, Python or Java version or machine type differs from the
+record. Code files are compared too, including modules the earlier process imported
+later in its run, which must still match on disk. The record keeps the repository
+state of the first segment and adds one entry per resume. Resuming a finished run
+does nothing. It starts from zero if the output file is missing.
 
 ### Check completeness
 
@@ -156,9 +148,15 @@ for name, mode, level in [('coach-final', 'projection', 13),
     assert len(rows) == len(keys) == 80, (name, len(rows), len(keys))
     assert all(r['mode'] == mode and r['level'] == level for r in rows), name
     bad = [r for r in rows if r['result'] in ('fault', 'unfinished')]
-    print(name, '80 games; fault or unfinished:', len(bad))
+    meta = json.load(open(f'reports/{name}.meta.json'))
+    assert meta['complete'] == meta['games'] == 80 and meta.get('finished'), name
+    print(name, '80 games; fault or unfinished:', len(bad), '; commit',
+          meta['git']['commit'][:7], 'with local changes' if meta['git']['dirty'] else '')
 PY
 ```
+
+To compare the code behind two reports, diff the `code` and `inputs` fields of
+their `.meta.json` files.
 
 Also look at the `illegal`, `refused` and `not_modelled` fields before comparing
 results.
@@ -194,13 +192,10 @@ dropped and counted in `closed`.
   measure the vision system, a human player or performance in the real game.
 - There is no `delay` baseline for the mixed series.
 - Seeds fix the schedule, but identical results across machines or package
-  versions have not been verified. ONNX and Core ML files are converted locally
-  and are not checked against reference hashes.
-- Reports record no code, weight or package versions. Record them with the
-  results.
-- `--check` confirms the table directory exists but hashes none of it. The
-  tables are built from files fetched from the asset CDN, so a rebuild depends on
-  that CDN still serving them.
+  versions have not been verified. Each report records the digests of the
+  converted policy files, but no reference digest is published for them.
+- The tables are built from files fetched from the asset CDN, so a rebuild
+  depends on that CDN still serving them. `--check` detects a different build.
 
 ## Data drift
 
