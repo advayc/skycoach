@@ -83,21 +83,23 @@ class Digits:
 
     def elixir(self,img,tv,top=False):
         h=img.shape[0]
-        x=35 if tv else 161
+        # Tall-phone mirrored HUDs put the elixir digit farther right.
+        centers=(35,48) if tv else (161,)
         y0,y1=(3,min(h-1,143)) if top else (h-90,h-6)
-        candidates=glyphs(img,(x-22,y0,x+23,y1),14,25,185)
+        candidates=glyphs(img,(centers[0]-22,y0,centers[-1]+23,y1),14,25,185)
         found=[]
-        for g in candidates:
-            if abs(g.cx-x)>3.9:continue
-            digit,loss=self.read(g)
-            if loss<.141:found.append((loss,digit,round(g.cy)))
-        for a in candidates:
-            if a.cx>=x-6 or a.w>10:continue
-            for b in candidates:
-                if not (x+1<b.cx<x+10 and abs(a.cy-b.cy)<3.5 and b.w>12):continue
-                i,u=self.read(a);j,v=self.read(b)
-                if i==1 and j==0 and max(u,v)<.16:
-                    found.append(((u+v)*.45,10,round(b.cy)))
+        for x in centers:
+            for g in candidates:
+                if abs(g.cx-x)>3.9:continue
+                digit,loss=self.read(g)
+                if loss<.141:found.append((loss,digit,round(g.cy)))
+            for a in candidates:
+                if a.cx>=x-6 or a.w>10:continue
+                for b in candidates:
+                    if not (x+1<b.cx<x+10 and abs(a.cy-b.cy)<3.5 and b.w>12):continue
+                    i,u=self.read(a);j,v=self.read(b)
+                    if i==1 and j==0 and max(u,v)<.16:
+                        found.append(((u+v)*.45,10,round(b.cy)))
         if not found:return None,None,1.
         loss,value,y=min(found)
         # Numerical glyph is offset from the center of the bar on player screens.
