@@ -1,0 +1,1168 @@
+{
+ "summary": {
+  "matches": 3,
+  "frames": 48,
+  "slots": 192,
+  "correct": 189,
+  "hands": 47,
+  "clocks": 48,
+  "clocks_phase": 48,
+  "mana": 48,
+  "towers": 48,
+  "source": "AlphaClash. 3 Galaxy S21+ TV recordings at 4\u00d7 with seven-card overlap. Hand checks cover only the bottom side."
+ },
+ "frames": [
+  {
+   "match": 790,
+   "frame": 0,
+   "clock": 169,
+   "read_clock": 169,
+   "ot": false,
+   "read_ot": false,
+   "elixir": 6,
+   "read_elixir": 6,
+   "hand": [
+    "fireball",
+    "bandit",
+    "battle-ram",
+    "minions"
+   ],
+   "read_hand": [
+    "fireball",
+    "bandit",
+    "battle-ram",
+    "minions"
+   ],
+   "towers": 6,
+   "correct": 4
+  },
+  {
+   "match": 790,
+   "frame": 1,
+   "clock": 157,
+   "read_clock": 157,
+   "ot": false,
+   "read_ot": false,
+   "elixir": 7,
+   "read_elixir": 7,
+   "hand": [
+    "fireball",
+    "pekka",
+    "battle-ram",
+    "minions"
+   ],
+   "read_hand": [
+    "fireball",
+    "pekka",
+    "battle-ram",
+    "minions"
+   ],
+   "towers": 6,
+   "correct": 4
+  },
+  {
+   "match": 790,
+   "frame": 2,
+   "clock": 145,
+   "read_clock": 145,
+   "ot": false,
+   "read_ot": false,
+   "elixir": 7,
+   "read_elixir": 7,
+   "hand": [
+    "fireball",
+    "pekka",
+    "battle-ram",
+    "electro-wizard"
+   ],
+   "read_hand": [
+    "fireball",
+    "pekka",
+    "battle-ram",
+    "electro-wizard"
+   ],
+   "towers": 6,
+   "correct": 4
+  },
+  {
+   "match": 790,
+   "frame": 3,
+   "clock": 132,
+   "read_clock": 132,
+   "ot": false,
+   "read_ot": false,
+   "elixir": 2,
+   "read_elixir": 2,
+   "hand": [
+    "fireball",
+    "pekka",
+    "golden-knight",
+    "bandit"
+   ],
+   "read_hand": [
+    "fireball",
+    "pekka",
+    "golden-knight",
+    "bandit"
+   ],
+   "towers": 6,
+   "correct": 4
+  },
+  {
+   "match": 790,
+   "frame": 4,
+   "clock": 120,
+   "read_clock": 120,
+   "ot": false,
+   "read_ot": false,
+   "elixir": 6,
+   "read_elixir": 6,
+   "hand": [
+    "fireball",
+    "pekka",
+    "golden-knight",
+    "bandit"
+   ],
+   "read_hand": [
+    "fireball",
+    "pekka",
+    "golden-knight",
+    "bandit"
+   ],
+   "towers": 6,
+   "correct": 4
+  },
+  {
+   "match": 790,
+   "frame": 5,
+   "clock": 108,
+   "read_clock": 108,
+   "ot": false,
+   "read_ot": false,
+   "elixir": 4,
+   "read_elixir": 4,
+   "hand": [
+    "fireball",
+    "pekka",
+    "golden-knight",
+    "electro-wizard"
+   ],
+   "read_hand": [
+    "fireball",
+    "pekka",
+    "golden-knight",
+    "electro-wizard"
+   ],
+   "towers": 6,
+   "correct": 4
+  },
+  {
+   "match": 790,
+   "frame": 6,
+   "clock": 96,
+   "read_clock": 96,
+   "ot": false,
+   "read_ot": false,
+   "elixir": 4,
+   "read_elixir": 4,
+   "hand": [
+    "fireball",
+    "pekka",
+    "battle-ram",
+    "electro-wizard"
+   ],
+   "read_hand": [
+    "fireball",
+    "pekka",
+    "battle-ram",
+    "electro-wizard"
+   ],
+   "towers": 6,
+   "correct": 4
+  },
+  {
+   "match": 790,
+   "frame": 7,
+   "clock": 83,
+   "read_clock": 83,
+   "ot": false,
+   "read_ot": false,
+   "elixir": 8,
+   "read_elixir": 8,
+   "hand": [
+    "fireball",
+    "pekka",
+    "battle-ram",
+    "electro-wizard"
+   ],
+   "read_hand": [
+    "fireball",
+    "pekka",
+    "battle-ram",
+    "electro-wizard"
+   ],
+   "towers": 5,
+   "correct": 4
+  },
+  {
+   "match": 790,
+   "frame": 8,
+   "clock": 71,
+   "read_clock": 71,
+   "ot": false,
+   "read_ot": false,
+   "elixir": 7,
+   "read_elixir": 7,
+   "hand": [
+    "fireball",
+    "pekka",
+    "zap",
+    "electro-wizard"
+   ],
+   "read_hand": [
+    "fireball",
+    "pekka",
+    "zap",
+    "electro-wizard"
+   ],
+   "towers": 5,
+   "correct": 4
+  },
+  {
+   "match": 790,
+   "frame": 9,
+   "clock": 59,
+   "read_clock": 59,
+   "ot": false,
+   "read_ot": false,
+   "elixir": 5,
+   "read_elixir": 5,
+   "hand": [
+    "fireball",
+    "pekka",
+    "zap",
+    "minions"
+   ],
+   "read_hand": [
+    "fireball",
+    "pekka",
+    "zap",
+    "minions"
+   ],
+   "towers": 5,
+   "correct": 4
+  },
+  {
+   "match": 790,
+   "frame": 10,
+   "clock": 47,
+   "read_clock": 47,
+   "ot": false,
+   "read_ot": false,
+   "elixir": 7,
+   "read_elixir": 7,
+   "hand": [
+    "fireball",
+    "pekka",
+    "battle-ram",
+    "minions"
+   ],
+   "read_hand": [
+    "fireball",
+    "pekka",
+    "battle-ram",
+    "minions"
+   ],
+   "towers": 5,
+   "correct": 4
+  },
+  {
+   "match": 790,
+   "frame": 11,
+   "clock": 34,
+   "read_clock": 34,
+   "ot": false,
+   "read_ot": false,
+   "elixir": 1,
+   "read_elixir": 1,
+   "hand": [
+    "fireball",
+    "bandit",
+    "zap",
+    "minions"
+   ],
+   "read_hand": [
+    "fireball",
+    "bandit",
+    "zap",
+    "minions"
+   ],
+   "towers": 4,
+   "correct": 4
+  },
+  {
+   "match": 790,
+   "frame": 12,
+   "clock": 22,
+   "read_clock": 22,
+   "ot": false,
+   "read_ot": false,
+   "elixir": 3,
+   "read_elixir": 3,
+   "hand": [
+    "fireball",
+    "battle-ram",
+    "zap",
+    "minions"
+   ],
+   "read_hand": [
+    "fireball",
+    "battle-ram",
+    "zap",
+    "minions"
+   ],
+   "towers": 4,
+   "correct": 4
+  },
+  {
+   "match": 790,
+   "frame": 13,
+   "clock": 10,
+   "read_clock": 10,
+   "ot": false,
+   "read_ot": false,
+   "elixir": 1,
+   "read_elixir": 1,
+   "hand": [
+    "fireball",
+    "pekka",
+    "bandit",
+    "electro-wizard"
+   ],
+   "read_hand": [
+    "fireball",
+    "pekka",
+    "bandit",
+    "electro-wizard"
+   ],
+   "towers": 4,
+   "correct": 4
+  },
+  {
+   "match": 790,
+   "frame": 14,
+   "clock": 118,
+   "read_clock": 118,
+   "ot": true,
+   "read_ot": true,
+   "elixir": 3,
+   "read_elixir": 3,
+   "hand": [
+    "fireball",
+    "pekka",
+    "battle-ram",
+    "golden-knight"
+   ],
+   "read_hand": [
+    "fireball",
+    "pekka",
+    "battle-ram",
+    "golden-knight"
+   ],
+   "towers": 4,
+   "correct": 4
+  },
+  {
+   "match": 790,
+   "frame": 15,
+   "clock": 105,
+   "read_clock": 105,
+   "ot": true,
+   "read_ot": true,
+   "elixir": 4,
+   "read_elixir": 4,
+   "hand": [
+    "fireball",
+    "pekka",
+    "zap",
+    "minions"
+   ],
+   "read_hand": [
+    "fireball",
+    null,
+    "minions",
+    null
+   ],
+   "towers": 4,
+   "correct": 1
+  },
+  {
+   "match": 2865,
+   "frame": 0,
+   "clock": 161,
+   "read_clock": 161,
+   "ot": false,
+   "read_ot": false,
+   "elixir": 8,
+   "read_elixir": 8,
+   "hand": [
+    "tornado",
+    "guards",
+    "electro-giant",
+    "baby-dragon"
+   ],
+   "read_hand": [
+    "tornado",
+    "guards",
+    "electro-giant",
+    "baby-dragon"
+   ],
+   "towers": 6,
+   "correct": 4
+  },
+  {
+   "match": 2865,
+   "frame": 1,
+   "clock": 145,
+   "read_clock": 145,
+   "ot": false,
+   "read_ot": false,
+   "elixir": 7,
+   "read_elixir": 7,
+   "hand": [
+    "tornado",
+    "guards",
+    "lightning",
+    "baby-dragon"
+   ],
+   "read_hand": [
+    "tornado",
+    "guards",
+    "lightning",
+    "baby-dragon"
+   ],
+   "towers": 6,
+   "correct": 4
+  },
+  {
+   "match": 2865,
+   "frame": 2,
+   "clock": 129,
+   "read_clock": 129,
+   "ot": false,
+   "read_ot": false,
+   "elixir": 3,
+   "read_elixir": 3,
+   "hand": [
+    "tornado",
+    "goblin-cage",
+    "lightning",
+    "golden-knight"
+   ],
+   "read_hand": [
+    "tornado",
+    "goblin-cage",
+    "lightning",
+    "golden-knight"
+   ],
+   "towers": 6,
+   "correct": 4
+  },
+  {
+   "match": 2865,
+   "frame": 3,
+   "clock": 113,
+   "read_clock": 113,
+   "ot": false,
+   "read_ot": false,
+   "elixir": 2,
+   "read_elixir": 2,
+   "hand": [
+    "baby-dragon",
+    "electro-giant",
+    "lightning",
+    "golden-knight"
+   ],
+   "read_hand": [
+    "baby-dragon",
+    "electro-giant",
+    "lightning",
+    "golden-knight"
+   ],
+   "towers": 6,
+   "correct": 4
+  },
+  {
+   "match": 2865,
+   "frame": 4,
+   "clock": 97,
+   "read_clock": 97,
+   "ot": false,
+   "read_ot": false,
+   "elixir": 3,
+   "read_elixir": 3,
+   "hand": [
+    "baby-dragon",
+    "electro-giant",
+    "lightning",
+    "guards"
+   ],
+   "read_hand": [
+    "baby-dragon",
+    "electro-giant",
+    "lightning",
+    "guards"
+   ],
+   "towers": 6,
+   "correct": 4
+  },
+  {
+   "match": 2865,
+   "frame": 5,
+   "clock": 80,
+   "read_clock": 80,
+   "ot": false,
+   "read_ot": false,
+   "elixir": 8,
+   "read_elixir": 8,
+   "hand": [
+    "baby-dragon",
+    "electro-giant",
+    "lightning",
+    "guards"
+   ],
+   "read_hand": [
+    "baby-dragon",
+    "electro-giant",
+    "lightning",
+    "guards"
+   ],
+   "towers": 6,
+   "correct": 4
+  },
+  {
+   "match": 2865,
+   "frame": 6,
+   "clock": 64,
+   "read_clock": 64,
+   "ot": false,
+   "read_ot": false,
+   "elixir": 4,
+   "read_elixir": 4,
+   "hand": [
+    "tornado",
+    "electro-giant",
+    "lightning",
+    "goblin-cage"
+   ],
+   "read_hand": [
+    "tornado",
+    "electro-giant",
+    "lightning",
+    "goblin-cage"
+   ],
+   "towers": 6,
+   "correct": 4
+  },
+  {
+   "match": 2865,
+   "frame": 7,
+   "clock": 48,
+   "read_clock": 48,
+   "ot": false,
+   "read_ot": false,
+   "elixir": 10,
+   "read_elixir": 10,
+   "hand": [
+    "tornado",
+    "electro-giant",
+    "lightning",
+    "golden-knight"
+   ],
+   "read_hand": [
+    "tornado",
+    "electro-giant",
+    "lightning",
+    "golden-knight"
+   ],
+   "towers": 6,
+   "correct": 4
+  },
+  {
+   "match": 2865,
+   "frame": 8,
+   "clock": 32,
+   "read_clock": 32,
+   "ot": false,
+   "read_ot": false,
+   "elixir": 8,
+   "read_elixir": 8,
+   "hand": [
+    "baby-dragon",
+    "guards",
+    "lightning",
+    "golden-knight"
+   ],
+   "read_hand": [
+    "baby-dragon",
+    "guards",
+    "lightning",
+    "golden-knight"
+   ],
+   "towers": 6,
+   "correct": 4
+  },
+  {
+   "match": 2865,
+   "frame": 9,
+   "clock": 16,
+   "read_clock": 16,
+   "ot": false,
+   "read_ot": false,
+   "elixir": 2,
+   "read_elixir": 2,
+   "hand": [
+    "tornado",
+    "ice-wizard",
+    "lightning",
+    "electro-giant"
+   ],
+   "read_hand": [
+    "tornado",
+    "ice-wizard",
+    "lightning",
+    "electro-giant"
+   ],
+   "towers": 6,
+   "correct": 4
+  },
+  {
+   "match": 2865,
+   "frame": 10,
+   "clock": 1,
+   "read_clock": 1,
+   "ot": false,
+   "read_ot": false,
+   "elixir": 3,
+   "read_elixir": 3,
+   "hand": [
+    "tornado",
+    "goblin-cage",
+    "lightning",
+    "electro-giant"
+   ],
+   "read_hand": [
+    "tornado",
+    "goblin-cage",
+    "lightning",
+    "electro-giant"
+   ],
+   "towers": 6,
+   "correct": 4
+  },
+  {
+   "match": 2865,
+   "frame": 11,
+   "clock": 104,
+   "read_clock": 104,
+   "ot": true,
+   "read_ot": true,
+   "elixir": 9,
+   "read_elixir": 9,
+   "hand": [
+    "tornado",
+    "guards",
+    "lightning",
+    "electro-giant"
+   ],
+   "read_hand": [
+    "tornado",
+    "guards",
+    "lightning",
+    "electro-giant"
+   ],
+   "towers": 6,
+   "correct": 4
+  },
+  {
+   "match": 2865,
+   "frame": 12,
+   "clock": 87,
+   "read_clock": 87,
+   "ot": true,
+   "read_ot": true,
+   "elixir": 3,
+   "read_elixir": 3,
+   "hand": [
+    "golden-knight",
+    "guards",
+    "lightning",
+    "goblin-cage"
+   ],
+   "read_hand": [
+    "golden-knight",
+    "guards",
+    "lightning",
+    "goblin-cage"
+   ],
+   "towers": 6,
+   "correct": 4
+  },
+  {
+   "match": 2865,
+   "frame": 13,
+   "clock": 71,
+   "read_clock": 71,
+   "ot": true,
+   "read_ot": true,
+   "elixir": 7,
+   "read_elixir": 7,
+   "hand": [
+    "ice-wizard",
+    "tornado",
+    "lightning",
+    "goblin-cage"
+   ],
+   "read_hand": [
+    "ice-wizard",
+    "tornado",
+    "lightning",
+    "goblin-cage"
+   ],
+   "towers": 6,
+   "correct": 4
+  },
+  {
+   "match": 2865,
+   "frame": 14,
+   "clock": 55,
+   "read_clock": 55,
+   "ot": true,
+   "read_ot": true,
+   "elixir": 3,
+   "read_elixir": 3,
+   "hand": [
+    "golden-knight",
+    "tornado",
+    "lightning",
+    "goblin-cage"
+   ],
+   "read_hand": [
+    "golden-knight",
+    "tornado",
+    "lightning",
+    "goblin-cage"
+   ],
+   "towers": 6,
+   "correct": 4
+  },
+  {
+   "match": 2865,
+   "frame": 15,
+   "clock": 39,
+   "read_clock": 39,
+   "ot": true,
+   "read_ot": true,
+   "elixir": 8,
+   "read_elixir": 8,
+   "hand": [
+    "ice-wizard",
+    "electro-giant",
+    "lightning",
+    "goblin-cage"
+   ],
+   "read_hand": [
+    "ice-wizard",
+    "electro-giant",
+    "lightning",
+    "goblin-cage"
+   ],
+   "towers": 6,
+   "correct": 4
+  },
+  {
+   "match": 4438,
+   "frame": 0,
+   "clock": 162,
+   "read_clock": 162,
+   "ot": false,
+   "read_ot": false,
+   "elixir": 9,
+   "read_elixir": 9,
+   "hand": [
+    "minions",
+    "zap",
+    "bandit",
+    "fireball"
+   ],
+   "read_hand": [
+    "minions",
+    "zap",
+    "bandit",
+    "fireball"
+   ],
+   "towers": 6,
+   "correct": 4
+  },
+  {
+   "match": 4438,
+   "frame": 1,
+   "clock": 152,
+   "read_clock": 152,
+   "ot": false,
+   "read_ot": false,
+   "elixir": 9,
+   "read_elixir": 9,
+   "hand": [
+    "minions",
+    "zap",
+    "pekka",
+    "fireball"
+   ],
+   "read_hand": [
+    "minions",
+    "zap",
+    "pekka",
+    "fireball"
+   ],
+   "towers": 6,
+   "correct": 4
+  },
+  {
+   "match": 4438,
+   "frame": 2,
+   "clock": 143,
+   "read_clock": 143,
+   "ot": false,
+   "read_ot": false,
+   "elixir": 2,
+   "read_elixir": 2,
+   "hand": [
+    "electro-wizard",
+    "zap",
+    "battle-ram",
+    "fireball"
+   ],
+   "read_hand": [
+    "electro-wizard",
+    "zap",
+    "battle-ram",
+    "fireball"
+   ],
+   "towers": 6,
+   "correct": 4
+  },
+  {
+   "match": 4438,
+   "frame": 3,
+   "clock": 133,
+   "read_clock": 133,
+   "ot": false,
+   "read_ot": false,
+   "elixir": 6,
+   "read_elixir": 6,
+   "hand": [
+    "electro-wizard",
+    "zap",
+    "battle-ram",
+    "fireball"
+   ],
+   "read_hand": [
+    "electro-wizard",
+    "zap",
+    "battle-ram",
+    "fireball"
+   ],
+   "towers": 6,
+   "correct": 4
+  },
+  {
+   "match": 4438,
+   "frame": 4,
+   "clock": 123,
+   "read_clock": 123,
+   "ot": false,
+   "read_ot": false,
+   "elixir": 1,
+   "read_elixir": 1,
+   "hand": [
+    "royal-ghost",
+    "zap",
+    "bandit",
+    "fireball"
+   ],
+   "read_hand": [
+    "royal-ghost",
+    "zap",
+    "bandit",
+    "fireball"
+   ],
+   "towers": 6,
+   "correct": 4
+  },
+  {
+   "match": 4438,
+   "frame": 5,
+   "clock": 114,
+   "read_clock": 114,
+   "ot": false,
+   "read_ot": false,
+   "elixir": 5,
+   "read_elixir": 5,
+   "hand": [
+    "royal-ghost",
+    "zap",
+    "bandit",
+    "fireball"
+   ],
+   "read_hand": [
+    "royal-ghost",
+    "zap",
+    "bandit",
+    "fireball"
+   ],
+   "towers": 6,
+   "correct": 4
+  },
+  {
+   "match": 4438,
+   "frame": 6,
+   "clock": 104,
+   "read_clock": 104,
+   "ot": false,
+   "read_ot": false,
+   "elixir": 8,
+   "read_elixir": 8,
+   "hand": [
+    "royal-ghost",
+    "zap",
+    "bandit",
+    "fireball"
+   ],
+   "read_hand": [
+    "royal-ghost",
+    "zap",
+    "bandit",
+    "fireball"
+   ],
+   "towers": 5,
+   "correct": 4
+  },
+  {
+   "match": 4438,
+   "frame": 7,
+   "clock": 94,
+   "read_clock": 94,
+   "ot": false,
+   "read_ot": false,
+   "elixir": 8,
+   "read_elixir": 8,
+   "hand": [
+    "pekka",
+    "zap",
+    "bandit",
+    "fireball"
+   ],
+   "read_hand": [
+    "pekka",
+    "zap",
+    "bandit",
+    "fireball"
+   ],
+   "towers": 5,
+   "correct": 4
+  },
+  {
+   "match": 4438,
+   "frame": 8,
+   "clock": 85,
+   "read_clock": 85,
+   "ot": false,
+   "read_ot": false,
+   "elixir": 9,
+   "read_elixir": 9,
+   "hand": [
+    "pekka",
+    "zap",
+    "minions",
+    "fireball"
+   ],
+   "read_hand": [
+    "pekka",
+    "zap",
+    "minions",
+    "fireball"
+   ],
+   "towers": 5,
+   "correct": 4
+  },
+  {
+   "match": 4438,
+   "frame": 9,
+   "clock": 75,
+   "read_clock": 75,
+   "ot": false,
+   "read_ot": false,
+   "elixir": 8,
+   "read_elixir": 8,
+   "hand": [
+    "pekka",
+    "zap",
+    "electro-wizard",
+    "fireball"
+   ],
+   "read_hand": [
+    "pekka",
+    "zap",
+    "electro-wizard",
+    "fireball"
+   ],
+   "towers": 5,
+   "correct": 4
+  },
+  {
+   "match": 4438,
+   "frame": 10,
+   "clock": 65,
+   "read_clock": 65,
+   "ot": false,
+   "read_ot": false,
+   "elixir": 3,
+   "read_elixir": 3,
+   "hand": [
+    "battle-ram",
+    "zap",
+    "electro-wizard",
+    "fireball"
+   ],
+   "read_hand": [
+    "battle-ram",
+    "zap",
+    "electro-wizard",
+    "fireball"
+   ],
+   "towers": 5,
+   "correct": 4
+  },
+  {
+   "match": 4438,
+   "frame": 11,
+   "clock": 55,
+   "read_clock": 55,
+   "ot": false,
+   "read_ot": false,
+   "elixir": 1,
+   "read_elixir": 1,
+   "hand": [
+    "bandit",
+    "zap",
+    "royal-ghost",
+    "fireball"
+   ],
+   "read_hand": [
+    "bandit",
+    "zap",
+    "royal-ghost",
+    "fireball"
+   ],
+   "towers": 5,
+   "correct": 4
+  },
+  {
+   "match": 4438,
+   "frame": 12,
+   "clock": 46,
+   "read_clock": 46,
+   "ot": false,
+   "read_ot": false,
+   "elixir": 5,
+   "read_elixir": 5,
+   "hand": [
+    "bandit",
+    "zap",
+    "minions",
+    "fireball"
+   ],
+   "read_hand": [
+    "bandit",
+    "zap",
+    "minions",
+    "fireball"
+   ],
+   "towers": 5,
+   "correct": 4
+  },
+  {
+   "match": 4438,
+   "frame": 13,
+   "clock": 35,
+   "read_clock": 35,
+   "ot": false,
+   "read_ot": false,
+   "elixir": 6,
+   "read_elixir": 6,
+   "hand": [
+    "electro-wizard",
+    "zap",
+    "pekka",
+    "fireball"
+   ],
+   "read_hand": [
+    "electro-wizard",
+    "zap",
+    "pekka",
+    "fireball"
+   ],
+   "towers": 5,
+   "correct": 4
+  },
+  {
+   "match": 4438,
+   "frame": 14,
+   "clock": 25,
+   "read_clock": 25,
+   "ot": false,
+   "read_ot": false,
+   "elixir": 5,
+   "read_elixir": 5,
+   "hand": [
+    "electro-wizard",
+    "zap",
+    "battle-ram",
+    "fireball"
+   ],
+   "read_hand": [
+    "electro-wizard",
+    "zap",
+    "battle-ram",
+    "fireball"
+   ],
+   "towers": 5,
+   "correct": 4
+  },
+  {
+   "match": 4438,
+   "frame": 15,
+   "clock": 15,
+   "read_clock": 15,
+   "ot": false,
+   "read_ot": false,
+   "elixir": 3,
+   "read_elixir": 3,
+   "hand": [
+    "royal-ghost",
+    "bandit",
+    "minions",
+    "fireball"
+   ],
+   "read_hand": [
+    "royal-ghost",
+    "bandit",
+    "minions",
+    "fireball"
+   ],
+   "towers": 5,
+   "correct": 4
+  }
+ ]
+}

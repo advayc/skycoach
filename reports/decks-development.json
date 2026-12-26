@@ -1,0 +1,679 @@
+{
+ "sha": "cfcf165fa6fb0499aa75b49fc5936efec556ca61",
+ "seed": 214748,
+ "summary": {
+  "videos": 11,
+  "frames": 704,
+  "sides": 22,
+  "slots": 5346,
+  "in_deck": 5346,
+  "matched": 176,
+  "expected": 176,
+  "exact": 22,
+  "unique": 74,
+  "recovered": 74,
+  "unknown": []
+ },
+ "sides": [
+  {
+   "match": 1295,
+   "side": 0,
+   "expected": [
+    "firecracker",
+    "barbarian-barrel",
+    "royal-hogs",
+    "flying-machine",
+    "royal-ghost",
+    "barbarians",
+    "goblin-gang",
+    "arrows"
+   ],
+   "seen": [
+    "goblin-gang",
+    "arrows",
+    "barbarians",
+    "barbarian-barrel",
+    "royal-hogs",
+    "royal-ghost",
+    "flying-machine",
+    "firecracker"
+   ],
+   "hits": 8,
+   "missing": [],
+   "wrong": [],
+   "likely": 254,
+   "slots": 254,
+   "frames": 64
+  },
+  {
+   "match": 1295,
+   "side": 1,
+   "expected": [
+    "pekka",
+    "magic-archer",
+    "barbarians",
+    "electro-wizard",
+    "royal-ghost",
+    "zap",
+    "fireball",
+    "bandit"
+   ],
+   "seen": [
+    "barbarians",
+    "magic-archer",
+    "zap",
+    "bandit",
+    "electro-wizard",
+    "fireball",
+    "pekka",
+    "royal-ghost"
+   ],
+   "hits": 8,
+   "missing": [],
+   "wrong": [],
+   "likely": 217,
+   "slots": 217,
+   "frames": 64
+  },
+  {
+   "match": 3889,
+   "side": 0,
+   "expected": [
+    "battle-ram",
+    "golden-knight",
+    "royal-ghost",
+    "pekka",
+    "mother-witch",
+    "fireball",
+    "zap",
+    "electro-wizard"
+   ],
+   "seen": [
+    "fireball",
+    "electro-wizard",
+    "zap",
+    "battle-ram",
+    "mother-witch",
+    "royal-ghost",
+    "pekka",
+    "golden-knight"
+   ],
+   "hits": 8,
+   "missing": [],
+   "wrong": [],
+   "likely": 252,
+   "slots": 252,
+   "frames": 64
+  },
+  {
+   "match": 3889,
+   "side": 1,
+   "expected": [
+    "battle-ram",
+    "wizard",
+    "elite-barbarians",
+    "giant-skeleton",
+    "mother-witch",
+    "zappies",
+    "vines",
+    "barbarian-barrel"
+   ],
+   "seen": [
+    "giant-skeleton",
+    "wizard",
+    "zappies",
+    "mother-witch",
+    "vines",
+    "elite-barbarians",
+    "battle-ram",
+    "barbarian-barrel"
+   ],
+   "hits": 8,
+   "missing": [],
+   "wrong": [],
+   "likely": 241,
+   "slots": 241,
+   "frames": 64
+  },
+  {
+   "match": 294,
+   "side": 0,
+   "expected": [
+    "battle-ram",
+    "bandit",
+    "golden-knight",
+    "zap",
+    "magic-archer",
+    "fireball",
+    "electro-wizard",
+    "pekka"
+   ],
+   "seen": [
+    "electro-wizard",
+    "bandit",
+    "battle-ram",
+    "magic-archer",
+    "fireball",
+    "pekka",
+    "zap",
+    "golden-knight"
+   ],
+   "hits": 8,
+   "missing": [],
+   "wrong": [],
+   "likely": 252,
+   "slots": 252,
+   "frames": 64
+  },
+  {
+   "match": 294,
+   "side": 1,
+   "expected": [
+    "giant-snowball",
+    "knight",
+    "furnace",
+    "goblin-drill",
+    "graveyard",
+    "cannon",
+    "poison",
+    "goblin-barrel"
+   ],
+   "seen": [
+    "knight",
+    "goblin-drill",
+    "cannon",
+    "poison",
+    "giant-snowball",
+    "graveyard",
+    "furnace",
+    "goblin-barrel"
+   ],
+   "hits": 8,
+   "missing": [],
+   "wrong": [],
+   "likely": 242,
+   "slots": 242,
+   "frames": 64
+  },
+  {
+   "match": 10599,
+   "side": 0,
+   "expected": [
+    "minion-horde",
+    "mini-pekka",
+    "zap",
+    "freeze",
+    "spear-goblins",
+    "giant",
+    "sparky",
+    "bomber"
+   ],
+   "seen": [
+    "zap",
+    "mini-pekka",
+    "giant",
+    "sparky",
+    "bomber",
+    "freeze",
+    "minion-horde",
+    "spear-goblins"
+   ],
+   "hits": 8,
+   "missing": [],
+   "wrong": [],
+   "likely": 255,
+   "slots": 255,
+   "frames": 64
+  },
+  {
+   "match": 10599,
+   "side": 1,
+   "expected": [
+    "battle-ram",
+    "wizard",
+    "royal-ghost",
+    "pekka",
+    "zap",
+    "electro-wizard",
+    "bandit",
+    "fireball"
+   ],
+   "seen": [
+    "wizard",
+    "zap",
+    "royal-ghost",
+    "electro-wizard",
+    "fireball",
+    "bandit",
+    "pekka",
+    "battle-ram"
+   ],
+   "hits": 8,
+   "missing": [],
+   "wrong": [],
+   "likely": 253,
+   "slots": 253,
+   "frames": 64
+  },
+  {
+   "match": 3933,
+   "side": 0,
+   "expected": [
+    "battle-ram",
+    "magic-archer",
+    "royal-ghost",
+    "pekka",
+    "bandit",
+    "fireball",
+    "electro-wizard",
+    "zap"
+   ],
+   "seen": [
+    "pekka",
+    "bandit",
+    "magic-archer",
+    "electro-wizard",
+    "zap",
+    "fireball",
+    "royal-ghost",
+    "battle-ram"
+   ],
+   "hits": 8,
+   "missing": [],
+   "wrong": [],
+   "likely": 255,
+   "slots": 255,
+   "frames": 64
+  },
+  {
+   "match": 3933,
+   "side": 1,
+   "expected": [
+    "battle-ram",
+    "magic-archer",
+    "royal-ghost",
+    "fireball",
+    "pekka",
+    "bandit",
+    "electro-wizard",
+    "zap"
+   ],
+   "seen": [
+    "magic-archer",
+    "zap",
+    "pekka",
+    "fireball",
+    "battle-ram",
+    "royal-ghost",
+    "bandit",
+    "electro-wizard"
+   ],
+   "hits": 8,
+   "missing": [],
+   "wrong": [],
+   "likely": 242,
+   "slots": 242,
+   "frames": 64
+  },
+  {
+   "match": 9203,
+   "side": 0,
+   "expected": [
+    "firecracker",
+    "mighty-miner",
+    "tesla",
+    "barbarian-barrel",
+    "electro-spirit",
+    "skeletons",
+    "earthquake",
+    "hog-rider"
+   ],
+   "seen": [
+    "earthquake",
+    "firecracker",
+    "barbarian-barrel",
+    "tesla",
+    "hog-rider",
+    "electro-spirit",
+    "skeletons",
+    "mighty-miner"
+   ],
+   "hits": 8,
+   "missing": [],
+   "wrong": [],
+   "likely": 253,
+   "slots": 253,
+   "frames": 64
+  },
+  {
+   "match": 9203,
+   "side": 1,
+   "expected": [
+    "wall-breakers",
+    "magic-archer",
+    "bats",
+    "miner",
+    "ronin",
+    "fire-spirit",
+    "royal-delivery",
+    "bomb-tower"
+   ],
+   "seen": [
+    "magic-archer",
+    "bats",
+    "ronin",
+    "fire-spirit",
+    "bomb-tower",
+    "royal-delivery",
+    "miner",
+    "wall-breakers"
+   ],
+   "hits": 8,
+   "missing": [],
+   "wrong": [],
+   "likely": 201,
+   "slots": 201,
+   "frames": 64
+  },
+  {
+   "match": 9275,
+   "side": 0,
+   "expected": [
+    "royal-hogs",
+    "ice-spirit",
+    "archer-queen",
+    "skeletons",
+    "cannon",
+    "the-log",
+    "earthquake",
+    "royal-delivery"
+   ],
+   "seen": [
+    "earthquake",
+    "cannon",
+    "royal-delivery",
+    "the-log",
+    "ice-spirit",
+    "royal-hogs",
+    "skeletons",
+    "archer-queen"
+   ],
+   "hits": 8,
+   "missing": [],
+   "wrong": [],
+   "likely": 255,
+   "slots": 255,
+   "frames": 64
+  },
+  {
+   "match": 9275,
+   "side": 1,
+   "expected": [
+    "cannon",
+    "mighty-miner",
+    "firecracker",
+    "hog-rider",
+    "skeletons",
+    "ice-spirit",
+    "the-log",
+    "earthquake"
+   ],
+   "seen": [
+    "earthquake",
+    "hog-rider",
+    "skeletons",
+    "the-log",
+    "mighty-miner",
+    "ice-spirit",
+    "firecracker",
+    "cannon"
+   ],
+   "hits": 8,
+   "missing": [],
+   "wrong": [],
+   "likely": 235,
+   "slots": 235,
+   "frames": 64
+  },
+  {
+   "match": 8872,
+   "side": 0,
+   "expected": [
+    "dart-goblin",
+    "goblin-barrel",
+    "goblin-gang",
+    "prince",
+    "the-log",
+    "princess",
+    "rocket",
+    "rascals"
+   ],
+   "seen": [
+    "princess",
+    "rocket",
+    "prince",
+    "dart-goblin",
+    "goblin-barrel",
+    "the-log",
+    "goblin-gang",
+    "rascals"
+   ],
+   "hits": 8,
+   "missing": [],
+   "wrong": [],
+   "likely": 256,
+   "slots": 256,
+   "frames": 64
+  },
+  {
+   "match": 8872,
+   "side": 1,
+   "expected": [
+    "skeleton-army",
+    "mini-pekka",
+    "witch",
+    "miner",
+    "electro-wizard",
+    "zappies",
+    "baby-dragon",
+    "tombstone"
+   ],
+   "seen": [
+    "baby-dragon",
+    "skeleton-army",
+    "mini-pekka",
+    "electro-wizard",
+    "tombstone",
+    "miner",
+    "zappies",
+    "witch"
+   ],
+   "hits": 8,
+   "missing": [],
+   "wrong": [],
+   "likely": 222,
+   "slots": 222,
+   "frames": 64
+  },
+  {
+   "match": 6345,
+   "side": 0,
+   "expected": [
+    "mega-knight",
+    "valkyrie",
+    "witch",
+    "arrows",
+    "hog-rider",
+    "bats",
+    "goblin-barrel",
+    "tesla"
+   ],
+   "seen": [
+    "arrows",
+    "mega-knight",
+    "witch",
+    "tesla",
+    "valkyrie",
+    "bats",
+    "hog-rider",
+    "goblin-barrel"
+   ],
+   "hits": 8,
+   "missing": [],
+   "wrong": [],
+   "likely": 252,
+   "slots": 252,
+   "frames": 64
+  },
+  {
+   "match": 6345,
+   "side": 1,
+   "expected": [
+    "tesla",
+    "berserker",
+    "little-prince",
+    "skeletons",
+    "ice-spirit",
+    "earthquake",
+    "hog-rider",
+    "the-log"
+   ],
+   "seen": [
+    "earthquake",
+    "little-prince",
+    "ice-spirit",
+    "skeletons",
+    "hog-rider",
+    "berserker",
+    "tesla",
+    "the-log"
+   ],
+   "hits": 8,
+   "missing": [],
+   "wrong": [],
+   "likely": 237,
+   "slots": 237,
+   "frames": 64
+  },
+  {
+   "match": 6569,
+   "side": 0,
+   "expected": [
+    "royal-giant",
+    "barbarian-barrel",
+    "royal-ghost",
+    "hunter",
+    "fisherman",
+    "skeletons",
+    "electro-spirit",
+    "fireball"
+   ],
+   "seen": [
+    "royal-ghost",
+    "royal-giant",
+    "skeletons",
+    "fireball",
+    "electro-spirit",
+    "hunter",
+    "barbarian-barrel",
+    "fisherman"
+   ],
+   "hits": 8,
+   "missing": [],
+   "wrong": [],
+   "likely": 254,
+   "slots": 254,
+   "frames": 64
+  },
+  {
+   "match": 6569,
+   "side": 1,
+   "expected": [
+    "elite-barbarians",
+    "boss-bandit",
+    "minion-horde",
+    "guards",
+    "hog-rider",
+    "zap",
+    "executioner",
+    "freeze"
+   ],
+   "seen": [
+    "guards",
+    "freeze",
+    "executioner",
+    "minion-horde",
+    "elite-barbarians",
+    "hog-rider",
+    "zap",
+    "boss-bandit"
+   ],
+   "hits": 8,
+   "missing": [],
+   "wrong": [],
+   "likely": 230,
+   "slots": 230,
+   "frames": 64
+  },
+  {
+   "match": 2759,
+   "side": 0,
+   "expected": [
+    "giant-snowball",
+    "goblin-drill",
+    "knight",
+    "ice-spirit",
+    "goblin-demolisher",
+    "the-log",
+    "cannon",
+    "poison"
+   ],
+   "seen": [
+    "the-log",
+    "giant-snowball",
+    "knight",
+    "ice-spirit",
+    "cannon",
+    "poison",
+    "goblin-drill",
+    "goblin-demolisher"
+   ],
+   "hits": 8,
+   "missing": [],
+   "wrong": [],
+   "likely": 254,
+   "slots": 254,
+   "frames": 64
+  },
+  {
+   "match": 2759,
+   "side": 1,
+   "expected": [
+    "skeleton-barrel",
+    "mini-pekka",
+    "executioner",
+    "dart-goblin",
+    "ronin",
+    "giant-snowball",
+    "vines",
+    "barbarian-barrel"
+   ],
+   "seen": [
+    "dart-goblin",
+    "executioner",
+    "ronin",
+    "giant-snowball",
+    "vines",
+    "mini-pekka",
+    "barbarian-barrel",
+    "skeleton-barrel"
+   ],
+   "hits": 8,
+   "missing": [],
+   "wrong": [],
+   "likely": 234,
+   "slots": 234,
+   "frames": 64
+  }
+ ]
+}

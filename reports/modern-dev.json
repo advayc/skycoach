@@ -1,0 +1,1834 @@
+{
+ "single": {
+  "summary": {
+   "method": "single",
+   "backend": "Core ML",
+   "threshold": 0.28,
+   "adapted": false,
+   "passes": 1,
+   "replays": 11,
+   "frames": 704,
+   "active": 703,
+   "play_frames": 202,
+   "hand_cost_conflicts": 0,
+   "annotated": 33,
+   "strong": 82,
+   "correct": 39,
+   "correct_type": 39,
+   "detections": 674,
+   "roster_possible": 655,
+   "unknown": 297
+  },
+  "examples": [
+   {
+    "match": 1295,
+    "frame": 18,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "flying-machine"
+     ],
+     [
+      0,
+      "goblins"
+     ],
+     [
+      0,
+      "spear-goblins"
+     ],
+     [
+      1,
+      "barbarians"
+     ],
+     [
+      1,
+      "magic-archer"
+     ],
+     [
+      1,
+      "royal-ghost"
+     ]
+    ],
+    "predicted": [
+     [
+      0,
+      "flying-machine"
+     ],
+     [
+      1,
+      "barbarians"
+     ]
+    ],
+    "both": 2,
+    "type_only": 2
+   },
+   {
+    "match": 1295,
+    "frame": 38,
+    "active": true,
+    "reference": [],
+    "predicted": [],
+    "both": 0,
+    "type_only": 0
+   },
+   {
+    "match": 1295,
+    "frame": 55,
+    "active": true,
+    "reference": [
+     [
+      1,
+      "magic-archer"
+     ]
+    ],
+    "predicted": [],
+    "both": 0,
+    "type_only": 0
+   },
+   {
+    "match": 3889,
+    "frame": 18,
+    "active": true,
+    "reference": [
+     [
+      1,
+      "battle-ram"
+     ],
+     [
+      1,
+      "zappies"
+     ]
+    ],
+    "predicted": [
+     [
+      1,
+      "zappies"
+     ]
+    ],
+    "both": 1,
+    "type_only": 1
+   },
+   {
+    "match": 3889,
+    "frame": 38,
+    "active": true,
+    "reference": [
+     [
+      1,
+      "barbarians"
+     ]
+    ],
+    "predicted": [
+     [
+      1,
+      "barbarians"
+     ]
+    ],
+    "both": 1,
+    "type_only": 1
+   },
+   {
+    "match": 3889,
+    "frame": 55,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "battle-ram"
+     ],
+     [
+      0,
+      "pekka"
+     ],
+     [
+      1,
+      "zappies"
+     ]
+    ],
+    "predicted": [
+     [
+      1,
+      "zappies"
+     ]
+    ],
+    "both": 1,
+    "type_only": 1
+   },
+   {
+    "match": 294,
+    "frame": 18,
+    "active": true,
+    "reference": [
+     [
+      1,
+      "furnace"
+     ]
+    ],
+    "predicted": [],
+    "both": 0,
+    "type_only": 0
+   },
+   {
+    "match": 294,
+    "frame": 38,
+    "active": true,
+    "reference": [],
+    "predicted": [],
+    "both": 0,
+    "type_only": 0
+   },
+   {
+    "match": 294,
+    "frame": 55,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "barbarians"
+     ],
+     [
+      1,
+      "cannon"
+     ],
+     [
+      1,
+      "furnace"
+     ]
+    ],
+    "predicted": [
+     [
+      1,
+      "cannon"
+     ]
+    ],
+    "both": 1,
+    "type_only": 1
+   },
+   {
+    "match": 10599,
+    "frame": 18,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "mini-pekka"
+     ]
+    ],
+    "predicted": [],
+    "both": 0,
+    "type_only": 0
+   },
+   {
+    "match": 10599,
+    "frame": 38,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "giant"
+     ],
+     [
+      1,
+      "bandit"
+     ],
+     [
+      1,
+      "wizard"
+     ]
+    ],
+    "predicted": [],
+    "both": 0,
+    "type_only": 0
+   },
+   {
+    "match": 10599,
+    "frame": 55,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "bomber"
+     ],
+     [
+      0,
+      "mini-pekka"
+     ]
+    ],
+    "predicted": [],
+    "both": 0,
+    "type_only": 0
+   },
+   {
+    "match": 3933,
+    "frame": 18,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "pekka"
+     ],
+     [
+      1,
+      "pekka"
+     ]
+    ],
+    "predicted": [
+     [
+      0,
+      "pekka"
+     ],
+     [
+      1,
+      "pekka"
+     ]
+    ],
+    "both": 2,
+    "type_only": 2
+   },
+   {
+    "match": 3933,
+    "frame": 38,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "magic-archer"
+     ]
+    ],
+    "predicted": [],
+    "both": 0,
+    "type_only": 0
+   },
+   {
+    "match": 3933,
+    "frame": 55,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "pekka"
+     ],
+     [
+      1,
+      "bandit"
+     ],
+     [
+      1,
+      "pekka"
+     ]
+    ],
+    "predicted": [
+     [
+      0,
+      "pekka"
+     ],
+     [
+      1,
+      "bandit"
+     ],
+     [
+      1,
+      "pekka"
+     ]
+    ],
+    "both": 3,
+    "type_only": 3
+   },
+   {
+    "match": 9203,
+    "frame": 18,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "barbarians"
+     ],
+     [
+      0,
+      "firecracker"
+     ]
+    ],
+    "predicted": [],
+    "both": 0,
+    "type_only": 0
+   },
+   {
+    "match": 9203,
+    "frame": 38,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "barbarians"
+     ],
+     [
+      0,
+      "firecracker"
+     ],
+     [
+      0,
+      "mighty-miner"
+     ],
+     [
+      1,
+      "magic-archer"
+     ]
+    ],
+    "predicted": [
+     [
+      0,
+      "barbarians"
+     ],
+     [
+      0,
+      "firecracker"
+     ]
+    ],
+    "both": 2,
+    "type_only": 2
+   },
+   {
+    "match": 9203,
+    "frame": 55,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "firecracker"
+     ],
+     [
+      0,
+      "mighty-miner"
+     ],
+     [
+      1,
+      "magic-archer"
+     ],
+     [
+      1,
+      "miner"
+     ]
+    ],
+    "predicted": [
+     [
+      0,
+      "firecracker"
+     ],
+     [
+      0,
+      "mighty-miner"
+     ]
+    ],
+    "both": 2,
+    "type_only": 2
+   },
+   {
+    "match": 9275,
+    "frame": 18,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "archer-queen"
+     ],
+     [
+      0,
+      "cannon"
+     ],
+     [
+      0,
+      "ice-spirit"
+     ],
+     [
+      0,
+      "skeletons"
+     ],
+     [
+      1,
+      "firecracker"
+     ],
+     [
+      1,
+      "hog-rider"
+     ],
+     [
+      1,
+      "mighty-miner"
+     ]
+    ],
+    "predicted": [
+     [
+      0,
+      "cannon"
+     ],
+     [
+      0,
+      "ice-spirit"
+     ],
+     [
+      0,
+      "skeletons"
+     ],
+     [
+      1,
+      "firecracker"
+     ],
+     [
+      1,
+      "mighty-miner"
+     ],
+     [
+      1,
+      "skeletons"
+     ]
+    ],
+    "both": 5,
+    "type_only": 5
+   },
+   {
+    "match": 9275,
+    "frame": 38,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "archer-queen"
+     ],
+     [
+      0,
+      "cannon"
+     ],
+     [
+      1,
+      "firecracker"
+     ]
+    ],
+    "predicted": [
+     [
+      0,
+      "cannon"
+     ],
+     [
+      1,
+      "firecracker"
+     ]
+    ],
+    "both": 2,
+    "type_only": 2
+   },
+   {
+    "match": 9275,
+    "frame": 55,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "cannon"
+     ]
+    ],
+    "predicted": [
+     [
+      0,
+      "cannon"
+     ]
+    ],
+    "both": 1,
+    "type_only": 1
+   },
+   {
+    "match": 8872,
+    "frame": 18,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "rascals"
+     ],
+     [
+      1,
+      "miner"
+     ],
+     [
+      1,
+      "tombstone"
+     ]
+    ],
+    "predicted": [
+     [
+      0,
+      "rascals"
+     ],
+     [
+      1,
+      "miner"
+     ],
+     [
+      1,
+      "tombstone"
+     ]
+    ],
+    "both": 3,
+    "type_only": 3
+   },
+   {
+    "match": 8872,
+    "frame": 38,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "goblins"
+     ],
+     [
+      0,
+      "spear-goblins"
+     ],
+     [
+      1,
+      "skeletons"
+     ],
+     [
+      1,
+      "witch"
+     ]
+    ],
+    "predicted": [
+     [
+      0,
+      "goblins"
+     ],
+     [
+      1,
+      "skeletons"
+     ],
+     [
+      1,
+      "witch"
+     ]
+    ],
+    "both": 3,
+    "type_only": 3
+   },
+   {
+    "match": 8872,
+    "frame": 55,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "princess"
+     ],
+     [
+      1,
+      "skeletons"
+     ],
+     [
+      1,
+      "witch"
+     ],
+     [
+      1,
+      "zappies"
+     ]
+    ],
+    "predicted": [
+     [
+      1,
+      "electro-wizard"
+     ],
+     [
+      1,
+      "skeletons"
+     ],
+     [
+      1,
+      "witch"
+     ],
+     [
+      1,
+      "zappies"
+     ]
+    ],
+    "both": 3,
+    "type_only": 3
+   },
+   {
+    "match": 6345,
+    "frame": 18,
+    "active": true,
+    "reference": [],
+    "predicted": [],
+    "both": 0,
+    "type_only": 0
+   },
+   {
+    "match": 6345,
+    "frame": 38,
+    "active": true,
+    "reference": [
+     [
+      1,
+      "little-prince"
+     ],
+     [
+      1,
+      "tesla"
+     ]
+    ],
+    "predicted": [],
+    "both": 0,
+    "type_only": 0
+   },
+   {
+    "match": 6345,
+    "frame": 55,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "skeletons"
+     ],
+     [
+      0,
+      "witch"
+     ],
+     [
+      1,
+      "little-prince"
+     ],
+     [
+      1,
+      "tesla"
+     ]
+    ],
+    "predicted": [
+     [
+      1,
+      "little-prince"
+     ]
+    ],
+    "both": 1,
+    "type_only": 1
+   },
+   {
+    "match": 6569,
+    "frame": 18,
+    "active": true,
+    "reference": [
+     [
+      1,
+      "elite-barbarians"
+     ]
+    ],
+    "predicted": [],
+    "both": 0,
+    "type_only": 0
+   },
+   {
+    "match": 6569,
+    "frame": 38,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "hunter"
+     ],
+     [
+      1,
+      "boss-bandit"
+     ],
+     [
+      1,
+      "executioner"
+     ]
+    ],
+    "predicted": [
+     [
+      1,
+      "executioner"
+     ]
+    ],
+    "both": 1,
+    "type_only": 1
+   },
+   {
+    "match": 6569,
+    "frame": 55,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "royal-ghost"
+     ]
+    ],
+    "predicted": [],
+    "both": 0,
+    "type_only": 0
+   },
+   {
+    "match": 2759,
+    "frame": 18,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "cannon"
+     ],
+     [
+      1,
+      "dart-goblin"
+     ],
+     [
+      1,
+      "executioner"
+     ]
+    ],
+    "predicted": [
+     [
+      0,
+      "cannon"
+     ]
+    ],
+    "both": 1,
+    "type_only": 1
+   },
+   {
+    "match": 2759,
+    "frame": 38,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "cannon"
+     ],
+     [
+      1,
+      "dart-goblin"
+     ],
+     [
+      1,
+      "executioner"
+     ],
+     [
+      1,
+      "skeleton-barrel"
+     ]
+    ],
+    "predicted": [
+     [
+      0,
+      "cannon"
+     ],
+     [
+      1,
+      "skeleton-barrel"
+     ]
+    ],
+    "both": 2,
+    "type_only": 2
+   },
+   {
+    "match": 2759,
+    "frame": 55,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "goblin-demolisher"
+     ],
+     [
+      1,
+      "mini-pekka"
+     ],
+     [
+      1,
+      "skeleton-barrel"
+     ]
+    ],
+    "predicted": [
+     [
+      0,
+      "goblin-demolisher"
+     ],
+     [
+      1,
+      "skeleton-barrel"
+     ]
+    ],
+    "both": 2,
+    "type_only": 2
+   }
+  ]
+ },
+ "coach": {
+  "summary": {
+   "method": "coach",
+   "backend": "Core ML",
+   "threshold": 0.35,
+   "adapted": true,
+   "passes": 3,
+   "replays": 11,
+   "frames": 704,
+   "active": 703,
+   "play_frames": 240,
+   "hand_cost_conflicts": 0,
+   "annotated": 33,
+   "strong": 82,
+   "correct": 61,
+   "correct_type": 62,
+   "detections": 1249,
+   "roster_possible": 1203,
+   "unknown": 161
+  },
+  "examples": [
+   {
+    "match": 1295,
+    "frame": 18,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "flying-machine"
+     ],
+     [
+      0,
+      "goblins"
+     ],
+     [
+      0,
+      "spear-goblins"
+     ],
+     [
+      1,
+      "barbarians"
+     ],
+     [
+      1,
+      "magic-archer"
+     ],
+     [
+      1,
+      "royal-ghost"
+     ]
+    ],
+    "predicted": [
+     [
+      0,
+      "flying-machine"
+     ],
+     [
+      0,
+      "goblins"
+     ],
+     [
+      1,
+      "barbarians"
+     ],
+     [
+      1,
+      "royal-ghost"
+     ]
+    ],
+    "both": 4,
+    "type_only": 4
+   },
+   {
+    "match": 1295,
+    "frame": 38,
+    "active": true,
+    "reference": [],
+    "predicted": [],
+    "both": 0,
+    "type_only": 0
+   },
+   {
+    "match": 1295,
+    "frame": 55,
+    "active": true,
+    "reference": [
+     [
+      1,
+      "magic-archer"
+     ]
+    ],
+    "predicted": [
+     [
+      1,
+      "magic-archer"
+     ]
+    ],
+    "both": 1,
+    "type_only": 1
+   },
+   {
+    "match": 3889,
+    "frame": 18,
+    "active": true,
+    "reference": [
+     [
+      1,
+      "battle-ram"
+     ],
+     [
+      1,
+      "zappies"
+     ]
+    ],
+    "predicted": [
+     [
+      1,
+      "battle-ram"
+     ],
+     [
+      1,
+      "zappies"
+     ]
+    ],
+    "both": 2,
+    "type_only": 2
+   },
+   {
+    "match": 3889,
+    "frame": 38,
+    "active": true,
+    "reference": [
+     [
+      1,
+      "barbarians"
+     ]
+    ],
+    "predicted": [
+     [
+      1,
+      "barbarians"
+     ]
+    ],
+    "both": 1,
+    "type_only": 1
+   },
+   {
+    "match": 3889,
+    "frame": 55,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "battle-ram"
+     ],
+     [
+      0,
+      "pekka"
+     ],
+     [
+      1,
+      "zappies"
+     ]
+    ],
+    "predicted": [
+     [
+      0,
+      "battle-ram"
+     ],
+     [
+      1,
+      "zappies"
+     ]
+    ],
+    "both": 2,
+    "type_only": 2
+   },
+   {
+    "match": 294,
+    "frame": 18,
+    "active": true,
+    "reference": [
+     [
+      1,
+      "furnace"
+     ]
+    ],
+    "predicted": [],
+    "both": 0,
+    "type_only": 0
+   },
+   {
+    "match": 294,
+    "frame": 38,
+    "active": true,
+    "reference": [],
+    "predicted": [],
+    "both": 0,
+    "type_only": 0
+   },
+   {
+    "match": 294,
+    "frame": 55,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "barbarians"
+     ],
+     [
+      1,
+      "cannon"
+     ],
+     [
+      1,
+      "furnace"
+     ]
+    ],
+    "predicted": [
+     [
+      1,
+      "cannon"
+     ],
+     [
+      1,
+      "skeletons"
+     ]
+    ],
+    "both": 1,
+    "type_only": 1
+   },
+   {
+    "match": 10599,
+    "frame": 18,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "mini-pekka"
+     ]
+    ],
+    "predicted": [],
+    "both": 0,
+    "type_only": 0
+   },
+   {
+    "match": 10599,
+    "frame": 38,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "giant"
+     ],
+     [
+      1,
+      "bandit"
+     ],
+     [
+      1,
+      "wizard"
+     ]
+    ],
+    "predicted": [
+     [
+      1,
+      "bandit"
+     ]
+    ],
+    "both": 1,
+    "type_only": 1
+   },
+   {
+    "match": 10599,
+    "frame": 55,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "bomber"
+     ],
+     [
+      0,
+      "mini-pekka"
+     ]
+    ],
+    "predicted": [
+     [
+      0,
+      "mini-pekka"
+     ]
+    ],
+    "both": 1,
+    "type_only": 1
+   },
+   {
+    "match": 3933,
+    "frame": 18,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "pekka"
+     ],
+     [
+      1,
+      "pekka"
+     ]
+    ],
+    "predicted": [
+     [
+      1,
+      "pekka"
+     ]
+    ],
+    "both": 1,
+    "type_only": 2
+   },
+   {
+    "match": 3933,
+    "frame": 38,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "magic-archer"
+     ]
+    ],
+    "predicted": [
+     [
+      0,
+      "magic-archer"
+     ]
+    ],
+    "both": 1,
+    "type_only": 1
+   },
+   {
+    "match": 3933,
+    "frame": 55,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "pekka"
+     ],
+     [
+      1,
+      "bandit"
+     ],
+     [
+      1,
+      "pekka"
+     ]
+    ],
+    "predicted": [
+     [
+      0,
+      "pekka"
+     ],
+     [
+      1,
+      "bandit"
+     ],
+     [
+      1,
+      "pekka"
+     ]
+    ],
+    "both": 3,
+    "type_only": 3
+   },
+   {
+    "match": 9203,
+    "frame": 18,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "barbarians"
+     ],
+     [
+      0,
+      "firecracker"
+     ]
+    ],
+    "predicted": [
+     [
+      0,
+      "barbarians"
+     ],
+     [
+      0,
+      "firecracker"
+     ]
+    ],
+    "both": 2,
+    "type_only": 2
+   },
+   {
+    "match": 9203,
+    "frame": 38,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "barbarians"
+     ],
+     [
+      0,
+      "firecracker"
+     ],
+     [
+      0,
+      "mighty-miner"
+     ],
+     [
+      1,
+      "magic-archer"
+     ]
+    ],
+    "predicted": [
+     [
+      0,
+      "barbarians"
+     ],
+     [
+      0,
+      "firecracker"
+     ],
+     [
+      0,
+      "mighty-miner"
+     ]
+    ],
+    "both": 3,
+    "type_only": 3
+   },
+   {
+    "match": 9203,
+    "frame": 55,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "firecracker"
+     ],
+     [
+      0,
+      "mighty-miner"
+     ],
+     [
+      1,
+      "magic-archer"
+     ],
+     [
+      1,
+      "miner"
+     ]
+    ],
+    "predicted": [
+     [
+      0,
+      "firecracker"
+     ],
+     [
+      0,
+      "mighty-miner"
+     ],
+     [
+      1,
+      "miner"
+     ]
+    ],
+    "both": 3,
+    "type_only": 3
+   },
+   {
+    "match": 9275,
+    "frame": 18,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "archer-queen"
+     ],
+     [
+      0,
+      "cannon"
+     ],
+     [
+      0,
+      "ice-spirit"
+     ],
+     [
+      0,
+      "skeletons"
+     ],
+     [
+      1,
+      "firecracker"
+     ],
+     [
+      1,
+      "hog-rider"
+     ],
+     [
+      1,
+      "mighty-miner"
+     ]
+    ],
+    "predicted": [
+     [
+      0,
+      "archer-queen"
+     ],
+     [
+      0,
+      "cannon"
+     ],
+     [
+      0,
+      "ice-spirit"
+     ],
+     [
+      0,
+      "skeletons"
+     ],
+     [
+      1,
+      "firecracker"
+     ],
+     [
+      1,
+      "hog-rider"
+     ],
+     [
+      1,
+      "mighty-miner"
+     ],
+     [
+      1,
+      "skeletons"
+     ]
+    ],
+    "both": 7,
+    "type_only": 7
+   },
+   {
+    "match": 9275,
+    "frame": 38,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "archer-queen"
+     ],
+     [
+      0,
+      "cannon"
+     ],
+     [
+      1,
+      "firecracker"
+     ]
+    ],
+    "predicted": [
+     [
+      0,
+      "archer-queen"
+     ],
+     [
+      0,
+      "cannon"
+     ],
+     [
+      0,
+      "ice-spirit"
+     ],
+     [
+      1,
+      "firecracker"
+     ]
+    ],
+    "both": 3,
+    "type_only": 3
+   },
+   {
+    "match": 9275,
+    "frame": 55,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "cannon"
+     ]
+    ],
+    "predicted": [
+     [
+      0,
+      "cannon"
+     ],
+     [
+      1,
+      "hog-rider"
+     ]
+    ],
+    "both": 1,
+    "type_only": 1
+   },
+   {
+    "match": 8872,
+    "frame": 18,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "rascals"
+     ],
+     [
+      1,
+      "miner"
+     ],
+     [
+      1,
+      "tombstone"
+     ]
+    ],
+    "predicted": [
+     [
+      0,
+      "rascals"
+     ],
+     [
+      1,
+      "miner"
+     ],
+     [
+      1,
+      "tombstone"
+     ]
+    ],
+    "both": 3,
+    "type_only": 3
+   },
+   {
+    "match": 8872,
+    "frame": 38,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "goblins"
+     ],
+     [
+      0,
+      "spear-goblins"
+     ],
+     [
+      1,
+      "skeletons"
+     ],
+     [
+      1,
+      "witch"
+     ]
+    ],
+    "predicted": [
+     [
+      0,
+      "goblins"
+     ],
+     [
+      0,
+      "spear-goblins"
+     ],
+     [
+      1,
+      "skeletons"
+     ],
+     [
+      1,
+      "witch"
+     ]
+    ],
+    "both": 4,
+    "type_only": 4
+   },
+   {
+    "match": 8872,
+    "frame": 55,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "princess"
+     ],
+     [
+      1,
+      "skeletons"
+     ],
+     [
+      1,
+      "witch"
+     ],
+     [
+      1,
+      "zappies"
+     ]
+    ],
+    "predicted": [
+     [
+      1,
+      "electro-wizard"
+     ],
+     [
+      1,
+      "skeletons"
+     ],
+     [
+      1,
+      "witch"
+     ],
+     [
+      1,
+      "zappies"
+     ]
+    ],
+    "both": 3,
+    "type_only": 3
+   },
+   {
+    "match": 6345,
+    "frame": 18,
+    "active": true,
+    "reference": [],
+    "predicted": [],
+    "both": 0,
+    "type_only": 0
+   },
+   {
+    "match": 6345,
+    "frame": 38,
+    "active": true,
+    "reference": [
+     [
+      1,
+      "little-prince"
+     ],
+     [
+      1,
+      "tesla"
+     ]
+    ],
+    "predicted": [
+     [
+      1,
+      "little-prince"
+     ]
+    ],
+    "both": 1,
+    "type_only": 1
+   },
+   {
+    "match": 6345,
+    "frame": 55,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "skeletons"
+     ],
+     [
+      0,
+      "witch"
+     ],
+     [
+      1,
+      "little-prince"
+     ],
+     [
+      1,
+      "tesla"
+     ]
+    ],
+    "predicted": [
+     [
+      0,
+      "witch"
+     ],
+     [
+      1,
+      "little-prince"
+     ],
+     [
+      1,
+      "tesla"
+     ]
+    ],
+    "both": 3,
+    "type_only": 3
+   },
+   {
+    "match": 6569,
+    "frame": 18,
+    "active": true,
+    "reference": [
+     [
+      1,
+      "elite-barbarians"
+     ]
+    ],
+    "predicted": [
+     [
+      1,
+      "elite-barbarians"
+     ]
+    ],
+    "both": 1,
+    "type_only": 1
+   },
+   {
+    "match": 6569,
+    "frame": 38,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "hunter"
+     ],
+     [
+      1,
+      "boss-bandit"
+     ],
+     [
+      1,
+      "executioner"
+     ]
+    ],
+    "predicted": [
+     [
+      1,
+      "executioner"
+     ]
+    ],
+    "both": 1,
+    "type_only": 1
+   },
+   {
+    "match": 6569,
+    "frame": 55,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "royal-ghost"
+     ]
+    ],
+    "predicted": [
+     [
+      0,
+      "royal-ghost"
+     ]
+    ],
+    "both": 1,
+    "type_only": 1
+   },
+   {
+    "match": 2759,
+    "frame": 18,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "cannon"
+     ],
+     [
+      1,
+      "dart-goblin"
+     ],
+     [
+      1,
+      "executioner"
+     ]
+    ],
+    "predicted": [
+     [
+      0,
+      "cannon"
+     ],
+     [
+      1,
+      "executioner"
+     ]
+    ],
+    "both": 2,
+    "type_only": 2
+   },
+   {
+    "match": 2759,
+    "frame": 38,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "cannon"
+     ],
+     [
+      1,
+      "dart-goblin"
+     ],
+     [
+      1,
+      "executioner"
+     ],
+     [
+      1,
+      "skeleton-barrel"
+     ]
+    ],
+    "predicted": [
+     [
+      0,
+      "cannon"
+     ],
+     [
+      1,
+      "executioner"
+     ],
+     [
+      1,
+      "skeleton-barrel"
+     ]
+    ],
+    "both": 3,
+    "type_only": 3
+   },
+   {
+    "match": 2759,
+    "frame": 55,
+    "active": true,
+    "reference": [
+     [
+      0,
+      "goblin-demolisher"
+     ],
+     [
+      1,
+      "mini-pekka"
+     ],
+     [
+      1,
+      "skeleton-barrel"
+     ]
+    ],
+    "predicted": [
+     [
+      0,
+      "goblin-demolisher"
+     ],
+     [
+      1,
+      "skeleton-barrel"
+     ]
+    ],
+    "both": 2,
+    "type_only": 2
+   }
+  ]
+ }
+}

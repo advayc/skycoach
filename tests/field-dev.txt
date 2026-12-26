@@ -1,0 +1,36 @@
+# Development. Each line is match, frame, clear bottom-side unit types, clear top-side types.
+# Across a swarm one or more instances count as a single presence. Exclude spell effects,
+# towers, hidden or indecipherable sprites. This measures recall only. '-' is no reference.
+1295 18 flying-machine,goblins,spear-goblins royal-ghost,magic-archer,barbarians
+1295 38 - -
+1295 55 - magic-archer
+3889 18 - battle-ram,zappies
+3889 38 - barbarians
+3889 55 pekka,battle-ram zappies
+294 18 - furnace
+294 38 - -
+294 55 barbarians furnace,cannon
+10599 18 mini-pekka -
+10599 38 giant bandit,wizard
+10599 55 mini-pekka,bomber -
+3933 18 pekka pekka
+3933 38 magic-archer -
+3933 55 pekka pekka,bandit
+9203 18 barbarians,firecracker -
+9203 38 barbarians,firecracker,mighty-miner magic-archer
+9203 55 mighty-miner,firecracker magic-archer,miner
+9275 18 archer-queen,cannon,skeletons,ice-spirit firecracker,hog-rider,mighty-miner
+9275 38 cannon,archer-queen firecracker
+9275 55 cannon -
+8872 18 rascals tombstone,miner
+8872 38 goblins,spear-goblins witch,skeletons
+8872 55 princess witch,skeletons,zappies
+6345 18 - -
+6345 38 - little-prince,tesla
+6345 55 witch,skeletons little-prince,tesla
+6569 18 - elite-barbarians
+6569 38 hunter executioner,boss-bandit
+6569 55 royal-ghost -
+2759 18 cannon dart-goblin,executioner
+2759 38 cannon executioner,skeleton-barrel,dart-goblin
+2759 55 goblin-demolisher skeleton-barrel,mini-pekka

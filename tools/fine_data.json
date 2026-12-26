@@ -1,0 +1,17 @@
+[
+  {
+    "path": "synthetic_arena/train-b2-00000-of-00003.parquet",
+    "size": 281642169,
+    "sha256": "dbc38d9fd413080daf896d9ac8436cbe14ca738dd51df8044621383625b554eb"
+  },
+  {
+    "path": "synthetic_arena/train-b3-00000-of-00002.parquet",
+    "size": 285211358,
+    "sha256": "fd2cd7ca1b2fc7a479c52271dca151b863e0bd17fe31aff7951379ef63e84636"
+  },
+  {
+    "path": "synthetic_arena/train-c001b-00000-of-00002.parquet",
+    "size": 287346397,
+    "sha256": "5a32841c19a6582e41a664de6bbb7a707a977a1f08a4fa1c7808f3a4b8d560b6"
+  }
+]

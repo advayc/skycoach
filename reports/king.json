@@ -1,0 +1,12 @@
+{
+ "summary": {
+  "right": 33,
+  "wrong": 0,
+  "abstain": 3,
+  "inactive": 2104,
+  "false": 0,
+  "active": 36,
+  "stride": 1,
+  "scope": "Development only. Active examples from 3 replays. Inactive checks include frames87."
+ }
+}

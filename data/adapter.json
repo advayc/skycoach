@@ -1,0 +1,27 @@
+{
+  "env": {
+    "frame_skip": 5,
+    "max_ticks": 6000,
+    "min_deploy_tick": 90,
+    "deploy_delay_ticks": 20,
+    "grid_w": 18,
+    "grid_h": 32,
+    "max_abilities": 2,
+    "regulation_ticks": 3600,
+    "double_elixir_tick": 2400,
+    "triple_elixir_tick": 4800,
+    "elixir_per_tick": [
+      0.0178,
+      0.0357,
+      0.0537
+    ],
+    "start_elixir": 6.0,
+    "elixir_max": 10.0
+  },
+  "obs": {
+    "wait_norm_s": 10.0,
+    "since_norm_s": 30.0,
+    "king_shots": true,
+    "show_effects": true
+  }
+}

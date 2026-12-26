@@ -1,0 +1,4132 @@
+{
+ "tv": {
+  "n": 73,
+  "correct": 289,
+  "total": 292,
+  "hand_match": 70,
+  "elixir": 73,
+  "clock": 73,
+  "detected": 73
+ },
+ "hand_crops": {
+  "n": 227,
+  "exact": 205,
+  "base": 205,
+  "nonempty": 168,
+  "base_nonempty": 150,
+  "false_positives": 4
+ },
+ "player_dev": {
+  "n": 21,
+  "detected": 21,
+  "correct": 75,
+  "total": 79,
+  "elixir": 21,
+  "negative": 4,
+  "false_positives": 0
+ },
+ "tv_frames": [
+  {
+   "idx": "068",
+   "ms": 6.08,
+   "detected": true,
+   "hand": [
+    "bomber",
+    "phoenix",
+    "electro-giant",
+    "tornado"
+   ],
+   "predicted": [
+    "bomber",
+    "phoenix",
+    "electro-giant",
+    "tornado"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 168,
+   "read_time": 168,
+   "elixir": 6,
+   "read_elixir": 6
+  },
+  {
+   "idx": "069",
+   "ms": 3.2,
+   "detected": true,
+   "hand": [
+    "tombstone",
+    "zap",
+    "miner",
+    "flying-machine"
+   ],
+   "predicted": [
+    "tombstone",
+    "zap",
+    "miner",
+    "flying-machine"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 167,
+   "read_time": 167,
+   "elixir": 10,
+   "read_elixir": 10
+  },
+  {
+   "idx": "070",
+   "ms": 2.8,
+   "detected": true,
+   "hand": [
+    "ice-wizard",
+    "fireball",
+    "goblin-cage",
+    "tornado"
+   ],
+   "predicted": [
+    "ice-wizard",
+    "fireball",
+    "goblin-cage",
+    "tornado"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 172,
+   "read_time": 172,
+   "elixir": 9,
+   "read_elixir": 9
+  },
+  {
+   "idx": "071",
+   "ms": 2.48,
+   "detected": true,
+   "hand": [
+    "barbarians",
+    "tesla",
+    "the-log",
+    "electro-spirit"
+   ],
+   "predicted": [
+    "barbarians",
+    "tesla",
+    "the-log",
+    "electro-spirit"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 168,
+   "read_time": 168,
+   "elixir": 7,
+   "read_elixir": 7
+  },
+  {
+   "idx": "072",
+   "ms": 2.76,
+   "detected": true,
+   "hand": [
+    "skeleton-barrel",
+    "mighty-miner",
+    "poison",
+    "rascals"
+   ],
+   "predicted": [
+    "skeleton-barrel",
+    "mighty-miner",
+    "poison",
+    "rascals"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 172,
+   "read_time": 172,
+   "elixir": 9,
+   "read_elixir": 9
+  },
+  {
+   "idx": "073",
+   "ms": 2.86,
+   "detected": true,
+   "hand": [
+    "zap",
+    "magic-archer",
+    "battle-ram",
+    "fireball"
+   ],
+   "predicted": [
+    "zap",
+    "magic-archer",
+    "battle-ram",
+    "fireball"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 166,
+   "read_time": 166,
+   "elixir": 10,
+   "read_elixir": 10
+  },
+  {
+   "idx": "074",
+   "ms": 2.37,
+   "detected": true,
+   "hand": [
+    "elixir-golem",
+    "skeletons",
+    "guards",
+    "battle-healer"
+   ],
+   "predicted": [
+    "elixir-golem",
+    "skeletons",
+    "guards",
+    "battle-healer"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 170,
+   "read_time": 170,
+   "elixir": 9,
+   "read_elixir": 9
+  },
+  {
+   "idx": "075",
+   "ms": 2.43,
+   "detected": true,
+   "hand": [
+    "tornado",
+    "bowler",
+    "barbarian-barrel",
+    "baby-dragon"
+   ],
+   "predicted": [
+    "tornado",
+    "bowler",
+    "barbarian-barrel",
+    "baby-dragon"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 166,
+   "read_time": 166,
+   "elixir": 10,
+   "read_elixir": 10
+  },
+  {
+   "idx": "076",
+   "ms": 2.37,
+   "detected": true,
+   "hand": [
+    "vines",
+    "tombstone",
+    "valkyrie",
+    "mega-minion"
+   ],
+   "predicted": [
+    "vines",
+    "tombstone",
+    "valkyrie",
+    "mega-minion"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 168,
+   "read_time": 168,
+   "elixir": 10,
+   "read_elixir": 10
+  },
+  {
+   "idx": "077",
+   "ms": 2.31,
+   "detected": true,
+   "hand": [
+    "musketeer",
+    "ice-golem",
+    "giant-snowball",
+    "balloon"
+   ],
+   "predicted": [
+    "musketeer",
+    "ice-golem",
+    "giant-snowball",
+    "balloon"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 167,
+   "read_time": 167,
+   "elixir": 9,
+   "read_elixir": 9
+  },
+  {
+   "idx": "078",
+   "ms": 3.23,
+   "detected": true,
+   "hand": [
+    "heal-spirit",
+    "sparky",
+    "electro-wizard",
+    "zap"
+   ],
+   "predicted": [
+    "heal-spirit",
+    "sparky",
+    "electro-wizard",
+    "zap"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 167,
+   "read_time": 167,
+   "elixir": 10,
+   "read_elixir": 10
+  },
+  {
+   "idx": "079",
+   "ms": 2.75,
+   "detected": true,
+   "hand": [
+    "giant",
+    "graveyard",
+    "minions",
+    "giant-snowball"
+   ],
+   "predicted": [
+    "giant",
+    "graveyard",
+    "minions",
+    "giant-snowball"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 168,
+   "read_time": 168,
+   "elixir": 10,
+   "read_elixir": 10
+  },
+  {
+   "idx": "080",
+   "ms": 2.41,
+   "detected": true,
+   "hand": [
+    "vines",
+    "boss-bandit",
+    "bomber",
+    "mini-pekka"
+   ],
+   "predicted": [
+    "vines",
+    "boss-bandit",
+    "bomber",
+    "mini-pekka"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 172,
+   "read_time": 172,
+   "elixir": 9,
+   "read_elixir": 9
+  },
+  {
+   "idx": "081",
+   "ms": 2.7,
+   "detected": true,
+   "hand": [
+    "royal-hogs",
+    "minions",
+    "elixir-collector",
+    "mini-pekka"
+   ],
+   "predicted": [
+    "royal-hogs",
+    "minions",
+    "elixir-collector",
+    "mini-pekka"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 165,
+   "read_time": 165,
+   "elixir": 9,
+   "read_elixir": 9
+  },
+  {
+   "idx": "082",
+   "ms": 2.39,
+   "detected": true,
+   "hand": [
+    "poison",
+    "graveyard",
+    "valkyrie",
+    "goblinstein"
+   ],
+   "predicted": [
+    "poison",
+    "graveyard",
+    "valkyrie",
+    "goblinstein"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 165,
+   "read_time": 165,
+   "elixir": 9,
+   "read_elixir": 9
+  },
+  {
+   "idx": "083",
+   "ms": 2.44,
+   "detected": true,
+   "hand": [
+    "balloon",
+    "inferno-dragon",
+    "guards",
+    "lava-hound"
+   ],
+   "predicted": [
+    "balloon",
+    "inferno-dragon",
+    "guards",
+    "lava-hound"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 171,
+   "read_time": 171,
+   "elixir": 9,
+   "read_elixir": 9
+  },
+  {
+   "idx": "084",
+   "ms": 2.31,
+   "detected": true,
+   "hand": [
+    "flying-machine",
+    "lava-hound",
+    "phoenix",
+    "tombstone"
+   ],
+   "predicted": [
+    "flying-machine",
+    "lava-hound",
+    "phoenix",
+    "tombstone"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 171,
+   "read_time": 171,
+   "elixir": 9,
+   "read_elixir": 9
+  },
+  {
+   "idx": "085",
+   "ms": 2.76,
+   "detected": true,
+   "hand": [
+    "skeleton-king",
+    "mortar",
+    "skeleton-army",
+    "goblin-gang"
+   ],
+   "predicted": [
+    "skeleton-king",
+    "mortar",
+    "skeleton-army",
+    "goblin-gang"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 169,
+   "read_time": 169,
+   "elixir": 7,
+   "read_elixir": 7
+  },
+  {
+   "idx": "086",
+   "ms": 2.52,
+   "detected": true,
+   "hand": [
+    "battle-ram",
+    "skeleton-army",
+    "giant",
+    "three-musketeers"
+   ],
+   "predicted": [
+    "battle-ram",
+    "skeleton-army",
+    "giant",
+    "three-musketeers"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 171,
+   "read_time": 171,
+   "elixir": 9,
+   "read_elixir": 9
+  },
+  {
+   "idx": "087",
+   "ms": 2.66,
+   "detected": true,
+   "hand": [
+    "battle-ram",
+    "minions",
+    "electro-wizard",
+    "zap"
+   ],
+   "predicted": [
+    "battle-ram",
+    "minions",
+    "electro-wizard",
+    "zap"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 167,
+   "read_time": 167,
+   "elixir": 10,
+   "read_elixir": 10
+  },
+  {
+   "idx": "088",
+   "ms": 2.86,
+   "detected": true,
+   "hand": [
+    "giant-snowball",
+    "guards",
+    "ram-rider",
+    "barbarian-barrel"
+   ],
+   "predicted": [
+    "giant-snowball",
+    "guards",
+    "ram-rider",
+    "barbarian-barrel"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 166,
+   "read_time": 166,
+   "elixir": 10,
+   "read_elixir": 10
+  },
+  {
+   "idx": "089",
+   "ms": 2.59,
+   "detected": true,
+   "hand": [
+    "royal-ghost",
+    "rascals",
+    "arrows",
+    "cannon-cart"
+   ],
+   "predicted": [
+    "royal-ghost",
+    "rascals",
+    "arrows",
+    "cannon-cart"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 166,
+   "read_time": 166,
+   "elixir": 8,
+   "read_elixir": 8
+  },
+  {
+   "idx": "090",
+   "ms": 2.6,
+   "detected": true,
+   "hand": [
+    "giant",
+    "balloon",
+    "arrows",
+    "minion-horde"
+   ],
+   "predicted": [
+    "giant",
+    "balloon",
+    "arrows",
+    "minion-horde"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 165,
+   "read_time": 165,
+   "elixir": 7,
+   "read_elixir": 7
+  },
+  {
+   "idx": "091",
+   "ms": 2.7,
+   "detected": true,
+   "hand": [
+    "elixir-golem",
+    "golem",
+    "skeleton-army",
+    "night-witch"
+   ],
+   "predicted": [
+    "elixir-golem",
+    "golem",
+    "skeleton-army",
+    "night-witch"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 169,
+   "read_time": 169,
+   "elixir": 10,
+   "read_elixir": 10
+  },
+  {
+   "idx": "092",
+   "ms": 2.58,
+   "detected": true,
+   "hand": [
+    "goblin-drill",
+    "bomb-tower",
+    "magic-archer",
+    "goblin-demolisher"
+   ],
+   "predicted": [
+    "goblin-drill",
+    "bomb-tower",
+    "magic-archer",
+    "goblin-demolisher"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 170,
+   "read_time": 170,
+   "elixir": 8,
+   "read_elixir": 8
+  },
+  {
+   "idx": "093",
+   "ms": 2.53,
+   "detected": true,
+   "hand": [
+    "mega-knight",
+    "boss-bandit",
+    "minions",
+    "goblin-gang"
+   ],
+   "predicted": [
+    "mega-knight",
+    "boss-bandit",
+    "minions",
+    "goblin-gang"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 167,
+   "read_time": 167,
+   "elixir": 6,
+   "read_elixir": 6
+  },
+  {
+   "idx": "094",
+   "ms": 2.58,
+   "detected": true,
+   "hand": [
+    "tornado",
+    "golden-knight",
+    "golem",
+    "barbarian-barrel"
+   ],
+   "predicted": [
+    "tornado",
+    "golden-knight",
+    "golem",
+    "barbarian-barrel"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 170,
+   "read_time": 170,
+   "elixir": 9,
+   "read_elixir": 9
+  },
+  {
+   "idx": "095",
+   "ms": 2.69,
+   "detected": true,
+   "hand": [
+    "bomb-tower",
+    "magic-archer",
+    "the-log",
+    "goblin-demolisher"
+   ],
+   "predicted": [
+    "bomb-tower",
+    "magic-archer",
+    "the-log",
+    "goblin-demolisher"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 166,
+   "read_time": 166,
+   "elixir": 10,
+   "read_elixir": 10
+  },
+  {
+   "idx": "096",
+   "ms": 2.56,
+   "detected": true,
+   "hand": [
+    "hog-rider",
+    "rocket",
+    "tornado",
+    "valkyrie"
+   ],
+   "predicted": [
+    "hog-rider",
+    "rocket",
+    "tornado",
+    "valkyrie"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 172,
+   "read_time": 172,
+   "elixir": 9,
+   "read_elixir": 9
+  },
+  {
+   "idx": "097",
+   "ms": 2.55,
+   "detected": true,
+   "hand": [
+    "skeletons",
+    "mighty-miner",
+    "earthquake",
+    "firecracker"
+   ],
+   "predicted": [
+    "skeletons",
+    "mighty-miner",
+    "earthquake",
+    "firecracker"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 167,
+   "read_time": 167,
+   "elixir": 6,
+   "read_elixir": 6
+  },
+  {
+   "idx": "098",
+   "ms": 2.69,
+   "detected": true,
+   "hand": [
+    "sparky",
+    "bats",
+    "zap",
+    "minion-horde"
+   ],
+   "predicted": [
+    "sparky",
+    "bats",
+    "zap",
+    "minion-horde"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 168,
+   "read_time": 168,
+   "elixir": 10,
+   "read_elixir": 10
+  },
+  {
+   "idx": "099",
+   "ms": 2.62,
+   "detected": true,
+   "hand": [
+    "baby-dragon",
+    "barbarian-barrel",
+    "pekka",
+    "mother-witch"
+   ],
+   "predicted": [
+    "baby-dragon",
+    "barbarian-barrel",
+    "pekka",
+    "mother-witch"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 168,
+   "read_time": 168,
+   "elixir": 10,
+   "read_elixir": 10
+  },
+  {
+   "idx": "100",
+   "ms": 2.62,
+   "detected": true,
+   "hand": [
+    "fireball",
+    "knight",
+    "spear-goblins",
+    "cannon"
+   ],
+   "predicted": [
+    "fireball",
+    "knight",
+    "spear-goblins",
+    "cannon"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 171,
+   "read_time": 171,
+   "elixir": 7,
+   "read_elixir": 7
+  },
+  {
+   "idx": "101",
+   "ms": 2.71,
+   "detected": true,
+   "hand": [
+    "monk",
+    "vines",
+    "guards",
+    "battle-healer"
+   ],
+   "predicted": [
+    "monk",
+    "vines",
+    "guards",
+    "battle-healer"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 166,
+   "read_time": 166,
+   "elixir": 10,
+   "read_elixir": 10
+  },
+  {
+   "idx": "102",
+   "ms": 3.62,
+   "detected": true,
+   "hand": [
+    "electro-spirit",
+    "royal-giant",
+    "fireball",
+    "skeletons"
+   ],
+   "predicted": [
+    "electro-spirit",
+    "royal-giant",
+    "fireball",
+    "skeletons"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 168,
+   "read_time": 168,
+   "elixir": 10,
+   "read_elixir": 10
+  },
+  {
+   "idx": "103",
+   "ms": 3.85,
+   "detected": true,
+   "hand": [
+    "cannon",
+    "barbarian-barrel",
+    "royal-ghost",
+    "minions"
+   ],
+   "predicted": [
+    "cannon",
+    "barbarian-barrel",
+    "royal-ghost",
+    "minions"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 168,
+   "read_time": 168,
+   "elixir": 7,
+   "read_elixir": 7
+  },
+  {
+   "idx": "104",
+   "ms": 2.92,
+   "detected": true,
+   "hand": [
+    "dart-goblin",
+    "skeleton-king",
+    "mother-witch",
+    "skeleton-army"
+   ],
+   "predicted": [
+    "dart-goblin",
+    "skeleton-king",
+    "mother-witch",
+    "skeleton-army"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 165,
+   "read_time": 165,
+   "elixir": 8,
+   "read_elixir": 8
+  },
+  {
+   "idx": "105",
+   "ms": 2.71,
+   "detected": true,
+   "hand": [
+    "knight",
+    "tesla",
+    "x-bow",
+    "fireball"
+   ],
+   "predicted": [
+    "knight",
+    "tesla",
+    "x-bow",
+    "fireball"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 166,
+   "read_time": 166,
+   "elixir": 7,
+   "read_elixir": 7
+  },
+  {
+   "idx": "106",
+   "ms": 2.48,
+   "detected": true,
+   "hand": [
+    "fireball",
+    "hunter",
+    "royal-ghost",
+    "fisherman"
+   ],
+   "predicted": [
+    "fireball",
+    "hunter",
+    "royal-ghost",
+    "fisherman"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 170,
+   "read_time": 170,
+   "elixir": 9,
+   "read_elixir": 9
+  },
+  {
+   "idx": "107",
+   "ms": 3.99,
+   "detected": true,
+   "hand": [
+    "bandit",
+    "electro-wizard",
+    "royal-ghost",
+    "fireball"
+   ],
+   "predicted": [
+    "bandit",
+    "electro-wizard",
+    "royal-ghost",
+    "fireball"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 168,
+   "read_time": 168,
+   "elixir": 3,
+   "read_elixir": 3
+  },
+  {
+   "idx": "108",
+   "ms": 2.24,
+   "detected": true,
+   "hand": [
+    "minions",
+    "baby-dragon",
+    "mini-pekka",
+    "-"
+   ],
+   "predicted": [
+    "-",
+    "baby-dragon",
+    "mini-pekka",
+    "-"
+   ],
+   "correct": 3,
+   "eligible": 4,
+   "hand_match": false,
+   "time": 167,
+   "read_time": 167,
+   "elixir": 6,
+   "read_elixir": 6
+  },
+  {
+   "idx": "109",
+   "ms": 2.6,
+   "detected": true,
+   "hand": [
+    "goblin-gang",
+    "mortar",
+    "barbarian-barrel",
+    "musketeer"
+   ],
+   "predicted": [
+    "goblin-gang",
+    "mortar",
+    "barbarian-barrel",
+    "-"
+   ],
+   "correct": 3,
+   "eligible": 4,
+   "hand_match": false,
+   "time": 169,
+   "read_time": 169,
+   "elixir": 7,
+   "read_elixir": 7
+  },
+  {
+   "idx": "110",
+   "ms": 2.84,
+   "detected": true,
+   "hand": [
+    "the-log",
+    "balloon",
+    "minions",
+    "giant-snowball"
+   ],
+   "predicted": [
+    "the-log",
+    "balloon",
+    "minions",
+    "giant-snowball"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 168,
+   "read_time": 168,
+   "elixir": 6,
+   "read_elixir": 6
+  },
+  {
+   "idx": "111",
+   "ms": 2.1,
+   "detected": true,
+   "hand": [
+    "royal-delivery",
+    "the-log",
+    "cannon",
+    "ice-spirit"
+   ],
+   "predicted": [
+    "royal-delivery",
+    "the-log",
+    "cannon",
+    "ice-spirit"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 170,
+   "read_time": 170,
+   "elixir": 9,
+   "read_elixir": 9
+  },
+  {
+   "idx": "112",
+   "ms": 2.14,
+   "detected": true,
+   "hand": [
+    "heal-spirit",
+    "golden-knight",
+    "battle-ram",
+    "royal-ghost"
+   ],
+   "predicted": [
+    "heal-spirit",
+    "golden-knight",
+    "battle-ram",
+    "royal-ghost"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 172,
+   "read_time": 172,
+   "elixir": 9,
+   "read_elixir": 9
+  },
+  {
+   "idx": "113",
+   "ms": 2.63,
+   "detected": true,
+   "hand": [
+    "fireball",
+    "electro-spirit",
+    "barbarian-barrel",
+    "royal-ghost"
+   ],
+   "predicted": [
+    "fireball",
+    "electro-spirit",
+    "barbarian-barrel",
+    "royal-ghost"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 167,
+   "read_time": 167,
+   "elixir": 4,
+   "read_elixir": 4
+  },
+  {
+   "idx": "114",
+   "ms": 2.2,
+   "detected": true,
+   "hand": [
+    "zap",
+    "bomber",
+    "lightning",
+    "mega-minion"
+   ],
+   "predicted": [
+    "zap",
+    "bomber",
+    "lightning",
+    "mega-minion"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 165,
+   "read_time": 165,
+   "elixir": 6,
+   "read_elixir": 6
+  },
+  {
+   "idx": "115",
+   "ms": 2.66,
+   "detected": true,
+   "hand": [
+    "berserker",
+    "giant-snowball",
+    "cannon",
+    "goblin-drill"
+   ],
+   "predicted": [
+    "berserker",
+    "giant-snowball",
+    "cannon",
+    "goblin-drill"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 165,
+   "read_time": 165,
+   "elixir": 9,
+   "read_elixir": 9
+  },
+  {
+   "idx": "116",
+   "ms": 2.63,
+   "detected": true,
+   "hand": [
+    "golem",
+    "vines",
+    "berserker",
+    "baby-dragon"
+   ],
+   "predicted": [
+    "golem",
+    "vines",
+    "berserker",
+    "baby-dragon"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 165,
+   "read_time": 165,
+   "elixir": 9,
+   "read_elixir": 9
+  },
+  {
+   "idx": "117",
+   "ms": 2.43,
+   "detected": true,
+   "hand": [
+    "guards",
+    "vines",
+    "mother-witch",
+    "dart-goblin"
+   ],
+   "predicted": [
+    "guards",
+    "vines",
+    "mother-witch",
+    "dart-goblin"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 166,
+   "read_time": 166,
+   "elixir": 8,
+   "read_elixir": 8
+  },
+  {
+   "idx": "118",
+   "ms": 2.59,
+   "detected": true,
+   "hand": [
+    "fireball",
+    "electro-wizard",
+    "zap",
+    "battle-ram"
+   ],
+   "predicted": [
+    "fireball",
+    "electro-wizard",
+    "zap",
+    "battle-ram"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 171,
+   "read_time": 171,
+   "elixir": 9,
+   "read_elixir": 9
+  },
+  {
+   "idx": "119",
+   "ms": 2.78,
+   "detected": true,
+   "hand": [
+    "hog-rider",
+    "cannon",
+    "musketeer",
+    "the-log"
+   ],
+   "predicted": [
+    "hog-rider",
+    "cannon",
+    "musketeer",
+    "the-log"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 172,
+   "read_time": 172,
+   "elixir": 9,
+   "read_elixir": 9
+  },
+  {
+   "idx": "120",
+   "ms": 3.53,
+   "detected": true,
+   "hand": [
+    "bomb-tower",
+    "dart-goblin",
+    "royal-ghost",
+    "vines"
+   ],
+   "predicted": [
+    "bomb-tower",
+    "dart-goblin",
+    "royal-ghost",
+    "vines"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 167,
+   "read_time": 167,
+   "elixir": 8,
+   "read_elixir": 8
+  },
+  {
+   "idx": "121",
+   "ms": 2.51,
+   "detected": true,
+   "hand": [
+    "inferno-tower",
+    "hog-rider",
+    "witch",
+    "skeleton-army"
+   ],
+   "predicted": [
+    "inferno-tower",
+    "hog-rider",
+    "witch",
+    "skeleton-army"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 169,
+   "read_time": 169,
+   "elixir": 4,
+   "read_elixir": 4
+  },
+  {
+   "idx": "122",
+   "ms": 2.61,
+   "detected": true,
+   "hand": [
+    "ice-wizard",
+    "mortar",
+    "lightning",
+    "skeleton-king"
+   ],
+   "predicted": [
+    "ice-wizard",
+    "mortar",
+    "lightning",
+    "skeleton-king"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 172,
+   "read_time": 172,
+   "elixir": 9,
+   "read_elixir": 9
+  },
+  {
+   "idx": "123",
+   "ms": 2.54,
+   "detected": true,
+   "hand": [
+    "zap",
+    "minions",
+    "giant-skeleton",
+    "hunter"
+   ],
+   "predicted": [
+    "zap",
+    "minions",
+    "giant-skeleton",
+    "hunter"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 166,
+   "read_time": 166,
+   "elixir": 9,
+   "read_elixir": 9
+  },
+  {
+   "idx": "124",
+   "ms": 2.35,
+   "detected": true,
+   "hand": [
+    "arrows",
+    "fireball",
+    "skeletons",
+    "barbarians"
+   ],
+   "predicted": [
+    "arrows",
+    "fireball",
+    "skeletons",
+    "barbarians"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 166,
+   "read_time": 166,
+   "elixir": 5,
+   "read_elixir": 5
+  },
+  {
+   "idx": "125",
+   "ms": 2.46,
+   "detected": true,
+   "hand": [
+    "skeletons",
+    "fireball",
+    "royal-giant",
+    "hunter"
+   ],
+   "predicted": [
+    "skeletons",
+    "fireball",
+    "royal-giant",
+    "hunter"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 172,
+   "read_time": 172,
+   "elixir": 9,
+   "read_elixir": 9
+  },
+  {
+   "idx": "126",
+   "ms": 2.74,
+   "detected": true,
+   "hand": [
+    "dart-goblin",
+    "skeleton-barrel",
+    "bomb-tower",
+    "vines"
+   ],
+   "predicted": [
+    "dart-goblin",
+    "skeleton-barrel",
+    "bomb-tower",
+    "vines"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 166,
+   "read_time": 166,
+   "elixir": 10,
+   "read_elixir": 10
+  },
+  {
+   "idx": "127",
+   "ms": 2.93,
+   "detected": true,
+   "hand": [
+    "royal-hogs",
+    "hunter",
+    "barbarian-barrel",
+    "three-musketeers"
+   ],
+   "predicted": [
+    "royal-hogs",
+    "hunter",
+    "barbarian-barrel",
+    "three-musketeers"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 169,
+   "read_time": 169,
+   "elixir": 7,
+   "read_elixir": 7
+  },
+  {
+   "idx": "128",
+   "ms": 2.54,
+   "detected": true,
+   "hand": [
+    "goblin-demolisher",
+    "knight",
+    "goblin-drill",
+    "skeletons"
+   ],
+   "predicted": [
+    "goblin-demolisher",
+    "knight",
+    "goblin-drill",
+    "skeletons"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 171,
+   "read_time": 171,
+   "elixir": 9,
+   "read_elixir": 9
+  },
+  {
+   "idx": "129",
+   "ms": 2.63,
+   "detected": true,
+   "hand": [
+    "barbarian-barrel",
+    "baby-dragon",
+    "golem",
+    "mini-pekka"
+   ],
+   "predicted": [
+    "barbarian-barrel",
+    "baby-dragon",
+    "golem",
+    "mini-pekka"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 169,
+   "read_time": 169,
+   "elixir": 10,
+   "read_elixir": 10
+  },
+  {
+   "idx": "130",
+   "ms": 2.79,
+   "detected": true,
+   "hand": [
+    "fisherman",
+    "electro-spirit",
+    "fireball",
+    "hunter"
+   ],
+   "predicted": [
+    "fisherman",
+    "electro-spirit",
+    "fireball",
+    "hunter"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 165,
+   "read_time": 165,
+   "elixir": 8,
+   "read_elixir": 8
+  },
+  {
+   "idx": "131",
+   "ms": 2.5,
+   "detected": true,
+   "hand": [
+    "tornado",
+    "heal-spirit",
+    "electro-dragon",
+    "barbarian-barrel"
+   ],
+   "predicted": [
+    "tornado",
+    "heal-spirit",
+    "electro-dragon",
+    "barbarian-barrel"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 168,
+   "read_time": 168,
+   "elixir": 10,
+   "read_elixir": 10
+  },
+  {
+   "idx": "132",
+   "ms": 5.04,
+   "detected": true,
+   "hand": [
+    "skeletons",
+    "barbarian-barrel",
+    "royal-giant",
+    "fisherman"
+   ],
+   "predicted": [
+    "skeletons",
+    "barbarian-barrel",
+    "royal-giant",
+    "fisherman"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 168,
+   "read_time": 168,
+   "elixir": 10,
+   "read_elixir": 10
+  },
+  {
+   "idx": "133",
+   "ms": 2.57,
+   "detected": true,
+   "hand": [
+    "lava-hound",
+    "miner",
+    "goblin-curse",
+    "barbarians"
+   ],
+   "predicted": [
+    "lava-hound",
+    "miner",
+    "goblin-curse",
+    "barbarians"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 168,
+   "read_time": 168,
+   "elixir": 5,
+   "read_elixir": 5
+  },
+  {
+   "idx": "134",
+   "ms": 2.65,
+   "detected": true,
+   "hand": [
+    "skeleton-army",
+    "elixir-golem",
+    "skeleton-king",
+    "rage"
+   ],
+   "predicted": [
+    "skeleton-army",
+    "elixir-golem",
+    "skeleton-king",
+    "rage"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 170,
+   "read_time": 170,
+   "elixir": 9,
+   "read_elixir": 9
+  },
+  {
+   "idx": "135",
+   "ms": 4.06,
+   "detected": true,
+   "hand": [
+    "suspicious-bush",
+    "fire-spirit",
+    "the-log",
+    "ice-spirit"
+   ],
+   "predicted": [
+    "suspicious-bush",
+    "fire-spirit",
+    "the-log",
+    "ice-spirit"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 170,
+   "read_time": 170,
+   "elixir": 7,
+   "read_elixir": 7
+  },
+  {
+   "idx": "136",
+   "ms": 2.8,
+   "detected": true,
+   "hand": [
+    "goblin-gang",
+    "cannon-cart",
+    "arrows",
+    "mortar"
+   ],
+   "predicted": [
+    "goblin-gang",
+    "cannon-cart",
+    "arrows",
+    "-"
+   ],
+   "correct": 3,
+   "eligible": 4,
+   "hand_match": false,
+   "time": 168,
+   "read_time": 168,
+   "elixir": 7,
+   "read_elixir": 7
+  },
+  {
+   "idx": "137",
+   "ms": 2.7,
+   "detected": true,
+   "hand": [
+    "barbarian-barrel",
+    "flying-machine",
+    "arrows",
+    "fireball"
+   ],
+   "predicted": [
+    "barbarian-barrel",
+    "flying-machine",
+    "arrows",
+    "fireball"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 166,
+   "read_time": 166,
+   "elixir": 7,
+   "read_elixir": 7
+  },
+  {
+   "idx": "138",
+   "ms": 2.47,
+   "detected": true,
+   "hand": [
+    "phoenix",
+    "bomber",
+    "tornado",
+    "arrows"
+   ],
+   "predicted": [
+    "phoenix",
+    "bomber",
+    "tornado",
+    "arrows"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 167,
+   "read_time": 167,
+   "elixir": 10,
+   "read_elixir": 10
+  },
+  {
+   "idx": "139",
+   "ms": 2.58,
+   "detected": true,
+   "hand": [
+    "ram-rider",
+    "electro-wizard",
+    "mega-knight",
+    "inferno-dragon"
+   ],
+   "predicted": [
+    "ram-rider",
+    "electro-wizard",
+    "mega-knight",
+    "inferno-dragon"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 171,
+   "read_time": 171,
+   "elixir": 9,
+   "read_elixir": 9
+  },
+  {
+   "idx": "140",
+   "ms": 2.77,
+   "detected": true,
+   "hand": [
+    "inferno-dragon",
+    "night-witch",
+    "miner",
+    "skeleton-army"
+   ],
+   "predicted": [
+    "inferno-dragon",
+    "night-witch",
+    "miner",
+    "skeleton-army"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "hand_match": true,
+   "time": 169,
+   "read_time": 169,
+   "elixir": 10,
+   "read_elixir": 10
+  }
+ ],
+ "crops": [
+  {
+   "file": "cannon/00030_2.jpg",
+   "label": "cannon",
+   "prediction": "cannon",
+   "score": 0.979,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "cannon/00150_0.jpg",
+   "label": "cannon",
+   "prediction": "cannon",
+   "score": 0.984,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "cannon/00180_0.jpg",
+   "label": "cannon",
+   "prediction": "cannon",
+   "score": 0.988,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "cannon/00330_2.jpg",
+   "label": "cannon",
+   "prediction": "cannon",
+   "score": 0.982,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "cannon/00345_2.jpg",
+   "label": "cannon",
+   "prediction": "cannon",
+   "score": 0.998,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "cannon/00360_2.jpg",
+   "label": "cannon",
+   "prediction": "cannon",
+   "score": 0.994,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "cannon/00390_2.jpg",
+   "label": "cannon",
+   "prediction": "cannon",
+   "score": 0.997,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "cannon/00405_2.jpg",
+   "label": "cannon",
+   "prediction": "cannon",
+   "score": 0.991,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "cannon/00435_2.jpg",
+   "label": "cannon",
+   "prediction": "cannon",
+   "score": 0.983,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "cannon/00450_2.jpg",
+   "label": "cannon",
+   "prediction": "cannon",
+   "score": 0.989,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "cannon/00450_3.jpg",
+   "label": "cannon",
+   "prediction": "empty",
+   "score": 0.228,
+   "exact": false,
+   "base": false
+  },
+  {
+   "file": "cannon/00465_2.jpg",
+   "label": "cannon",
+   "prediction": "cannon",
+   "score": 0.995,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "cannon/00495_2.jpg",
+   "label": "cannon",
+   "prediction": "cannon",
+   "score": 0.981,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "cannon/00525_2.jpg",
+   "label": "cannon",
+   "prediction": "cannon",
+   "score": 0.991,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "cannon/01530_0.jpg",
+   "label": "cannon",
+   "prediction": "cannon",
+   "score": 0.981,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "cannon/01575_0.jpg",
+   "label": "cannon",
+   "prediction": "cannon",
+   "score": 0.986,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "cannon/04650_3.jpg",
+   "label": "cannon",
+   "prediction": "cannon",
+   "score": 0.996,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "cannon/05130_3.jpg",
+   "label": "cannon",
+   "prediction": "cannon",
+   "score": 0.984,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "cannon/06450_3.jpg",
+   "label": "cannon",
+   "prediction": "cannon",
+   "score": 0.985,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "cannon/cannon.jpg",
+   "label": "cannon",
+   "prediction": "cannon",
+   "score": 0.988,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/00000_0.jpg",
+   "label": "empty",
+   "prediction": "mega-minion",
+   "score": 0.4,
+   "exact": false,
+   "base": false
+  },
+  {
+   "file": "empty/00000_1.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.967,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/00000_2.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.985,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/00000_3.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.948,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/00000_4.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.509,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/00015_1.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.937,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/00030_4.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.951,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/00720_2.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.925,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/06420_1.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.295,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/06435_1.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.295,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/06435_2.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.512,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/06435_3.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.755,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/06435_4.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.799,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/06480_4.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.198,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/06495_0.jpg",
+   "label": "empty",
+   "prediction": "ice-wizard",
+   "score": 0.389,
+   "exact": false,
+   "base": false
+  },
+  {
+   "file": "empty/06495_1.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.862,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/06495_2.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.994,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/06495_3.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.736,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/06495_4.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.143,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/06510_0.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.508,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/06510_1.jpg",
+   "label": "empty",
+   "prediction": "monk",
+   "score": 0.654,
+   "exact": false,
+   "base": false
+  },
+  {
+   "file": "empty/06510_2.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.215,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/06510_3.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.733,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/06510_4.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.436,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/06525_0.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.949,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/06525_1.jpg",
+   "label": "empty",
+   "prediction": "monk",
+   "score": 0.655,
+   "exact": false,
+   "base": false
+  },
+  {
+   "file": "empty/06525_2.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.158,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/06525_3.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.379,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/06525_4.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.524,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/06540_0.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.837,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/06540_1.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.984,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/06540_2.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.999,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/06540_3.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.912,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/06540_4.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.846,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/06555_0.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.658,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/06555_1.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.966,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/06555_2.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.992,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/06555_3.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.987,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/06555_4.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.817,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/06570_0.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.834,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/06570_1.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.944,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/06570_2.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.985,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/06570_3.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.993,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/06570_4.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.956,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/06585_0.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.892,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/06585_1.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.974,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/06585_2.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.791,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/06585_3.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.993,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/06585_4.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.962,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/06600_0.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.881,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/06600_1.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.784,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/06600_2.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.403,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/06600_3.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.994,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/06600_4.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.981,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/1_0.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.268,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/1_1.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.956,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/1_2.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.857,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/1_3.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.746,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "empty/1_4.jpg",
+   "label": "empty",
+   "prediction": "empty",
+   "score": 0.223,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "fireball/00030_1.jpg",
+   "label": "fireball",
+   "prediction": "fireball",
+   "score": 0.985,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "fireball/00045_1.jpg",
+   "label": "fireball",
+   "prediction": "fireball",
+   "score": 0.984,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "fireball/00285_1.jpg",
+   "label": "fireball",
+   "prediction": "fireball",
+   "score": 0.979,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "fireball/01245_0.jpg",
+   "label": "fireball",
+   "prediction": "fireball",
+   "score": 0.819,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "fireball/01260_0.jpg",
+   "label": "fireball",
+   "prediction": "fireball",
+   "score": 0.988,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "fireball/01440_0.jpg",
+   "label": "fireball",
+   "prediction": "fireball",
+   "score": 0.977,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "fireball/01470_4.jpg",
+   "label": "fireball",
+   "prediction": "fireball",
+   "score": 0.992,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "fireball/02730_2.jpg",
+   "label": "fireball",
+   "prediction": "fireball",
+   "score": 0.988,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "fireball/04245_3.jpg",
+   "label": "fireball",
+   "prediction": "fireball",
+   "score": 0.903,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "fireball/04500_0.jpg",
+   "label": "fireball",
+   "prediction": "empty",
+   "score": 0.318,
+   "exact": false,
+   "base": false
+  },
+  {
+   "file": "fireball/04950_1.jpg",
+   "label": "fireball",
+   "prediction": "fireball",
+   "score": 0.991,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "fireball/04965_1.jpg",
+   "label": "fireball",
+   "prediction": "fireball",
+   "score": 0.989,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "fireball/04980_1.jpg",
+   "label": "fireball",
+   "prediction": "fireball",
+   "score": 0.972,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "fireball/06300_1.jpg",
+   "label": "fireball",
+   "prediction": "fireball",
+   "score": 0.992,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "fireball/fireball.jpg",
+   "label": "fireball",
+   "prediction": "fireball",
+   "score": 0.99,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "hog-rider/00030_3.jpg",
+   "label": "hog-rider",
+   "prediction": "hog-rider",
+   "score": 0.881,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "hog-rider/00045_3.jpg",
+   "label": "hog-rider",
+   "prediction": "hog-rider",
+   "score": 0.993,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "hog-rider/00060_3.jpg",
+   "label": "hog-rider",
+   "prediction": "hog-rider",
+   "score": 0.996,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "hog-rider/00075_3.jpg",
+   "label": "hog-rider",
+   "prediction": "hog-rider",
+   "score": 0.996,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "hog-rider/00390_0.jpg",
+   "label": "hog-rider",
+   "prediction": "hog-rider",
+   "score": 0.906,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "hog-rider/00420_0.jpg",
+   "label": "hog-rider",
+   "prediction": "hog-rider",
+   "score": 0.996,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "hog-rider/00435_0.jpg",
+   "label": "hog-rider",
+   "prediction": "hog-rider",
+   "score": 0.996,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "hog-rider/00885_0.jpg",
+   "label": "hog-rider",
+   "prediction": "hog-rider",
+   "score": 0.846,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "hog-rider/01200_0.jpg",
+   "label": "hog-rider",
+   "prediction": "hog-rider",
+   "score": 0.985,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "hog-rider/01935_4.jpg",
+   "label": "hog-rider",
+   "prediction": "hog-rider",
+   "score": 0.996,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "hog-rider/01965_4.jpg",
+   "label": "hog-rider",
+   "prediction": "hog-rider",
+   "score": 0.993,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "hog-rider/03045_4.jpg",
+   "label": "hog-rider",
+   "prediction": "hog-rider",
+   "score": 0.996,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "hog-rider/03225_4.jpg",
+   "label": "hog-rider",
+   "prediction": "hog-rider",
+   "score": 0.998,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "hog-rider/04320_3.jpg",
+   "label": "hog-rider",
+   "prediction": "hog-rider",
+   "score": 1.0,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "hog-rider/04365_4.jpg",
+   "label": "hog-rider",
+   "prediction": "hog-rider",
+   "score": 0.998,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "hog-rider/04395_4.jpg",
+   "label": "hog-rider",
+   "prediction": "hog-rider",
+   "score": 0.996,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "hog-rider/04500_4.jpg",
+   "label": "hog-rider",
+   "prediction": "hog-rider",
+   "score": 1.0,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "hog-rider/04515_3.jpg",
+   "label": "hog-rider",
+   "prediction": "hog-rider",
+   "score": 1.0,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "hog-rider/hog-rider.jpg",
+   "label": "hog-rider",
+   "prediction": "hog-rider",
+   "score": 0.984,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "ice-golem/00255_0.jpg",
+   "label": "ice-golem",
+   "prediction": "ice-golem",
+   "score": 0.925,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "ice-golem/00285_0.jpg",
+   "label": "ice-golem",
+   "prediction": "ice-golem",
+   "score": 0.997,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "ice-golem/00450_1.jpg",
+   "label": "ice-golem",
+   "prediction": "ice-golem",
+   "score": 0.958,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "ice-golem/00795_0.jpg",
+   "label": "ice-golem",
+   "prediction": "ice-golem",
+   "score": 0.942,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "ice-golem/00825_0.jpg",
+   "label": "ice-golem",
+   "prediction": "ice-golem",
+   "score": 0.982,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "ice-golem/01500_1.jpg",
+   "label": "ice-golem",
+   "prediction": "ice-golem",
+   "score": 0.997,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "ice-golem/01515_1.jpg",
+   "label": "ice-golem",
+   "prediction": "ice-golem",
+   "score": 0.995,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "ice-golem/01530_1.jpg",
+   "label": "ice-golem",
+   "prediction": "ice-golem",
+   "score": 0.997,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "ice-golem/01545_1.jpg",
+   "label": "ice-golem",
+   "prediction": "ice-golem",
+   "score": 0.992,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "ice-golem/01560_1.jpg",
+   "label": "ice-golem",
+   "prediction": "ice-golem",
+   "score": 0.988,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "ice-golem/01575_1.jpg",
+   "label": "ice-golem",
+   "prediction": "ice-golem",
+   "score": 0.989,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "ice-golem/01590_1.jpg",
+   "label": "ice-golem",
+   "prediction": "ice-golem",
+   "score": 0.987,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "ice-golem/01605_1.jpg",
+   "label": "ice-golem",
+   "prediction": "ice-golem",
+   "score": 0.983,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "ice-golem/01710_1.jpg",
+   "label": "ice-golem",
+   "prediction": "ice-golem",
+   "score": 0.983,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "ice-golem/02805_1.jpg",
+   "label": "ice-golem",
+   "prediction": "ice-golem",
+   "score": 0.992,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "ice-golem/02820_1.jpg",
+   "label": "ice-golem",
+   "prediction": "ice-golem",
+   "score": 0.991,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "ice-golem/05010_4.jpg",
+   "label": "ice-golem",
+   "prediction": "ice-golem",
+   "score": 0.996,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "ice-golem/ice-golem.jpg",
+   "label": "ice-golem",
+   "prediction": "ice-golem",
+   "score": 0.981,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "ice-spirit/00015_1.jpg",
+   "label": "ice-spirit",
+   "prediction": "ice-spirit",
+   "score": 0.979,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "ice-spirit/00045_4.jpg",
+   "label": "ice-spirit",
+   "prediction": "ice-spirit",
+   "score": 0.987,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "ice-spirit/00105_4.jpg",
+   "label": "ice-spirit",
+   "prediction": "ice-spirit",
+   "score": 0.989,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "ice-spirit/00135_1.jpg",
+   "label": "ice-spirit",
+   "prediction": "ice-spirit",
+   "score": 0.985,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "ice-spirit/00150_1.jpg",
+   "label": "ice-spirit",
+   "prediction": "ice-spirit",
+   "score": 0.994,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "ice-spirit/00330_1.jpg",
+   "label": "ice-spirit",
+   "prediction": "ice-spirit",
+   "score": 0.994,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "ice-spirit/01005_0.jpg",
+   "label": "ice-spirit",
+   "prediction": "ice-spirit",
+   "score": 0.465,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "ice-spirit/01035_0.jpg",
+   "label": "ice-spirit",
+   "prediction": "ice-spirit",
+   "score": 0.996,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "ice-spirit/01080_2.jpg",
+   "label": "ice-spirit",
+   "prediction": "empty",
+   "score": 0.167,
+   "exact": false,
+   "base": false
+  },
+  {
+   "file": "ice-spirit/01320_0.jpg",
+   "label": "ice-spirit",
+   "prediction": "ice-spirit",
+   "score": 0.753,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "ice-spirit/01395_0.jpg",
+   "label": "ice-spirit",
+   "prediction": "ice-spirit",
+   "score": 0.998,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "ice-spirit/01500_2.jpg",
+   "label": "ice-spirit",
+   "prediction": "ice-spirit",
+   "score": 0.992,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "ice-spirit/01515_2.jpg",
+   "label": "ice-spirit",
+   "prediction": "ice-spirit",
+   "score": 0.998,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "ice-spirit/01530_2.jpg",
+   "label": "ice-spirit",
+   "prediction": "ice-spirit",
+   "score": 0.994,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "ice-spirit/01545_2.jpg",
+   "label": "ice-spirit",
+   "prediction": "ice-spirit",
+   "score": 0.993,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "ice-spirit/01605_2.jpg",
+   "label": "ice-spirit",
+   "prediction": "ice-spirit",
+   "score": 0.992,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "ice-spirit/01845_2.jpg",
+   "label": "ice-spirit",
+   "prediction": "ice-spirit",
+   "score": 0.989,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "ice-spirit/03435_3.jpg",
+   "label": "ice-spirit",
+   "prediction": "ice-spirit",
+   "score": 0.954,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "ice-spirit/04500_1.jpg",
+   "label": "ice-spirit",
+   "prediction": "ice-spirit",
+   "score": 0.899,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "ice-spirit/ice-spirit.jpg",
+   "label": "ice-spirit",
+   "prediction": "ice-spirit",
+   "score": 0.994,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "ice-spirit-evolution/02700_0.jpg",
+   "label": "ice-spirit-evo",
+   "prediction": "ice-spirit-evo",
+   "score": 0.897,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "ice-spirit-evolution/02730_1.jpg",
+   "label": "ice-spirit-evo",
+   "prediction": "ice-spirit-evo",
+   "score": 0.99,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "ice-spirit-evolution/04425_4.jpg",
+   "label": "ice-spirit-evo",
+   "prediction": "ice-spirit-evo",
+   "score": 0.985,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "ice-spirit-evolution/04440_4.jpg",
+   "label": "ice-spirit-evo",
+   "prediction": "ice-spirit-evo",
+   "score": 0.969,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "ice-spirit-evolution/ice-spirit-evolution.jpg",
+   "label": "ice-spirit-evo",
+   "prediction": "ice-spirit-evo",
+   "score": 0.967,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "musketeer/00240_0.jpg",
+   "label": "musketeer",
+   "prediction": "musketeer",
+   "score": 0.983,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "musketeer/00255_3.jpg",
+   "label": "musketeer",
+   "prediction": "musketeer",
+   "score": 0.841,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "musketeer/00270_3.jpg",
+   "label": "musketeer",
+   "prediction": "musketeer",
+   "score": 0.994,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "musketeer/00285_3.jpg",
+   "label": "musketeer",
+   "prediction": "musketeer",
+   "score": 0.996,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "musketeer/00345_3.jpg",
+   "label": "musketeer",
+   "prediction": "musketeer",
+   "score": 0.979,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "musketeer/00360_3.jpg",
+   "label": "musketeer",
+   "prediction": "musketeer",
+   "score": 0.985,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "musketeer/00375_3.jpg",
+   "label": "musketeer",
+   "prediction": "musketeer",
+   "score": 0.988,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "musketeer/00405_3.jpg",
+   "label": "musketeer",
+   "prediction": "musketeer",
+   "score": 0.981,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "musketeer/00435_3.jpg",
+   "label": "musketeer",
+   "prediction": "musketeer",
+   "score": 0.988,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "musketeer/00480_3.jpg",
+   "label": "musketeer",
+   "prediction": "musketeer",
+   "score": 0.989,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "musketeer/00510_3.jpg",
+   "label": "musketeer",
+   "prediction": "musketeer",
+   "score": 0.994,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "musketeer/00555_3.jpg",
+   "label": "musketeer",
+   "prediction": "musketeer",
+   "score": 0.981,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "musketeer/00570_3.jpg",
+   "label": "musketeer",
+   "prediction": "musketeer",
+   "score": 0.995,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "musketeer/00600_3.jpg",
+   "label": "musketeer",
+   "prediction": "musketeer",
+   "score": 0.993,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "musketeer/01500_3.jpg",
+   "label": "musketeer",
+   "prediction": "musketeer",
+   "score": 0.962,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "musketeer/03840_0.jpg",
+   "label": "musketeer",
+   "prediction": "musketeer",
+   "score": 0.995,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "musketeer/04320_1.jpg",
+   "label": "musketeer",
+   "prediction": "musketeer",
+   "score": 0.989,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "musketeer/04800_0.jpg",
+   "label": "musketeer",
+   "prediction": "musketeer",
+   "score": 0.995,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "musketeer/04860_2.jpg",
+   "label": "musketeer",
+   "prediction": "musketeer",
+   "score": 0.994,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "musketeer/05475_4.jpg",
+   "label": "musketeer",
+   "prediction": "musketeer",
+   "score": 0.995,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "musketeer/musketeer.jpg",
+   "label": "musketeer",
+   "prediction": "musketeer",
+   "score": 0.983,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "skeletons/00180_0.jpg",
+   "label": "skeletons",
+   "prediction": "empty",
+   "score": 0.044,
+   "exact": false,
+   "base": false
+  },
+  {
+   "file": "skeletons/00210_0.jpg",
+   "label": "skeletons",
+   "prediction": "empty",
+   "score": 0.106,
+   "exact": false,
+   "base": false
+  },
+  {
+   "file": "skeletons/00225_4.jpg",
+   "label": "skeletons",
+   "prediction": "empty",
+   "score": 0.097,
+   "exact": false,
+   "base": false
+  },
+  {
+   "file": "skeletons/00240_4.jpg",
+   "label": "skeletons",
+   "prediction": "empty",
+   "score": 0.087,
+   "exact": false,
+   "base": false
+  },
+  {
+   "file": "skeletons/00345_4.jpg",
+   "label": "skeletons",
+   "prediction": "empty",
+   "score": 0.08,
+   "exact": false,
+   "base": false
+  },
+  {
+   "file": "skeletons/00360_4.jpg",
+   "label": "skeletons",
+   "prediction": "empty",
+   "score": 0.097,
+   "exact": false,
+   "base": false
+  },
+  {
+   "file": "skeletons/00450_0.jpg",
+   "label": "skeletons",
+   "prediction": "skeletons",
+   "score": 0.891,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "skeletons/00480_0.jpg",
+   "label": "skeletons",
+   "prediction": "skeletons",
+   "score": 0.97,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "skeletons/00780_1.jpg",
+   "label": "skeletons",
+   "prediction": "skeletons",
+   "score": 0.814,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "skeletons/00810_1.jpg",
+   "label": "skeletons",
+   "prediction": "skeletons",
+   "score": 0.974,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "skeletons/00870_1.jpg",
+   "label": "skeletons",
+   "prediction": "skeletons",
+   "score": 0.983,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "skeletons/00885_4.jpg",
+   "label": "skeletons",
+   "prediction": "empty",
+   "score": 0.086,
+   "exact": false,
+   "base": false
+  },
+  {
+   "file": "skeletons/01530_4.jpg",
+   "label": "skeletons",
+   "prediction": "empty",
+   "score": 0.084,
+   "exact": false,
+   "base": false
+  },
+  {
+   "file": "skeletons/01665_4.jpg",
+   "label": "skeletons",
+   "prediction": "empty",
+   "score": 0.108,
+   "exact": false,
+   "base": false
+  },
+  {
+   "file": "skeletons/01770_0.jpg",
+   "label": "skeletons",
+   "prediction": "skeletons",
+   "score": 0.88,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "skeletons/01785_0.jpg",
+   "label": "skeletons",
+   "prediction": "skeletons",
+   "score": 0.976,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "skeletons/02355_2.jpg",
+   "label": "skeletons",
+   "prediction": "skeletons",
+   "score": 0.991,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "skeletons/03150_4.jpg",
+   "label": "skeletons",
+   "prediction": "empty",
+   "score": 0.117,
+   "exact": false,
+   "base": false
+  },
+  {
+   "file": "skeletons/03645_4.jpg",
+   "label": "skeletons",
+   "prediction": "skeletons",
+   "score": 0.967,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "skeletons/05010_2.jpg",
+   "label": "skeletons",
+   "prediction": "empty",
+   "score": 0.139,
+   "exact": false,
+   "base": false
+  },
+  {
+   "file": "skeletons/05025_2.jpg",
+   "label": "skeletons",
+   "prediction": "empty",
+   "score": 0.101,
+   "exact": false,
+   "base": false
+  },
+  {
+   "file": "skeletons/05040_2.jpg",
+   "label": "skeletons",
+   "prediction": "empty",
+   "score": 0.077,
+   "exact": false,
+   "base": false
+  },
+  {
+   "file": "skeletons/06390_4.jpg",
+   "label": "skeletons",
+   "prediction": "empty",
+   "score": 0.079,
+   "exact": false,
+   "base": false
+  },
+  {
+   "file": "skeletons/skeletons.jpg",
+   "label": "skeletons",
+   "prediction": "skeletons",
+   "score": 0.962,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "skeletons-evolution/02730_0.jpg",
+   "label": "skeletons-evo",
+   "prediction": "skeletons-evo",
+   "score": 0.783,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "skeletons-evolution/02760_0.jpg",
+   "label": "skeletons-evo",
+   "prediction": "skeletons-evo",
+   "score": 0.981,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "skeletons-evolution/02790_1.jpg",
+   "label": "skeletons-evo",
+   "prediction": "skeletons-evo",
+   "score": 0.931,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "skeletons-evolution/02805_1.jpg",
+   "label": "skeletons-evo",
+   "prediction": "skeletons-evo",
+   "score": 0.984,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "skeletons-evolution/04875_2.jpg",
+   "label": "skeletons-evo",
+   "prediction": "skeletons-evo",
+   "score": 0.942,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "skeletons-evolution/05370_2.jpg",
+   "label": "skeletons-evo",
+   "prediction": "skeletons-evo",
+   "score": 0.725,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "skeletons-evolution/05385_2.jpg",
+   "label": "skeletons-evo",
+   "prediction": "skeletons-evo",
+   "score": 0.786,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "skeletons-evolution/skeletons-evolution.jpg",
+   "label": "skeletons-evo",
+   "prediction": "skeletons-evo",
+   "score": 0.961,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "the-log/00000_0.jpg",
+   "label": "the-log",
+   "prediction": "the-log",
+   "score": 0.991,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "the-log/00030_0.jpg",
+   "label": "the-log",
+   "prediction": "the-log",
+   "score": 0.991,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "the-log/00135_2.jpg",
+   "label": "the-log",
+   "prediction": "empty",
+   "score": 0.102,
+   "exact": false,
+   "base": false
+  },
+  {
+   "file": "the-log/00150_2.jpg",
+   "label": "the-log",
+   "prediction": "the-log",
+   "score": 0.973,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "the-log/00180_2.jpg",
+   "label": "the-log",
+   "prediction": "the-log",
+   "score": 0.981,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "the-log/00180_3.jpg",
+   "label": "the-log",
+   "prediction": "the-log",
+   "score": 0.977,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "the-log/00195_3.jpg",
+   "label": "the-log",
+   "prediction": "the-log",
+   "score": 0.98,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "the-log/00210_3.jpg",
+   "label": "the-log",
+   "prediction": "the-log",
+   "score": 0.99,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "the-log/01080_0.jpg",
+   "label": "the-log",
+   "prediction": "the-log",
+   "score": 0.955,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "the-log/01410_4.jpg",
+   "label": "the-log",
+   "prediction": "the-log",
+   "score": 0.747,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "the-log/02280_4.jpg",
+   "label": "the-log",
+   "prediction": "the-log",
+   "score": 0.975,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "the-log/02295_4.jpg",
+   "label": "the-log",
+   "prediction": "the-log",
+   "score": 0.974,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "the-log/02310_4.jpg",
+   "label": "the-log",
+   "prediction": "the-log",
+   "score": 0.971,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "the-log/02325_4.jpg",
+   "label": "the-log",
+   "prediction": "the-log",
+   "score": 0.965,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "the-log/02370_4.jpg",
+   "label": "the-log",
+   "prediction": "the-log",
+   "score": 0.919,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "the-log/02385_4.jpg",
+   "label": "the-log",
+   "prediction": "the-log",
+   "score": 0.964,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "the-log/04515_2.jpg",
+   "label": "the-log",
+   "prediction": "the-log",
+   "score": 0.995,
+   "exact": true,
+   "base": true
+  },
+  {
+   "file": "the-log/the-log.jpg",
+   "label": "the-log",
+   "prediction": "the-log",
+   "score": 0.963,
+   "exact": true,
+   "base": true
+  }
+ ],
+ "player_dev_frames": [
+  {
+   "file": "1",
+   "active": true,
+   "predicted_active": true,
+   "read_hand": [
+    "valkyrie",
+    "bomber",
+    "mega-minion",
+    "wizard"
+   ],
+   "label": [
+    "valkyrie",
+    "bomber",
+    "mega-minion",
+    "wizard"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "elixir": 10,
+   "read_elixir": 10,
+   "read_clock": 149
+  },
+  {
+   "file": "2",
+   "active": false,
+   "predicted_active": false,
+   "read_hand": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "label": [],
+   "correct": 0,
+   "eligible": 0,
+   "elixir": null,
+   "read_elixir": null,
+   "read_clock": null
+  },
+  {
+   "file": "3",
+   "active": true,
+   "predicted_active": true,
+   "read_hand": [
+    "mega-minion",
+    "giant",
+    "wizard",
+    "bomber"
+   ],
+   "label": [
+    "mega-minion",
+    "giant",
+    "wizard",
+    "bomber"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "elixir": 7,
+   "read_elixir": 7,
+   "read_clock": 163
+  },
+  {
+   "file": "4",
+   "active": true,
+   "predicted_active": true,
+   "read_hand": [
+    "mega-minion",
+    "archers",
+    "valkyrie",
+    "bomber"
+   ],
+   "label": [
+    "mega-minion",
+    "archers",
+    "valkyrie",
+    "bomber"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "elixir": 2,
+   "read_elixir": 2,
+   "read_clock": 147
+  },
+  {
+   "file": "5",
+   "active": true,
+   "predicted_active": true,
+   "read_hand": [
+    "mega-minion",
+    "archers",
+    "valkyrie",
+    "bomber"
+   ],
+   "label": [
+    "mega-minion",
+    "archers",
+    "valkyrie",
+    "bomber"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "elixir": 8,
+   "read_elixir": 8,
+   "read_clock": 132
+  },
+  {
+   "file": "6",
+   "active": true,
+   "predicted_active": true,
+   "read_hand": [
+    "mega-minion",
+    "archers",
+    "giant",
+    null
+   ],
+   "label": [
+    "mega-minion",
+    "archers",
+    "giant",
+    null
+   ],
+   "correct": 3,
+   "eligible": 3,
+   "elixir": 0,
+   "read_elixir": 0,
+   "read_clock": 116
+  },
+  {
+   "file": "7",
+   "active": true,
+   "predicted_active": true,
+   "read_hand": [
+    "mega-minion",
+    "archers",
+    "giant",
+    "wizard"
+   ],
+   "label": [
+    "mega-minion",
+    "archers",
+    "giant",
+    "wizard"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "elixir": 6,
+   "read_elixir": 6,
+   "read_clock": 101
+  },
+  {
+   "file": "8",
+   "active": true,
+   "predicted_active": true,
+   "read_hand": [
+    "mega-minion",
+    "valkyrie",
+    "mini-pekka",
+    "wizard"
+   ],
+   "label": [
+    "mega-minion",
+    "valkyrie",
+    "mini-pekka",
+    "wizard"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "elixir": 3,
+   "read_elixir": 3,
+   "read_clock": 86
+  },
+  {
+   "file": "9",
+   "active": true,
+   "predicted_active": true,
+   "read_hand": [
+    "mega-minion",
+    "valkyrie",
+    "mini-pekka",
+    "wizard"
+   ],
+   "label": [
+    "mega-minion",
+    "valkyrie",
+    "mini-pekka",
+    "wizard"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "elixir": 9,
+   "read_elixir": 9,
+   "read_clock": 70
+  },
+  {
+   "file": "10",
+   "active": true,
+   "predicted_active": true,
+   "read_hand": [
+    "mega-minion",
+    "valkyrie",
+    "archers",
+    "bomber"
+   ],
+   "label": [
+    "archers",
+    "bomber",
+    null,
+    null
+   ],
+   "correct": 0,
+   "eligible": 2,
+   "elixir": 4,
+   "read_elixir": 4,
+   "read_clock": 55
+  },
+  {
+   "file": "11",
+   "active": true,
+   "predicted_active": true,
+   "read_hand": [
+    "mega-minion",
+    "giant",
+    "mini-pekka",
+    "wizard"
+   ],
+   "label": [
+    "mega-minion",
+    "giant",
+    "mini-pekka",
+    "wizard"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "elixir": 3,
+   "read_elixir": 3,
+   "read_clock": 39
+  },
+  {
+   "file": "12",
+   "active": false,
+   "predicted_active": false,
+   "read_hand": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "label": [],
+   "correct": 0,
+   "eligible": 0,
+   "elixir": null,
+   "read_elixir": null,
+   "read_clock": null
+  },
+  {
+   "file": "13",
+   "active": false,
+   "predicted_active": false,
+   "read_hand": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "label": [],
+   "correct": 0,
+   "eligible": 0,
+   "elixir": null,
+   "read_elixir": null,
+   "read_clock": null
+  },
+  {
+   "file": "14",
+   "active": true,
+   "predicted_active": true,
+   "read_hand": [
+    "giant",
+    null,
+    "mega-minion",
+    "valkyrie"
+   ],
+   "label": [
+    "giant",
+    "tombstone",
+    "mega-minion",
+    "valkyrie"
+   ],
+   "correct": 3,
+   "eligible": 4,
+   "elixir": 9,
+   "read_elixir": 9,
+   "read_clock": 164
+  },
+  {
+   "file": "15",
+   "active": true,
+   "predicted_active": true,
+   "read_hand": [
+    "mini-pekka",
+    "wizard",
+    null,
+    "archers"
+   ],
+   "label": [
+    "mini-pekka",
+    "wizard",
+    "mega-minion",
+    "archers"
+   ],
+   "correct": 3,
+   "eligible": 4,
+   "elixir": 2,
+   "read_elixir": 2,
+   "read_clock": 149
+  },
+  {
+   "file": "16",
+   "active": true,
+   "predicted_active": true,
+   "read_hand": [
+    "mini-pekka",
+    "wizard",
+    "mega-minion",
+    "bomber"
+   ],
+   "label": [
+    "mini-pekka",
+    "wizard",
+    "mega-minion",
+    "bomber"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "elixir": 5,
+   "read_elixir": 5,
+   "read_clock": 134
+  },
+  {
+   "file": "17",
+   "active": true,
+   "predicted_active": true,
+   "read_hand": [
+    null,
+    "wizard",
+    "tombstone",
+    "bomber"
+   ],
+   "label": [
+    null,
+    "wizard",
+    "tombstone",
+    "bomber"
+   ],
+   "correct": 3,
+   "eligible": 3,
+   "elixir": 3,
+   "read_elixir": 3,
+   "read_clock": 118
+  },
+  {
+   "file": "18",
+   "active": true,
+   "predicted_active": true,
+   "read_hand": [
+    "valkyrie",
+    "wizard",
+    "tombstone",
+    "archers"
+   ],
+   "label": [
+    "valkyrie",
+    "wizard",
+    "tombstone",
+    "archers"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "elixir": 2,
+   "read_elixir": 2,
+   "read_clock": 103
+  },
+  {
+   "file": "19",
+   "active": true,
+   "predicted_active": true,
+   "read_hand": [
+    "valkyrie",
+    "wizard",
+    "tombstone",
+    "archers"
+   ],
+   "label": [
+    "valkyrie",
+    "wizard",
+    "tombstone",
+    "archers"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "elixir": 7,
+   "read_elixir": 7,
+   "read_clock": 88
+  },
+  {
+   "file": "20",
+   "active": true,
+   "predicted_active": true,
+   "read_hand": [
+    "valkyrie",
+    "wizard",
+    "mega-minion",
+    "archers"
+   ],
+   "label": [
+    "valkyrie",
+    "wizard",
+    "mega-minion",
+    "archers"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "elixir": 7,
+   "read_elixir": 7,
+   "read_clock": 72
+  },
+  {
+   "file": "21",
+   "active": true,
+   "predicted_active": true,
+   "read_hand": [
+    "valkyrie",
+    "giant",
+    "mega-minion",
+    "archers"
+   ],
+   "label": [
+    "valkyrie",
+    "giant",
+    "mega-minion",
+    "archers"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "elixir": 5,
+   "read_elixir": 5,
+   "read_clock": 57
+  },
+  {
+   "file": "22",
+   "active": true,
+   "predicted_active": true,
+   "read_hand": [
+    "valkyrie",
+    "giant",
+    "mega-minion",
+    "archers"
+   ],
+   "label": [
+    "valkyrie",
+    "giant",
+    "mega-minion",
+    "archers"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "elixir": 10,
+   "read_elixir": 10,
+   "read_clock": 41
+  },
+  {
+   "file": "23",
+   "active": true,
+   "predicted_active": true,
+   "read_hand": [
+    "valkyrie",
+    "giant",
+    "tombstone",
+    "bomber"
+   ],
+   "label": [
+    "valkyrie",
+    "giant",
+    "tombstone",
+    "bomber"
+   ],
+   "correct": 4,
+   "eligible": 4,
+   "elixir": 7,
+   "read_elixir": 7,
+   "read_clock": 26
+  },
+  {
+   "file": "24",
+   "active": true,
+   "predicted_active": true,
+   "read_hand": [
+    "archers",
+    "mini-pekka",
+    "tombstone",
+    null
+   ],
+   "label": [
+    "archers",
+    "mini-pekka",
+    "tombstone",
+    null
+   ],
+   "correct": 3,
+   "eligible": 3,
+   "elixir": 2,
+   "read_elixir": 2,
+   "read_clock": 11
+  },
+  {
+   "file": "25",
+   "active": false,
+   "predicted_active": false,
+   "read_hand": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "label": [],
+   "correct": 0,
+   "eligible": 0,
+   "elixir": null,
+   "read_elixir": null,
+   "read_clock": null
+  }
+ ]
+}

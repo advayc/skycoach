@@ -1,0 +1,57 @@
+# AlphaClash 720x1600 TV. Hand labels before evaluation. The two upper hands
+# and next cards are not scored. + is overtime. v is an empty or sliding slot.
+# Corrected 2865 rows 12,14 (Goblin Cage, visible crest) and 4438 row 12 (5) after full-size review.
+# F fireball P P.E.K.K.A R ram M minions B bandit K golden knight E electro wizard
+# Z zap G royal ghost T tornado S guards X electro giant D baby dragon L lightning
+# C goblin cage I ice wizard
+790
+2:49 6 FBRM
+2:37 7 FPRM
+2:25 7 FPRE
+2:12 2 FPKB
+2:00 6 FPKB
+1:48 4 FPKE
+1:36 4 FPRE
+1:23 8 FPRE
+1:11 7 FPZE
+0:59 5 FPZM
+0:47 7 FPRM
+0:34 1 FBZM
+0:22 3 FRZM
+0:10 1 FPBE
++1:58 3 FPRK
++1:45 4 FPZM
+2865
+2:41 8 TSXD
+2:25 7 TSLD
+2:09 3 TCLK
+1:53 2 DXLK
+1:37 3 DXLS
+1:20 8 DXLS
+1:04 4 TXLC
+0:48 10 TXLK
+0:32 8 DSLK
+0:16 2 TILX
+0:01 3 TCLX
++1:44 9 TSLX
++1:27 3 KSLC
++1:11 7 ITLC
++0:55 3 KTLC
++0:39 8 IXLC
+4438
+2:42 9 MZBF
+2:32 9 MZPF
+2:23 2 EZRF
+2:13 6 EZRF
+2:03 1 GZBF
+1:54 5 GZBF
+1:44 8 GZBF
+1:34 8 PZBF
+1:25 9 PZMF
+1:15 8 PZEF
+1:05 3 RZEF
+0:55 1 BZGF
+0:46 5 BZMF
+0:35 6 EZPF
+0:25 5 EZRF
+0:15 3 GBMF

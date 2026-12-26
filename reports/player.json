@@ -1,0 +1,1094 @@
+{
+ "summary": {
+  "frames": 54,
+  "slots": 216,
+  "correct": 216,
+  "hands": 54,
+  "clocks": 54,
+  "mana_known": 51,
+  "mana": 51,
+  "source": "cViper971 public demo, 79 to 238 seconds. Whole video seen during development."
+ },
+ "frames": [
+  {
+   "t": 79,
+   "label": [
+    "goblins",
+    "giant",
+    "spear-goblins",
+    "minions"
+   ],
+   "predicted": [
+    "goblins",
+    "giant",
+    "spear-goblins",
+    "minions"
+   ],
+   "seconds": 162,
+   "read_seconds": 162,
+   "elixir": 10,
+   "read_elixir": 10,
+   "correct": 4
+  },
+  {
+   "t": 82,
+   "label": [
+    "goblins",
+    "giant",
+    "spear-goblins",
+    "minions"
+   ],
+   "predicted": [
+    "goblins",
+    "giant",
+    "spear-goblins",
+    "minions"
+   ],
+   "seconds": 159,
+   "read_seconds": 159,
+   "elixir": 10,
+   "read_elixir": 10,
+   "correct": 4
+  },
+  {
+   "t": 85,
+   "label": [
+    "goblins",
+    "giant",
+    "spear-goblins",
+    "minions"
+   ],
+   "predicted": [
+    "goblins",
+    "giant",
+    "spear-goblins",
+    "minions"
+   ],
+   "seconds": 156,
+   "read_seconds": 156,
+   "elixir": 10,
+   "read_elixir": 10,
+   "correct": 4
+  },
+  {
+   "t": 88,
+   "label": [
+    "goblins",
+    "giant",
+    "spear-goblins",
+    "minions"
+   ],
+   "predicted": [
+    "goblins",
+    "giant",
+    "spear-goblins",
+    "minions"
+   ],
+   "seconds": 152,
+   "read_seconds": 152,
+   "elixir": 10,
+   "read_elixir": 10,
+   "correct": 4
+  },
+  {
+   "t": 91,
+   "label": [
+    "goblins",
+    "giant",
+    "spear-goblins",
+    "minions"
+   ],
+   "predicted": [
+    "goblins",
+    "giant",
+    "spear-goblins",
+    "minions"
+   ],
+   "seconds": 150,
+   "read_seconds": 150,
+   "elixir": 10,
+   "read_elixir": 10,
+   "correct": 4
+  },
+  {
+   "t": 94,
+   "label": [
+    "goblins",
+    "giant",
+    "spear-goblins",
+    "minions"
+   ],
+   "predicted": [
+    "goblins",
+    "giant",
+    "spear-goblins",
+    "minions"
+   ],
+   "seconds": 147,
+   "read_seconds": 147,
+   "elixir": 10,
+   "read_elixir": 10,
+   "correct": 4
+  },
+  {
+   "t": 97,
+   "label": [
+    "knight",
+    null,
+    "spear-goblins",
+    "mini-pekka"
+   ],
+   "predicted": [
+    "knight",
+    null,
+    "spear-goblins",
+    "mini-pekka"
+   ],
+   "seconds": 144,
+   "read_seconds": 144,
+   "elixir": 0,
+   "read_elixir": 0,
+   "correct": 4
+  },
+  {
+   "t": 100,
+   "label": [
+    "knight",
+    "musketeer",
+    "spear-goblins",
+    "mini-pekka"
+   ],
+   "predicted": [
+    "knight",
+    "musketeer",
+    "spear-goblins",
+    "mini-pekka"
+   ],
+   "seconds": 141,
+   "read_seconds": 141,
+   "elixir": 1,
+   "read_elixir": 1,
+   "correct": 4
+  },
+  {
+   "t": 103,
+   "label": [
+    "knight",
+    "musketeer",
+    "spear-goblins",
+    "mini-pekka"
+   ],
+   "predicted": [
+    "knight",
+    "musketeer",
+    "spear-goblins",
+    "mini-pekka"
+   ],
+   "seconds": 138,
+   "read_seconds": 138,
+   "elixir": 2,
+   "read_elixir": 2,
+   "correct": 4
+  },
+  {
+   "t": 106,
+   "label": [
+    "knight",
+    "musketeer",
+    "archers",
+    "mini-pekka"
+   ],
+   "predicted": [
+    "knight",
+    "musketeer",
+    "archers",
+    "mini-pekka"
+   ],
+   "seconds": 135,
+   "read_seconds": 135,
+   "elixir": 1,
+   "read_elixir": 1,
+   "correct": 4
+  },
+  {
+   "t": 109,
+   "label": [
+    "knight",
+    "musketeer",
+    "archers",
+    "mini-pekka"
+   ],
+   "predicted": [
+    "knight",
+    "musketeer",
+    "archers",
+    "mini-pekka"
+   ],
+   "seconds": 132,
+   "read_seconds": 132,
+   "elixir": 2,
+   "read_elixir": 2,
+   "correct": 4
+  },
+  {
+   "t": 112,
+   "label": [
+    "knight",
+    "musketeer",
+    "goblins",
+    "mini-pekka"
+   ],
+   "predicted": [
+    "knight",
+    "musketeer",
+    "goblins",
+    "mini-pekka"
+   ],
+   "seconds": 129,
+   "read_seconds": 129,
+   "elixir": 0,
+   "read_elixir": 0,
+   "correct": 4
+  },
+  {
+   "t": 115,
+   "label": [
+    "knight",
+    "musketeer",
+    "goblins",
+    "mini-pekka"
+   ],
+   "predicted": [
+    "knight",
+    "musketeer",
+    "goblins",
+    "mini-pekka"
+   ],
+   "seconds": 126,
+   "read_seconds": 126,
+   "elixir": 1,
+   "read_elixir": 1,
+   "correct": 4
+  },
+  {
+   "t": 118,
+   "label": [
+    "knight",
+    "musketeer",
+    "goblins",
+    "mini-pekka"
+   ],
+   "predicted": [
+    "knight",
+    "musketeer",
+    "goblins",
+    "mini-pekka"
+   ],
+   "seconds": 123,
+   "read_seconds": 123,
+   "elixir": 2,
+   "read_elixir": 2,
+   "correct": 4
+  },
+  {
+   "t": 121,
+   "label": [
+    "knight",
+    "musketeer",
+    "minions",
+    "mini-pekka"
+   ],
+   "predicted": [
+    "knight",
+    "musketeer",
+    "minions",
+    "mini-pekka"
+   ],
+   "seconds": 120,
+   "read_seconds": 120,
+   "elixir": 1,
+   "read_elixir": 1,
+   "correct": 4
+  },
+  {
+   "t": 124,
+   "label": [
+    "knight",
+    "musketeer",
+    "minions",
+    "mini-pekka"
+   ],
+   "predicted": [
+    "knight",
+    "musketeer",
+    "minions",
+    "mini-pekka"
+   ],
+   "seconds": 117,
+   "read_seconds": 117,
+   "elixir": 3,
+   "read_elixir": 3,
+   "correct": 4
+  },
+  {
+   "t": 127,
+   "label": [
+    "knight",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "predicted": [
+    "knight",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "seconds": 114,
+   "read_seconds": 114,
+   "elixir": 1,
+   "read_elixir": 1,
+   "correct": 4
+  },
+  {
+   "t": 130,
+   "label": [
+    "knight",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "predicted": [
+    "knight",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "seconds": 111,
+   "read_seconds": 111,
+   "elixir": 2,
+   "read_elixir": 2,
+   "correct": 4
+  },
+  {
+   "t": 133,
+   "label": [
+    null,
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "predicted": [
+    null,
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "seconds": 108,
+   "read_seconds": 108,
+   "elixir": null,
+   "read_elixir": null,
+   "correct": 4
+  },
+  {
+   "t": 136,
+   "label": [
+    "spear-goblins",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "predicted": [
+    "spear-goblins",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "seconds": 105,
+   "read_seconds": 105,
+   "elixir": 1,
+   "read_elixir": 1,
+   "correct": 4
+  },
+  {
+   "t": 139,
+   "label": [
+    "spear-goblins",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "predicted": [
+    "spear-goblins",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "seconds": 102,
+   "read_seconds": 102,
+   "elixir": 2,
+   "read_elixir": 2,
+   "correct": 4
+  },
+  {
+   "t": 142,
+   "label": [
+    "archers",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "predicted": [
+    "archers",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "seconds": 99,
+   "read_seconds": 99,
+   "elixir": 1,
+   "read_elixir": 1,
+   "correct": 4
+  },
+  {
+   "t": 145,
+   "label": [
+    "archers",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "predicted": [
+    "archers",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "seconds": 96,
+   "read_seconds": 96,
+   "elixir": 2,
+   "read_elixir": 2,
+   "correct": 4
+  },
+  {
+   "t": 148,
+   "label": [
+    null,
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "predicted": [
+    null,
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "seconds": 93,
+   "read_seconds": 93,
+   "elixir": 0,
+   "read_elixir": 0,
+   "correct": 4
+  },
+  {
+   "t": 151,
+   "label": [
+    "goblins",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "predicted": [
+    "goblins",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "seconds": 90,
+   "read_seconds": 90,
+   "elixir": 1,
+   "read_elixir": 1,
+   "correct": 4
+  },
+  {
+   "t": 154,
+   "label": [
+    "minions",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "predicted": [
+    "minions",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "seconds": 87,
+   "read_seconds": 87,
+   "elixir": 0,
+   "read_elixir": 0,
+   "correct": 4
+  },
+  {
+   "t": 157,
+   "label": [
+    "minions",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "predicted": [
+    "minions",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "seconds": 84,
+   "read_seconds": 84,
+   "elixir": 1,
+   "read_elixir": 1,
+   "correct": 4
+  },
+  {
+   "t": 160,
+   "label": [
+    "minions",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "predicted": [
+    "minions",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "seconds": 81,
+   "read_seconds": 81,
+   "elixir": 2,
+   "read_elixir": 2,
+   "correct": 4
+  },
+  {
+   "t": 163,
+   "label": [
+    "knight",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "predicted": [
+    "knight",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "seconds": 78,
+   "read_seconds": 78,
+   "elixir": 0,
+   "read_elixir": 0,
+   "correct": 4
+  },
+  {
+   "t": 166,
+   "label": [
+    "knight",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "predicted": [
+    "knight",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "seconds": 75,
+   "read_seconds": 75,
+   "elixir": 1,
+   "read_elixir": 1,
+   "correct": 4
+  },
+  {
+   "t": 169,
+   "label": [
+    "knight",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "predicted": [
+    "knight",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "seconds": 72,
+   "read_seconds": 72,
+   "elixir": 3,
+   "read_elixir": 3,
+   "correct": 4
+  },
+  {
+   "t": 172,
+   "label": [
+    "spear-goblins",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "predicted": [
+    "spear-goblins",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "seconds": 69,
+   "read_seconds": 69,
+   "elixir": 1,
+   "read_elixir": 1,
+   "correct": 4
+  },
+  {
+   "t": 175,
+   "label": [
+    null,
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "predicted": [
+    null,
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "seconds": 66,
+   "read_seconds": 66,
+   "elixir": null,
+   "read_elixir": null,
+   "correct": 4
+  },
+  {
+   "t": 178,
+   "label": [
+    "archers",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "predicted": [
+    "archers",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "seconds": 63,
+   "read_seconds": 63,
+   "elixir": 1,
+   "read_elixir": 1,
+   "correct": 4
+  },
+  {
+   "t": 181,
+   "label": [
+    "archers",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "predicted": [
+    "archers",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "seconds": 60,
+   "read_seconds": 60,
+   "elixir": 2,
+   "read_elixir": 2,
+   "correct": 4
+  },
+  {
+   "t": 184,
+   "label": [
+    "goblins",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "predicted": [
+    "goblins",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "seconds": 57,
+   "read_seconds": 57,
+   "elixir": 1,
+   "read_elixir": 1,
+   "correct": 4
+  },
+  {
+   "t": 187,
+   "label": [
+    "minions",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "predicted": [
+    "minions",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "seconds": 54,
+   "read_seconds": 54,
+   "elixir": 1,
+   "read_elixir": 1,
+   "correct": 4
+  },
+  {
+   "t": 190,
+   "label": [
+    null,
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "predicted": [
+    null,
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "seconds": 51,
+   "read_seconds": 51,
+   "elixir": 0,
+   "read_elixir": 0,
+   "correct": 4
+  },
+  {
+   "t": 193,
+   "label": [
+    "knight",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "predicted": [
+    "knight",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "seconds": 48,
+   "read_seconds": 48,
+   "elixir": 3,
+   "read_elixir": 3,
+   "correct": 4
+  },
+  {
+   "t": 196,
+   "label": [
+    null,
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "predicted": [
+    null,
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "seconds": 45,
+   "read_seconds": 45,
+   "elixir": null,
+   "read_elixir": null,
+   "correct": 4
+  },
+  {
+   "t": 199,
+   "label": [
+    "archers",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "predicted": [
+    "archers",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "seconds": 42,
+   "read_seconds": 42,
+   "elixir": 2,
+   "read_elixir": 2,
+   "correct": 4
+  },
+  {
+   "t": 202,
+   "label": [
+    "goblins",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "predicted": [
+    "goblins",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "seconds": 39,
+   "read_seconds": 39,
+   "elixir": 1,
+   "read_elixir": 1,
+   "correct": 4
+  },
+  {
+   "t": 205,
+   "label": [
+    "minions",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "predicted": [
+    "minions",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "seconds": 36,
+   "read_seconds": 36,
+   "elixir": 1,
+   "read_elixir": 1,
+   "correct": 4
+  },
+  {
+   "t": 208,
+   "label": [
+    null,
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "predicted": [
+    null,
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "seconds": 33,
+   "read_seconds": 33,
+   "elixir": 0,
+   "read_elixir": 0,
+   "correct": 4
+  },
+  {
+   "t": 211,
+   "label": [
+    "knight",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "predicted": [
+    "knight",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "seconds": 30,
+   "read_seconds": 30,
+   "elixir": 2,
+   "read_elixir": 2,
+   "correct": 4
+  },
+  {
+   "t": 214,
+   "label": [
+    "spear-goblins",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "predicted": [
+    "spear-goblins",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "seconds": 27,
+   "read_seconds": 27,
+   "elixir": 2,
+   "read_elixir": 2,
+   "correct": 4
+  },
+  {
+   "t": 217,
+   "label": [
+    null,
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "predicted": [
+    null,
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "seconds": 24,
+   "read_seconds": 24,
+   "elixir": 2,
+   "read_elixir": 2,
+   "correct": 4
+  },
+  {
+   "t": 220,
+   "label": [
+    "goblins",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "predicted": [
+    "goblins",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "seconds": 21,
+   "read_seconds": 21,
+   "elixir": 1,
+   "read_elixir": 1,
+   "correct": 4
+  },
+  {
+   "t": 223,
+   "label": [
+    "goblins",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "predicted": [
+    "goblins",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "seconds": 18,
+   "read_seconds": 18,
+   "elixir": 3,
+   "read_elixir": 3,
+   "correct": 4
+  },
+  {
+   "t": 226,
+   "label": [
+    "minions",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "predicted": [
+    "minions",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "seconds": 15,
+   "read_seconds": 15,
+   "elixir": 3,
+   "read_elixir": 3,
+   "correct": 4
+  },
+  {
+   "t": 229,
+   "label": [
+    "knight",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "predicted": [
+    "knight",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "seconds": 12,
+   "read_seconds": 12,
+   "elixir": 2,
+   "read_elixir": 2,
+   "correct": 4
+  },
+  {
+   "t": 232,
+   "label": [
+    "spear-goblins",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "predicted": [
+    "spear-goblins",
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "seconds": 9,
+   "read_seconds": 9,
+   "elixir": 1,
+   "read_elixir": 1,
+   "correct": 4
+  },
+  {
+   "t": 235,
+   "label": [
+    null,
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "predicted": [
+    null,
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "seconds": 6,
+   "read_seconds": 6,
+   "elixir": 2,
+   "read_elixir": 2,
+   "correct": 4
+  },
+  {
+   "t": 238,
+   "label": [
+    null,
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "predicted": [
+    null,
+    "musketeer",
+    "giant",
+    "mini-pekka"
+   ],
+   "seconds": 3,
+   "read_seconds": 3,
+   "elixir": 1,
+   "read_elixir": 1,
+   "correct": 4
+  }
+ ]
+}

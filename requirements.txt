@@ -1,0 +1,7 @@
+# macOS arm64 & CPython 3.11. Pinned runtime, no cloud inference or training libraries.
+numpy==2.4.6
+onnxruntime==1.32.0
+opencv-python-headless==5.1.0.95
+starlette==1.11.2
+uvicorn==0.58.0
+websockets==17.4

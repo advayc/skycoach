@@ -1,0 +1,774 @@
+{
+ "hud": {
+  "tv": {
+   "n": 73,
+   "correct": 289,
+   "total": 292,
+   "hand_match": 70,
+   "elixir": 73,
+   "clock": 73,
+   "detected": 73
+  },
+  "hand_crops": {
+   "n": 227,
+   "exact": 205,
+   "base": 205,
+   "nonempty": 168,
+   "base_nonempty": 150,
+   "false_positives": 4
+  },
+  "player_dev": {
+   "n": 21,
+   "detected": 21,
+   "correct": 75,
+   "total": 79,
+   "elixir": 21,
+   "negative": 4,
+   "false_positives": 0
+  }
+ },
+ "field": {
+  "frames": 1319,
+  "truth": 4014,
+  "predictions": 3852,
+  "matched": 3438,
+  "matched_side": 3416,
+  "team_given_box": 3942,
+  "precision": 0.8925,
+  "recall": 0.8565,
+  "f1": 0.8741,
+  "side_f1": 0.8685,
+  "team_accuracy": 0.9821
+ },
+ "forecast": {
+  "1": {
+   "sides": 31573,
+   "hits": 18532,
+   "popular_hits": 8808
+  },
+  "2": {
+   "sides": 31554,
+   "hits": 24123,
+   "popular_hits": 7842
+  },
+  "3": {
+   "sides": 31538,
+   "hits": 26745,
+   "popular_hits": 6678
+  },
+  "4": {
+   "sides": 31509,
+   "hits": 27828,
+   "popular_hits": 5301
+  },
+  "5": {
+   "sides": 31467,
+   "hits": 28163,
+   "popular_hits": 3727
+  },
+  "6": {
+   "sides": 31281,
+   "hits": 27734,
+   "popular_hits": 1974
+  },
+  "7": {
+   "sides": 30550,
+   "hits": 25546,
+   "popular_hits": 620
+  }
+ },
+ "replays": {
+  "train": 132668,
+  "dev": 7693,
+  "test": 15799,
+  "events": 10976839,
+  "deck_overlap": {
+   "5": {
+    "sides": 2654,
+    "wins": 1368,
+    "draws": 0
+   },
+   "6": {
+    "sides": 5651,
+    "wins": 2969,
+    "draws": 2
+   },
+   "7": {
+    "sides": 116,
+    "wins": 65,
+    "draws": 0
+   },
+   "8": {
+    "sides": 0,
+    "wins": 0,
+    "draws": 0
+   }
+  }
+ },
+ "counts": {
+  "cards": 124,
+  "evo": 46,
+  "hero": 18,
+  "policy": 123,
+  "presets": 21
+ },
+ "sim": {
+  "coach-13": [
+   {
+    "mode": "delay",
+    "opponent": "scripted",
+    "level": 13,
+    "n": 40,
+    "wins": 38,
+    "losses": 2,
+    "draws": 0,
+    "faults": 0,
+    "pairs": 20,
+    "ci": [
+     0.875,
+     1.0
+    ],
+    "decisions": 26812,
+    "played": 866,
+    "blocked": 55,
+    "abilities": 0,
+    "illegal": 0,
+    "unmodelled": 0,
+    "refused": 0,
+    "decks": 1
+   },
+   {
+    "mode": "delay",
+    "opponent": "kylmaro",
+    "level": 13,
+    "n": 40,
+    "wins": 1,
+    "losses": 39,
+    "draws": 0,
+    "faults": 0,
+    "pairs": 20,
+    "ci": [
+     0.0,
+     0.075
+    ],
+    "decisions": 29530,
+    "played": 956,
+    "blocked": 55,
+    "abilities": 0,
+    "illegal": 0,
+    "unmodelled": 0,
+    "refused": 0,
+    "decks": 1
+   }
+  ],
+  "coach-mixed": [
+   {
+    "mode": "delay",
+    "opponent": "scripted",
+    "level": 11,
+    "n": 40,
+    "wins": 40,
+    "losses": 0,
+    "draws": 0,
+    "faults": 0,
+    "pairs": 20,
+    "ci": [
+     1.0,
+     1.0
+    ],
+    "decisions": 28852,
+    "played": 1125,
+    "blocked": 85,
+    "abilities": 0,
+    "illegal": 0,
+    "unmodelled": 0,
+    "refused": 0,
+    "decks": 20
+   },
+   {
+    "mode": "delay",
+    "opponent": "kylmaro",
+    "level": 11,
+    "n": 40,
+    "wins": 5,
+    "losses": 35,
+    "draws": 0,
+    "faults": 0,
+    "pairs": 20,
+    "ci": [
+     0.05,
+     0.225
+    ],
+    "decisions": 33291,
+    "played": 1412,
+    "blocked": 94,
+    "abilities": 0,
+    "illegal": 0,
+    "unmodelled": 0,
+    "refused": 0,
+    "decks": 20
+   }
+  ],
+  "public-state": [
+   {
+    "mode": "sample",
+    "opponent": "scripted",
+    "level": 11,
+    "n": 80,
+    "wins": 79,
+    "losses": 1,
+    "draws": 0,
+    "faults": 0,
+    "pairs": 40,
+    "ci": [
+     0.9625,
+     1.0
+    ],
+    "decisions": 42397,
+    "played": 1195,
+    "blocked": 0,
+    "abilities": 172,
+    "illegal": 0,
+    "unmodelled": 0,
+    "refused": 0,
+    "decks": 1
+   },
+   {
+    "mode": "timed",
+    "opponent": "scripted",
+    "level": 11,
+    "n": 80,
+    "wins": 80,
+    "losses": 0,
+    "draws": 0,
+    "faults": 0,
+    "pairs": 40,
+    "ci": [
+     1.0,
+     1.0
+    ],
+    "decisions": 42708,
+    "played": 1207,
+    "blocked": 0,
+    "abilities": 176,
+    "illegal": 0,
+    "unmodelled": 0,
+    "refused": 0,
+    "decks": 1
+   },
+   {
+    "mode": "sample",
+    "opponent": "kylmaro",
+    "level": 11,
+    "n": 80,
+    "wins": 31,
+    "losses": 49,
+    "draws": 0,
+    "faults": 0,
+    "pairs": 40,
+    "ci": [
+     0.275,
+     0.5
+    ],
+    "decisions": 66756,
+    "played": 2276,
+    "blocked": 0,
+    "abilities": 323,
+    "illegal": 0,
+    "unmodelled": 0,
+    "refused": 0,
+    "decks": 1
+   },
+   {
+    "mode": "timed",
+    "opponent": "kylmaro",
+    "level": 11,
+    "n": 80,
+    "wins": 40,
+    "losses": 40,
+    "draws": 0,
+    "faults": 0,
+    "pairs": 40,
+    "ci": [
+     0.3875,
+     0.6125
+    ],
+    "decisions": 67075,
+    "played": 2303,
+    "blocked": 0,
+    "abilities": 338,
+    "illegal": 0,
+    "unmodelled": 0,
+    "refused": 0,
+    "decks": 1
+   }
+  ],
+  "ablation-13": [
+   {
+    "mode": "timed",
+    "opponent": "kylmaro",
+    "level": 13,
+    "n": 40,
+    "wins": 17,
+    "losses": 23,
+    "draws": 0,
+    "faults": 0,
+    "pairs": 20,
+    "ci": [
+     0.275,
+     0.575
+    ],
+    "decisions": 32943,
+    "played": 1133,
+    "blocked": 0,
+    "abilities": 165,
+    "illegal": 0,
+    "unmodelled": 0,
+    "refused": 0,
+    "decks": 1
+   },
+   {
+    "mode": "noability",
+    "opponent": "kylmaro",
+    "level": 13,
+    "n": 40,
+    "wins": 11,
+    "losses": 29,
+    "draws": 0,
+    "faults": 0,
+    "pairs": 20,
+    "ci": [
+     0.125,
+     0.45
+    ],
+    "decisions": 33139,
+    "played": 1151,
+    "blocked": 0,
+    "abilities": 0,
+    "illegal": 0,
+    "unmodelled": 0,
+    "refused": 0,
+    "decks": 1
+   },
+   {
+    "mode": "coach",
+    "opponent": "kylmaro",
+    "level": 13,
+    "n": 40,
+    "wins": 5,
+    "losses": 35,
+    "draws": 0,
+    "faults": 0,
+    "pairs": 20,
+    "ci": [
+     0.025,
+     0.25
+    ],
+    "decisions": 29522,
+    "played": 993,
+    "blocked": 198,
+    "abilities": 0,
+    "illegal": 0,
+    "unmodelled": 0,
+    "refused": 0,
+    "decks": 1
+   }
+  ],
+  "coach-control": [
+   {
+    "mode": "delay",
+    "opponent": "scripted",
+    "level": 13,
+    "n": 40,
+    "wins": 36,
+    "losses": 4,
+    "draws": 0,
+    "faults": 0,
+    "pairs": 20,
+    "ci": [
+     0.775,
+     1.0
+    ],
+    "decisions": 26601,
+    "played": 835,
+    "blocked": 50,
+    "abilities": 0,
+    "illegal": 0,
+    "unmodelled": 0,
+    "refused": 0,
+    "decks": 1
+   }
+  ],
+  "coach-final": [
+   {
+    "mode": "projection",
+    "opponent": "scripted",
+    "level": 13,
+    "n": 40,
+    "wins": 39,
+    "losses": 1,
+    "draws": 0,
+    "faults": 0,
+    "pairs": 20,
+    "ci": [
+     0.925,
+     1.0
+    ],
+    "decisions": 24037,
+    "played": 706,
+    "blocked": 68,
+    "abilities": 80,
+    "illegal": 0,
+    "unmodelled": 0,
+    "refused": 0,
+    "decks": 1
+   }
+  ],
+  "coach-final-mixed": []
+ },
+ "paired": [
+  {
+   "opponent": "scripted",
+   "n": 40,
+   "pairs": 20,
+   "delta": 0.075,
+   "ci": [
+    -0.025,
+    0.2
+   ],
+   "control": 36,
+   "coach": 39,
+   "gained": 4,
+   "lost": 1
+  }
+ ],
+ "decks": {
+  "videos": 18,
+  "frames": 1152,
+  "sides": 36,
+  "slots": 8711,
+  "in_deck": 8709,
+  "matched": 288,
+  "expected": 288,
+  "exact": 36,
+  "unique": 122,
+  "recovered": 122,
+  "missing": [
+   "barbarian-king",
+   "minion-giant"
+  ]
+ },
+ "vitals": {
+  "n": 3332,
+  "bars": 1288,
+  "kept": 1289,
+  "confirmed": 1273,
+  "precision": 0.9876,
+  "recall": 0.9884,
+  "proxy_mae": 0.0442,
+  "overall_proxy_mae": 0.0221,
+  "no_bar_mae": 0.1693
+ },
+ "turns": {
+  "train": 8660718,
+  "dev": 500845,
+  "test": 1028779,
+  "heldout": {
+   "all": {
+    "examples": 1028779,
+    "hits": 443712,
+    "top3": 867220,
+    "cycle_hits": 309114,
+    "mean_confidence": 0.44653,
+    "top_brier": 0.2284,
+    "within_four_brier": 0.17696,
+    "within_four": 447911
+   },
+   "five_plays": {
+    "examples": 902711,
+    "hits": 414782,
+    "top3": 805684,
+    "cycle_hits": 303394,
+    "mean_confidence": 0.47479,
+    "top_brier": 0.23784,
+    "within_four_brier": 0.18411,
+    "within_four": 421943
+   },
+   "complete": {
+    "examples": 505699,
+    "hits": 230855,
+    "top3": 456338,
+    "cycle_hits": 160544,
+    "mean_confidence": 0.45665,
+    "top_brier": 0.23645,
+    "within_four_brier": 0.19178,
+    "within_four": 282484
+   },
+   "shown": {
+    "examples": 896589,
+    "hits": 416046,
+    "top3": 802998,
+    "cycle_hits": 298235,
+    "mean_confidence": 0.47993,
+    "top_brier": 0.2389,
+    "within_four_brier": 0.184,
+    "within_four": 418768
+   },
+   "high_score": {
+    "examples": 331073,
+    "hits": 189707,
+    "top3": 303948,
+    "cycle_hits": 129790,
+    "mean_confidence": 0.60497,
+    "top_brier": 0.24088,
+    "within_four_brier": 0.18042,
+    "within_four": 165866
+   },
+   "calibration": [
+    {
+     "bin": 0,
+     "n": 17411,
+     "mean": 0.0772,
+     "actual": 0.0764
+    },
+    {
+     "bin": 1,
+     "n": 42107,
+     "mean": 0.1473,
+     "actual": 0.1447
+    },
+    {
+     "bin": 2,
+     "n": 53733,
+     "mean": 0.2609,
+     "actual": 0.2529
+    },
+    {
+     "bin": 3,
+     "n": 265844,
+     "mean": 0.3573,
+     "actual": 0.3524
+    },
+    {
+     "bin": 4,
+     "n": 318611,
+     "mean": 0.4474,
+     "actual": 0.4373
+    },
+    {
+     "bin": 5,
+     "n": 188746,
+     "mean": 0.5447,
+     "actual": 0.5222
+    },
+    {
+     "bin": 6,
+     "n": 93230,
+     "mean": 0.6434,
+     "actual": 0.6071
+    },
+    {
+     "bin": 7,
+     "n": 38099,
+     "mean": 0.7411,
+     "actual": 0.6882
+    },
+    {
+     "bin": 8,
+     "n": 10148,
+     "mean": 0.836,
+     "actual": 0.7521
+    },
+    {
+     "bin": 9,
+     "n": 850,
+     "mean": 0.9212,
+     "actual": 0.8259
+    }
+   ]
+  }
+ },
+ "replies": {
+  "train": 8788705,
+  "dev": 508389,
+  "test": 1044055,
+  "heldout": {
+   "overall": {
+    "n": 1044055,
+    "immediate": 664671,
+    "matched": 530972,
+    "replies_correct": 337380,
+    "replies_top3": 612404,
+    "association_baseline": 134753
+   },
+   "loss": 1.20785,
+   "thresholds": {
+    "0.2": {
+     "n": 794259,
+     "hits": 306532,
+     "mean_score": 0.3849
+    },
+    "0.25": {
+     "n": 686194,
+     "hits": 281462,
+     "mean_score": 0.4099
+    },
+    "0.3": {
+     "n": 559697,
+     "hits": 246383,
+     "mean_score": 0.4403
+    },
+    "0.35": {
+     "n": 426776,
+     "hits": 202977,
+     "mean_score": 0.4763
+    },
+    "0.4": {
+     "n": 307923,
+     "hits": 158080,
+     "mean_score": 0.5157
+    },
+    "0.5": {
+     "n": 141874,
+     "hits": 83970,
+     "mean_score": 0.5983
+    },
+    "0.6": {
+     "n": 56634,
+     "hits": 37770,
+     "mean_score": 0.6802
+    }
+   },
+   "baseline": "Next-card frequency per training trigger and responder deck member. Excludes same-tick ties.",
+   "recent_cycle": {
+    "n": 929606,
+    "immediate": 603503,
+    "matched": 470006,
+    "replies_correct": 314284,
+    "replies_top3": 564474,
+    "association_baseline": 120108
+   },
+   "no_history": {
+    "n": 17959,
+    "immediate": 15195,
+    "matched": 5552,
+    "replies_correct": 4769,
+    "replies_top3": 10641,
+    "association_baseline": 3647
+   }
+  }
+ },
+ "modern": {
+  "single": {
+   "method": "single",
+   "backend": "Core ML",
+   "threshold": 0.28,
+   "adapted": false,
+   "passes": 1,
+   "replays": 18,
+   "frames": 1152,
+   "active": 1150,
+   "play_frames": 267,
+   "hand_cost_conflicts": 0,
+   "annotated": 54,
+   "strong": 153,
+   "correct": 62,
+   "correct_type": 65,
+   "detections": 1430,
+   "roster_possible": 1401,
+   "unknown": 547
+  },
+  "coach": {
+   "method": "coach",
+   "backend": "Core ML",
+   "threshold": 0.35,
+   "adapted": true,
+   "passes": 3,
+   "replays": 18,
+   "frames": 1152,
+   "active": 1150,
+   "play_frames": 308,
+   "hand_cost_conflicts": 0,
+   "annotated": 54,
+   "strong": 153,
+   "correct": 98,
+   "correct_type": 100,
+   "detections": 2482,
+   "roster_possible": 2380,
+   "unknown": 337
+  }
+ },
+ "video": {
+  "frames": 1022,
+  "active": 1014,
+  "calls": 667,
+  "invalid": 0,
+  "truth": 50,
+  "hits": 50,
+  "predictions": 51,
+  "tolerance_frames": 2,
+  "training_clip": true,
+  "description": "Public TV Royale arena 31, replay 87. Manually reviewed changes in the bottom hand. A development clip."
+ },
+ "player": {
+  "frames": 54,
+  "slots": 216,
+  "correct": 216,
+  "hands": 54,
+  "clocks": 54,
+  "mana_known": 51,
+  "mana": 51,
+  "source": "cViper971 public demo, 79 to 238 seconds. Whole video seen during development."
+ },
+ "strategy": {
+  "screens": 21,
+  "primary": 8,
+  "accepted": 10,
+  "active": 21,
+  "wait": 7,
+  "unaffordable": 4,
+  "negative": 4,
+  "negative_suppressed": 4,
+  "scope": "houseworthe/claude-royale eval. Development only. Single frames, no history. Primary or named acceptable/optimal alternative. Card choice only, no placement score."
+ },
+ "phone": {
+  "matches": 3,
+  "frames": 48,
+  "slots": 192,
+  "correct": 189,
+  "hands": 47,
+  "clocks": 48,
+  "clocks_phase": 48,
+  "mana": 48,
+  "towers": 48,
+  "source": "AlphaClash. 3 Galaxy S21+ TV recordings at 4\u00d7 with seven-card overlap. Hand checks cover only the bottom side."
+ },
+ "perspective": {
+  "frames": 84,
+  "accepted": 80,
+  "end_frames": 1,
+  "end_suppressed": 1,
+  "clock": 84,
+  "mana": 80,
+  "mana_known": 81,
+  "slots": 335,
+  "correct": 333,
+  "visible": 306,
+  "identified": 304,
+  "complete": 83,
+  "exact": 82,
+  "play_frames": 19,
+  "checked": 19,
+  "consistent": 19
+ },
+ "king": {
+  "right": 33,
+  "wrong": 0,
+  "abstain": 3,
+  "inactive": 2104,
+  "false": 0,
+  "active": 36,
+  "stride": 1,
+  "scope": "Development only. Active examples from 3 replays. Inactive checks include frames87."
+ }
+}

@@ -1,0 +1,379 @@
+{
+ "sha": "cfcf165fa6fb0499aa75b49fc5936efec556ca61",
+ "seed": 214748,
+ "summary": {
+  "videos": 6,
+  "frames": 384,
+  "sides": 12,
+  "slots": 2929,
+  "in_deck": 2929,
+  "matched": 96,
+  "expected": 96,
+  "exact": 12,
+  "unique": 57,
+  "recovered": 57,
+  "unknown": []
+ },
+ "sides": [
+  {
+   "match": 10697,
+   "side": 0,
+   "expected": [
+    "musketeer",
+    "skeletons",
+    "cannon",
+    "ice-golem",
+    "hog-rider",
+    "ice-spirit",
+    "fireball",
+    "the-log"
+   ],
+   "seen": [
+    "ice-spirit",
+    "the-log",
+    "musketeer",
+    "fireball",
+    "ice-golem",
+    "hog-rider",
+    "skeletons",
+    "cannon"
+   ],
+   "hits": 8,
+   "missing": [],
+   "wrong": [],
+   "likely": 253,
+   "slots": 253,
+   "frames": 64
+  },
+  {
+   "match": 10697,
+   "side": 1,
+   "expected": [
+    "tesla",
+    "knight",
+    "little-prince",
+    "fireball",
+    "archers",
+    "ice-spirit",
+    "the-log",
+    "x-bow"
+   ],
+   "seen": [
+    "little-prince",
+    "fireball",
+    "knight",
+    "ice-spirit",
+    "the-log",
+    "tesla",
+    "archers",
+    "x-bow"
+   ],
+   "hits": 8,
+   "missing": [],
+   "wrong": [],
+   "likely": 231,
+   "slots": 231,
+   "frames": 64
+  },
+  {
+   "match": 4259,
+   "side": 0,
+   "expected": [
+    "witch",
+    "prince",
+    "wizard",
+    "bats",
+    "spear-goblins",
+    "fire-spirit",
+    "valkyrie",
+    "arrows"
+   ],
+   "seen": [
+    "arrows",
+    "bats",
+    "fire-spirit",
+    "prince",
+    "valkyrie",
+    "wizard",
+    "spear-goblins",
+    "witch"
+   ],
+   "hits": 8,
+   "missing": [],
+   "wrong": [],
+   "likely": 253,
+   "slots": 253,
+   "frames": 64
+  },
+  {
+   "match": 4259,
+   "side": 1,
+   "expected": [
+    "elite-barbarians",
+    "princess",
+    "pekka",
+    "wizard",
+    "fireball",
+    "skeleton-army",
+    "electro-spirit",
+    "fire-spirit"
+   ],
+   "seen": [
+    "fireball",
+    "skeleton-army",
+    "wizard",
+    "electro-spirit",
+    "princess",
+    "elite-barbarians",
+    "pekka",
+    "fire-spirit"
+   ],
+   "hits": 8,
+   "missing": [],
+   "wrong": [],
+   "likely": 231,
+   "slots": 231,
+   "frames": 64
+  },
+  {
+   "match": 571,
+   "side": 0,
+   "expected": [
+    "barbarians",
+    "skeleton-barrel",
+    "archer-queen",
+    "rune-giant",
+    "elixir-golem",
+    "furnace",
+    "cannon",
+    "vines"
+   ],
+   "seen": [
+    "barbarians",
+    "elixir-golem",
+    "rune-giant",
+    "vines",
+    "furnace",
+    "archer-queen",
+    "cannon",
+    "skeleton-barrel"
+   ],
+   "hits": 8,
+   "missing": [],
+   "wrong": [],
+   "likely": 255,
+   "slots": 255,
+   "frames": 64
+  },
+  {
+   "match": 571,
+   "side": 1,
+   "expected": [
+    "goblin-barrel",
+    "giant",
+    "witch",
+    "ronin",
+    "fireball",
+    "musketeer",
+    "mini-pekka",
+    "minions"
+   ],
+   "seen": [
+    "minions",
+    "witch",
+    "mini-pekka",
+    "goblin-barrel",
+    "musketeer",
+    "giant",
+    "fireball",
+    "ronin"
+   ],
+   "hits": 8,
+   "missing": [],
+   "wrong": [],
+   "likely": 228,
+   "slots": 228,
+   "frames": 64
+  },
+  {
+   "match": 1678,
+   "side": 0,
+   "expected": [
+    "archers",
+    "mini-pekka",
+    "witch",
+    "princess",
+    "the-log",
+    "giant",
+    "dark-prince",
+    "skeleton-army"
+   ],
+   "seen": [
+    "skeleton-army",
+    "the-log",
+    "archers",
+    "princess",
+    "giant",
+    "dark-prince",
+    "witch",
+    "mini-pekka"
+   ],
+   "hits": 8,
+   "missing": [],
+   "wrong": [],
+   "likely": 254,
+   "slots": 254,
+   "frames": 64
+  },
+  {
+   "match": 1678,
+   "side": 1,
+   "expected": [
+    "mega-knight",
+    "princess",
+    "ice-spirit",
+    "the-log",
+    "skeleton-army",
+    "prince",
+    "witch",
+    "giant"
+   ],
+   "seen": [
+    "mega-knight",
+    "giant",
+    "witch",
+    "skeleton-army",
+    "prince",
+    "ice-spirit",
+    "the-log",
+    "princess"
+   ],
+   "hits": 8,
+   "missing": [],
+   "wrong": [],
+   "likely": 242,
+   "slots": 242,
+   "frames": 64
+  },
+  {
+   "match": 10974,
+   "side": 0,
+   "expected": [
+    "baby-dragon",
+    "valkyrie",
+    "royal-hogs",
+    "battle-healer",
+    "minion-horde",
+    "skeleton-barrel",
+    "mini-pekka",
+    "skeletons"
+   ],
+   "seen": [
+    "skeletons",
+    "battle-healer",
+    "valkyrie",
+    "minion-horde",
+    "royal-hogs",
+    "mini-pekka",
+    "baby-dragon",
+    "skeleton-barrel"
+   ],
+   "hits": 8,
+   "missing": [],
+   "wrong": [],
+   "likely": 255,
+   "slots": 255,
+   "frames": 64
+  },
+  {
+   "match": 10974,
+   "side": 1,
+   "expected": [
+    "goblin-cage",
+    "berserker",
+    "bomber",
+    "witch",
+    "flying-machine",
+    "battle-healer",
+    "mini-pekka",
+    "goblin-gang"
+   ],
+   "seen": [
+    "berserker",
+    "goblin-gang",
+    "witch",
+    "mini-pekka",
+    "battle-healer",
+    "goblin-cage",
+    "flying-machine",
+    "bomber"
+   ],
+   "hits": 8,
+   "missing": [],
+   "wrong": [],
+   "likely": 237,
+   "slots": 237,
+   "frames": 64
+  },
+  {
+   "match": 8393,
+   "side": 0,
+   "expected": [
+    "zap",
+    "berserker",
+    "elite-barbarians",
+    "three-musketeers",
+    "skeletons",
+    "ice-golem",
+    "heal-spirit",
+    "elixir-collector"
+   ],
+   "seen": [
+    "skeletons",
+    "three-musketeers",
+    "heal-spirit",
+    "berserker",
+    "elite-barbarians",
+    "zap",
+    "elixir-collector",
+    "ice-golem"
+   ],
+   "hits": 8,
+   "missing": [],
+   "wrong": [],
+   "likely": 255,
+   "slots": 255,
+   "frames": 64
+  },
+  {
+   "match": 8393,
+   "side": 1,
+   "expected": [
+    "inferno-dragon",
+    "knight",
+    "balloon",
+    "electro-spirit",
+    "bowler",
+    "freeze",
+    "baby-dragon",
+    "arrows"
+   ],
+   "seen": [
+    "baby-dragon",
+    "electro-spirit",
+    "bowler",
+    "balloon",
+    "freeze",
+    "knight",
+    "arrows",
+    "inferno-dragon"
+   ],
+   "hits": 8,
+   "missing": [],
+   "wrong": [],
+   "likely": 235,
+   "slots": 235,
+   "frames": 64
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <title>Skycoach · Replay coach</title>
+  <link rel="icon" type="image/svg+xml" href="/mark.svg">
+  <link rel="preload" href="/fonts/Inter.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/coach.js"></script>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#coach" aria-label="Skycoach home"><img width="34" height="34" src="/mark.svg" alt="">Skycoach</a>
+    <nav aria-label="Workspace">
+      <a href="#coach" aria-current="page"><i data-i="coach"></i>Coach</a>
+      <a href="#deck"><i data-i="stack"></i>Deck</a>
+      <a href="#results"><i data-i="chart"></i>Benchmarks</a>
+    </nav>
+    <div class="actions">
+      <input id="file" type="file" accept="video/*,image/*,.mov,.mp4,.m4v" hidden>
+      <button class="secondary" id="mirrorButton" aria-label="Mirror iPhone" title="Mirror iPhone"><i data-i="mirror"></i><span>Mirror iPhone</span></button>
+      <button class="primary" id="importButton"><i data-i="open"></i><span>Import <span class="long">recording</span></span></button>
+    </div>
+  </header>
+  <div id="notice" role="status" hidden><span></span><button aria-label="Dismiss"><i data-i="x"></i></button></div>
+  <main id="coach" class="workspace">
+    <section class="screen" aria-label="Practice footage">
+      <div class="screenbar">
+        <button id="sources" aria-haspopup="dialog" title="Source and recognition settings"><i data-i="film"></i><span id="fileName">Opening replay…</span><i data-i="down"></i></button>
+        <div class="tools">
+          <button id="stop" class="stop" hidden><i data-i="stop"></i>Stop</button>
+          <button id="float" class="square" title="Float the coach beside iPhone Mirroring" aria-label="Float the coach" aria-pressed="false" hidden><i data-i="float"></i></button>
+          <button id="markers" class="square" aria-label="Mark detected troops" aria-pressed="false" title="Mark detected troops"><i data-i="focus"></i></button>
+          <button id="calibrate" class="square" aria-label="Adjust crop" title="Adjust crop"><i data-i="crop"></i></button>
+          <button id="expand" class="square" aria-label="Enlarge footage" aria-pressed="false" title="Enlarge footage"><i data-i="expand"></i></button>
+        </div>
+      </div>
+      <div class="stage" id="stage">
+        <video id="movie" muted playsinline preload="auto" disablepictureinpicture></video>
+        <div id="paper" hidden>
+          <canvas id="surface" width="540" height="960" aria-label="Current view of the match"></canvas>
+          <div id="pins" aria-hidden="true"></div>
+          <div class="aim" id="aim" hidden><span></span></div>
+        </div>
+        <div id="emptyStage"><i data-i="film"></i><span>Loading the practice replay…</span></div>
+        <div class="drop">Drop a recording or screenshot</div>
+      </div>
+      <div class="transport">
+        <div class="strip" id="strip">
+          <div class="track"><div id="progress"></div><div id="ticks"></div></div>
+          <input type="range" aria-label="Recording position" value="0" min="0" max="1" step=".01" id="position">
+        </div>
+        <div class="buttons">
+          <button id="play" class="square" aria-label="Play" title="Play or pause (Space)"><i data-i="play"></i></button>
+          <button id="back" class="square" aria-label="Back 5 seconds" title="Back 5 seconds (Left arrow)"><i data-i="back"></i></button>
+          <button id="ahead" class="square" aria-label="Forward 5 seconds" title="Forward 5 seconds (Right arrow)"><i data-i="ahead"></i></button>
+          <span class="time"><strong id="current">0:00</strong><span id="length"></span></span>
+          <label class="speed"><select id="speed" aria-label="Playback speed">
+            <option value=".25">0.25×</option><option value=".5">0.5×</option><option value="1" selected>1×</option>
+            <option value="1.5">1.5×</option><option value="2">2×</option><option value="4">4×</option><option value="8">8×</option>
+          </select><i data-i="down"></i></label>
+          <button id="step" class="square" aria-label="Step to next observation" title="Step to next observation (.)"><i data-i="step"></i></button>
+        </div>
+      </div>
+    </section>
+    <section class="bench" aria-label="Coach">
+      <div class="decision">
+        <div class="info">
+          <div class="facts" id="facts">
+            <span title="Time remaining on the match clock"><i data-i="timer"></i><b id="clock">–:––</b></span>
+            <span title="Available elixir"><i data-i="drop" class="dropicon"></i><b id="elixir">–</b><span class="max">/ 10</span></span>
+            <span id="phase" title="Elixir rate">–</span>
+          </div>
+          <button id="listen" aria-pressed="false" title="Speak short cues during playback"><i data-i="mute"></i><span>Voice off</span></button>
+        </div>
+        <div class="call" id="call" role="status" aria-atomic="true">
+          <h1 id="title">Reading the match…</h1>
+          <div id="place" hidden><i data-i="aim"></i><strong></strong></div>
+          <p id="why">Keep the clock, the field and all four cards in view.</p>
+        </div>
+        <div id="flags" hidden></div>
+        <div class="handheading">
+          <h2>In hand</h2><button id="activeDeck" title="Which deck is in use?"><span>Reading deck</span><i data-i="right"></i></button>
+        </div>
+        <div id="hand" aria-label="Four cards in hand and next card"></div>
+      </div>
+      <div class="evidence">
+        <div class="panelbar">
+          <div class="switch" aria-label="Review details">
+            <button data-panel="calls" aria-pressed="true">Timeline</button>
+            <button data-panel="opponent" aria-pressed="false">Opponent</button>
+            <button data-panel="field" aria-pressed="false">Arena</button>
+          </div>
+          <div class="tools">
+            <button id="scan" class="link" title="Analyze the entire recording" aria-label="Scan full recording" hidden><i data-i="model"></i><span>Scan all</span></button>
+            <button id="recap" class="link" title="Compare calls with plays in the recording" aria-label="Review this recording" hidden><i data-i="chart"></i><span>Review</span></button>
+            <button id="export" class="square" title="Export coaching timeline as CSV" aria-label="Export timeline"><i data-i="download"></i></button>
+          </div>
+        </div>
+        <section class="pane" id="calls" aria-label="Coaching timeline" tabindex="0"></section>
+        <section class="pane" id="opponent" aria-label="Opponent cards" tabindex="0" hidden></section>
+        <section class="pane" id="field" aria-label="Arena readings" tabindex="0" hidden></section>
+      </div>
+    </section>
+  </main>
+  <main id="deck" class="other" hidden>
+    <div class="otherhead"><h1>Deck</h1>
+      <div class="deckactions"><input id="deckFile" type="file" accept="image/*" hidden>
+        <button id="deckPhoto" class="secondary" aria-label="Read deck screenshot" title="Read deck screenshot"><i data-i="photo"></i><span>Read screenshot</span></button>
+        <button id="useDeck" class="primary"><i data-i="check"></i>Use this deck</button>
+      </div></div>
+    <div class="deckgrid">
+      <section>
+        <div class="dhead">
+          <label>Preset <select id="preset" aria-label="Deck preset"></select></label>
+          <span class="avg"><i data-i="drop" class="dropicon"></i><b id="avg"></b> avg.</span>
+        </div>
+        <ol id="deckList"></ol>
+        <div class="footerline"><button id="resetDeck" class="link"><i data-i="reset"></i>Restore main deck</button><button id="autoDeck" class="link">Detect from footage<i data-i="right"></i></button></div>
+        <p id="deckInfo"></p>
+      </section>
+      <section class="library">
+        <h2 id="replace">Replace card</h2>
+        <div class="search"><i data-i="search"></i><input type="search" id="query" aria-label="Search cards" placeholder="Search cards"></div>
+        <div class="filters">
+          <select id="kind" aria-label="Filter by type"><option value="">All types</option><option value="troop">Troops</option><option value="building">Buildings</option><option value="spell">Spells</option></select>
+          <select id="cost" aria-label="Filter by elixir cost"><option value="">Any cost</option></select>
+          <span id="count"></span>
+        </div>
+        <div id="library" tabindex="0" aria-label="Card catalog"></div>
+      </section>
+    </div>
+  </main>
+  <main id="results" class="other" hidden>
+    <div class="otherhead"><h1>Benchmarks</h1><button id="downloadReport" class="secondary"><i data-i="download"></i>Export results</button></div>
+    <div id="report">Loading measurements…</div>
+  </main>
+  <footer>
+    <button id="status" title="Local analysis details"><span id="light"></span><span id="engine">Starting models</span></button>
+    <button id="about"><i data-i="help"></i>Practice &amp; fair play</button>
+  </footer>
+  <dialog id="menu" aria-labelledby="menuTitle">
+    <div class="dialogtop"><h2 id="menuTitle">Footage</h2><button class="square close" aria-label="Close"><i data-i="x"></i></button></div>
+    <div id="menuBody"></div>
+  </dialog>
+  <dialog id="crop" aria-labelledby="cropHeading">
+    <div class="dialogtop"><h2 id="cropHeading">Frame the phone</h2><button class="square close" aria-label="Cancel crop"><i data-i="x"></i></button></div>
+    <p>Trim the window edges. Leave the clock, hand and bottom elixir bar visible.</p>
+    <div class="cropview"><div><canvas id="preview"></canvas><span id="outline"></span></div></div>
+    <div class="edges"></div>
+    <div class="footerline"><button id="cropReset" class="link">Reset to automatic</button><button class="primary" id="cropSave">Apply crop</button></div>
+  </dialog>
+  <noscript>Enable JavaScript to use the local coach.</noscript>
+</body>
+</html>

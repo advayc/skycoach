@@ -1,0 +1,28 @@
+{
+ "seed": 1534,
+ "epochs": 23,
+ "source": "KataCR annotated bar positions + pixel heuristic for fill. Not labeled troop HP.",
+ "train": 20216,
+ "dev": {
+  "n": 3229,
+  "bars": 959,
+  "kept": 969,
+  "confirmed": 956,
+  "precision": 0.9866,
+  "recall": 0.9969,
+  "proxy_mae": 0.0376,
+  "overall_proxy_mae": 0.0134,
+  "no_bar_mae": 0.1397
+ },
+ "test": {
+  "n": 3332,
+  "bars": 1288,
+  "kept": 1289,
+  "confirmed": 1273,
+  "precision": 0.9876,
+  "recall": 0.9884,
+  "proxy_mae": 0.0442,
+  "overall_proxy_mae": 0.0221,
+  "no_bar_mae": 0.1693
+ }
+}

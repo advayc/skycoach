@@ -1,0 +1,8 @@
+{
+  "forms": 188,
+  "seed": 4412,
+  "crops_seen": 793600,
+  "device": "mps",
+  "negatives": 300,
+  "reference_images": 343
+}

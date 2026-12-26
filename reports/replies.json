@@ -1,0 +1,171 @@
+{
+ "source": "A1A2CV3/IL_Replay_1115",
+ "split": "Same grouped battles as anticipation.json",
+ "task": "First friendly card within four seconds of an opponent card, else no response. Complete own deck, event histories and times. No hand or outcome information.",
+ "train": 8788705,
+ "dev": 508389,
+ "test": 1044055,
+ "steps": 6400,
+ "batch": 3072,
+ "seed": 141231,
+ "device": "mps",
+ "temperature": 1.0,
+ "export_max_error": 7.62939453125e-06,
+ "log": [
+  {
+   "step": 1,
+   "nll": 2.37368,
+   "accuracy": 0.101
+  },
+  {
+   "step": 30,
+   "nll": 1.73254,
+   "accuracy": 0.34665
+  },
+  {
+   "step": 400,
+   "nll": 1.39152,
+   "accuracy": 0.42978
+  },
+  {
+   "step": 800,
+   "nll": 1.33212,
+   "accuracy": 0.45508
+  },
+  {
+   "step": 1200,
+   "nll": 1.30369,
+   "accuracy": 0.46673
+  },
+  {
+   "step": 1600,
+   "nll": 1.28707,
+   "accuracy": 0.47423
+  },
+  {
+   "step": 2000,
+   "nll": 1.27139,
+   "accuracy": 0.4825
+  },
+  {
+   "step": 2400,
+   "nll": 1.25758,
+   "accuracy": 0.4866
+  },
+  {
+   "step": 2800,
+   "nll": 1.24938,
+   "accuracy": 0.49225
+  },
+  {
+   "step": 3200,
+   "nll": 1.23893,
+   "accuracy": 0.49535
+  },
+  {
+   "step": 3600,
+   "nll": 1.2342,
+   "accuracy": 0.49825
+  },
+  {
+   "step": 4000,
+   "nll": 1.22664,
+   "accuracy": 0.50108
+  },
+  {
+   "step": 4400,
+   "nll": 1.22095,
+   "accuracy": 0.50205
+  },
+  {
+   "step": 4800,
+   "nll": 1.21616,
+   "accuracy": 0.50513
+  },
+  {
+   "step": 5200,
+   "nll": 1.21147,
+   "accuracy": 0.50823
+  },
+  {
+   "step": 5600,
+   "nll": 1.20913,
+   "accuracy": 0.50935
+  },
+  {
+   "step": 6000,
+   "nll": 1.20819,
+   "accuracy": 0.50885
+  },
+  {
+   "step": 6400,
+   "nll": 1.20797,
+   "accuracy": 0.50887
+  }
+ ],
+ "heldout": {
+  "overall": {
+   "n": 1044055,
+   "immediate": 664671,
+   "matched": 530972,
+   "replies_correct": 337380,
+   "replies_top3": 612404,
+   "association_baseline": 134753
+  },
+  "loss": 1.20785,
+  "thresholds": {
+   "0.2": {
+    "n": 794259,
+    "hits": 306532,
+    "mean_score": 0.3849
+   },
+   "0.25": {
+    "n": 686194,
+    "hits": 281462,
+    "mean_score": 0.4099
+   },
+   "0.3": {
+    "n": 559697,
+    "hits": 246383,
+    "mean_score": 0.4403
+   },
+   "0.35": {
+    "n": 426776,
+    "hits": 202977,
+    "mean_score": 0.4763
+   },
+   "0.4": {
+    "n": 307923,
+    "hits": 158080,
+    "mean_score": 0.5157
+   },
+   "0.5": {
+    "n": 141874,
+    "hits": 83970,
+    "mean_score": 0.5983
+   },
+   "0.6": {
+    "n": 56634,
+    "hits": 37770,
+    "mean_score": 0.6802
+   }
+  },
+  "baseline": "Next-card frequency per training trigger and responder deck member. Excludes same-tick ties.",
+  "recent_cycle": {
+   "n": 929606,
+   "immediate": 603503,
+   "matched": 470006,
+   "replies_correct": 314284,
+   "replies_top3": 564474,
+   "association_baseline": 120108
+  },
+  "no_history": {
+   "n": 17959,
+   "immediate": 15195,
+   "matched": 5552,
+   "replies_correct": 4769,
+   "replies_top3": 10641,
+   "association_baseline": 3647
+  }
+ }
+}

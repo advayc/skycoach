@@ -1,0 +1,537 @@
+[
+ {
+  "slug": "main",
+  "name": "P.E.K.K.A Bridge Spam",
+  "cards": [
+   "pekka",
+   "electro-wizard",
+   "golden-knight",
+   "royal-ghost",
+   "minions",
+   "fireball",
+   "zap",
+   "bandit"
+  ],
+  "forms": [
+   "evo",
+   "hero",
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal"
+  ],
+  "levels": [
+   13,
+   12,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13
+  ],
+  "tower": "King_PrincessTowers"
+ },
+ {
+  "slug": "royal-hogs",
+  "name": "Royal Hogs",
+  "cards": [
+   "archer-queen",
+   "royal-hogs",
+   "cannon",
+   "earthquake",
+   "ice-spirit",
+   "the-log",
+   "royal-delivery",
+   "skeletons"
+  ],
+  "forms": [
+   "evo",
+   "evo",
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal"
+  ],
+  "tower": "King_PrincessTowers"
+ },
+ {
+  "slug": "ram-rider",
+  "name": "Ram Rider",
+  "cards": [
+   "wizard",
+   "zap",
+   "bandit",
+   "barbarian-barrel",
+   "barbarian-king",
+   "ram-rider",
+   "royal-ghost",
+   "void"
+  ],
+  "forms": [
+   "evo",
+   "evo",
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal"
+  ],
+  "tower": "King_PrincessTowers"
+ },
+ {
+  "slug": "minion-giant",
+  "name": "Minion Giant",
+  "cards": [
+   "archer-queen",
+   "cannon",
+   "knight",
+   "skeletons",
+   "electro-spirit",
+   "minion-giant",
+   "lightning",
+   "the-log"
+  ],
+  "forms": [
+   "evo",
+   "evo",
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal"
+  ],
+  "tower": "King_PrincessTowers"
+ },
+ {
+  "slug": "bridge-spam",
+  "name": "Bridge Spam",
+  "cards": [
+   "battle-ram",
+   "lumberjack",
+   "bowler",
+   "arrows",
+   "bandit",
+   "giant-skeleton",
+   "zappies",
+   "mother-witch"
+  ],
+  "forms": [
+   "evo",
+   "evo",
+   "hero",
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal"
+  ],
+  "tower": "King_PrincessTowers"
+ },
+ {
+  "slug": "x-bow",
+  "name": "X-Bow",
+  "cards": [
+   "archers",
+   "tesla",
+   "knight",
+   "electro-spirit",
+   "fireball",
+   "the-log",
+   "skeletons",
+   "x-bow"
+  ],
+  "forms": [
+   "evo",
+   "evo",
+   "hero",
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal"
+  ],
+  "tower": "King_PrincessTowers"
+ },
+ {
+  "slug": "elixir-golem",
+  "name": "E-Golem",
+  "cards": [
+   "skeleton-army",
+   "witch",
+   "arrows",
+   "night-witch",
+   "elixir-golem",
+   "goblin-curse",
+   "lightning",
+   "skeleton-king"
+  ],
+  "forms": [
+   "evo",
+   "evo",
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal"
+  ],
+  "tower": "King_PrincessTowers"
+ },
+ {
+  "slug": "goblin-drill",
+  "name": "Drill",
+  "cards": [
+   "goblin-drill",
+   "giant-snowball",
+   "knight",
+   "fire-spirit",
+   "goblin-demolisher",
+   "poison",
+   "skeletons",
+   "tesla"
+  ],
+  "forms": [
+   "evo",
+   "evo",
+   "hero",
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal"
+  ],
+  "tower": "King_PrincessTowers"
+ },
+ {
+  "slug": "lava-hound",
+  "name": "Lava",
+  "cards": [
+   "baby-dragon",
+   "zap",
+   "mega-minion",
+   "barbarians",
+   "void",
+   "flying-machine",
+   "lava-hound",
+   "tombstone"
+  ],
+  "forms": [
+   "evo",
+   "evo",
+   "hero",
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal"
+  ],
+  "tower": "King_PrincessTowers"
+ },
+ {
+  "slug": "electro-giant",
+  "name": "E-Giant",
+  "cards": [
+   "baby-dragon",
+   "electro-giant",
+   "bowler",
+   "barbarian-barrel",
+   "goblin-hut",
+   "lightning",
+   "tornado",
+   "mother-witch"
+  ],
+  "forms": [
+   "evo",
+   "evo",
+   "hero",
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal"
+  ],
+  "tower": "King_PrincessTowers"
+ },
+ {
+  "slug": "hyperbait",
+  "name": "Hyperbait",
+  "cards": [
+   "goblin-barrel",
+   "skeleton-army",
+   "valkyrie",
+   "berserker",
+   "cannon",
+   "dart-goblin",
+   "ice-spirit",
+   "princess"
+  ],
+  "forms": [
+   "evo",
+   "evo",
+   "hero",
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal"
+  ],
+  "tower": "King_PrincessTowers"
+ },
+ {
+  "slug": "graveyard",
+  "name": "Graveyard",
+  "cards": [
+   "furnace",
+   "knight",
+   "ice-wizard",
+   "barbarian-barrel",
+   "goblin-hut",
+   "graveyard",
+   "poison",
+   "skeletons"
+  ],
+  "forms": [
+   "evo",
+   "evo",
+   "hero",
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal"
+  ],
+  "tower": "King_PrincessTowers"
+ },
+ {
+  "slug": "recruits",
+  "name": "Recruits",
+  "cards": [
+   "goblin-cage",
+   "royal-recruits",
+   "barbarian-barrel",
+   "fireball",
+   "flying-machine",
+   "golden-knight",
+   "royal-hogs",
+   "zappies"
+  ],
+  "forms": [
+   "evo",
+   "evo",
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal"
+  ],
+  "tower": "King_PrincessTowers"
+ },
+ {
+  "slug": "royal-giant",
+  "name": "Royal Giant",
+  "cards": [
+   "royal-ghost",
+   "royal-giant",
+   "barbarian-barrel",
+   "electro-spirit",
+   "fireball",
+   "fisherman",
+   "hunter",
+   "skeletons"
+  ],
+  "forms": [
+   "evo",
+   "evo",
+   "hero",
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal"
+  ],
+  "tower": "King_PrincessTowers"
+ },
+ {
+  "slug": "golem",
+  "name": "Golem",
+  "cards": [
+   "inferno-dragon",
+   "skeleton-army",
+   "night-witch",
+   "goblin-curse",
+   "golem",
+   "miner",
+   "skeleton-king",
+   "zap"
+  ],
+  "forms": [
+   "evo",
+   "evo",
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal"
+  ],
+  "tower": "King_PrincessTowers"
+ },
+ {
+  "slug": "bait",
+  "name": "Log Bait",
+  "cards": [
+   "goblin-barrel",
+   "princess",
+   "knight",
+   "goblin-gang",
+   "ice-spirit",
+   "inferno-tower",
+   "the-log",
+   "rocket"
+  ],
+  "forms": [
+   "evo",
+   "evo",
+   "hero",
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal"
+  ],
+  "tower": "King_PrincessTowers"
+ },
+ {
+  "slug": "balloon",
+  "name": "Balloon",
+  "cards": [
+   "musketeer",
+   "skeletons",
+   "balloon",
+   "barbarian-barrel",
+   "bomb-tower",
+   "ice-golem",
+   "miner",
+   "giant-snowball"
+  ],
+  "forms": [
+   "evo",
+   "evo",
+   "hero",
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal"
+  ],
+  "tower": "King_PrincessTowers"
+ },
+ {
+  "slug": "hog-rider",
+  "name": "Hog 2.6",
+  "cards": [
+   "cannon",
+   "skeletons",
+   "musketeer",
+   "fireball",
+   "hog-rider",
+   "ice-golem",
+   "ice-spirit",
+   "the-log"
+  ],
+  "forms": [
+   "evo",
+   "evo",
+   "hero",
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal"
+  ],
+  "tower": "King_PrincessTowers"
+ },
+ {
+  "slug": "hog-eq",
+  "name": "Hog EQ",
+  "cards": [
+   "cannon",
+   "firecracker",
+   "earthquake",
+   "hog-rider",
+   "knight",
+   "mighty-miner",
+   "skeletons",
+   "the-log"
+  ],
+  "forms": [
+   "evo",
+   "evo",
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal"
+  ],
+  "tower": "King_PrincessTowers"
+ },
+ {
+  "slug": "mortar",
+  "name": "Mortar",
+  "cards": [
+   "mortar",
+   "skeleton-barrel",
+   "ice-wizard",
+   "barbarian-barrel",
+   "fireball",
+   "goblin-gang",
+   "cannon-cart",
+   "rascals"
+  ],
+  "forms": [
+   "evo",
+   "evo",
+   "hero",
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal"
+  ],
+  "tower": "King_PrincessTowers"
+ },
+ {
+  "slug": "giant",
+  "name": "Giant",
+  "cards": [
+   "giant",
+   "pekka",
+   "arrows",
+   "barbarian-king",
+   "fisherman",
+   "skeletons",
+   "void",
+   "zap"
+  ],
+  "forms": [
+   "evo",
+   "evo",
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal"
+  ],
+  "tower": "King_PrincessTowers"
+ }
+]

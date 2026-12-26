@@ -1,0 +1,323 @@
+{
+ "summary": {
+  "frames": 1022,
+  "active": 1014,
+  "calls": 667,
+  "invalid": 0,
+  "truth": 50,
+  "hits": 50,
+  "predictions": 51,
+  "tolerance_frames": 2,
+  "training_clip": true,
+  "description": "Public TV Royale arena 31, replay 87. Manually reviewed changes in the bottom hand. A development clip."
+ },
+ "matched": [
+  {
+   "key": "battle-ram",
+   "label": 8,
+   "observed": 8,
+   "delta": 0
+  },
+  {
+   "key": "pekka",
+   "label": 55,
+   "observed": 56,
+   "delta": 1
+  },
+  {
+   "key": "minions",
+   "label": 74,
+   "observed": 75,
+   "delta": 1
+  },
+  {
+   "key": "royal-ghost",
+   "label": 141,
+   "observed": 141,
+   "delta": 0
+  },
+  {
+   "key": "bandit",
+   "label": 147,
+   "observed": 148,
+   "delta": 1
+  },
+  {
+   "key": "zap",
+   "label": 175,
+   "observed": 176,
+   "delta": 1
+  },
+  {
+   "key": "battle-ram",
+   "label": 236,
+   "observed": 237,
+   "delta": 1
+  },
+  {
+   "key": "electro-wizard",
+   "label": 272,
+   "observed": 273,
+   "delta": 1
+  },
+  {
+   "key": "royal-ghost",
+   "label": 288,
+   "observed": 288,
+   "delta": 0
+  },
+  {
+   "key": "bandit",
+   "label": 339,
+   "observed": 339,
+   "delta": 0
+  },
+  {
+   "key": "pekka",
+   "label": 369,
+   "observed": 370,
+   "delta": 1
+  },
+  {
+   "key": "battle-ram",
+   "label": 410,
+   "observed": 411,
+   "delta": 1
+  },
+  {
+   "key": "electro-wizard",
+   "label": 426,
+   "observed": 427,
+   "delta": 1
+  },
+  {
+   "key": "royal-ghost",
+   "label": 432,
+   "observed": 434,
+   "delta": 2
+  },
+  {
+   "key": "poison",
+   "label": 441,
+   "observed": 442,
+   "delta": 1
+  },
+  {
+   "key": "bandit",
+   "label": 460,
+   "observed": 461,
+   "delta": 1
+  },
+  {
+   "key": "minions",
+   "label": 485,
+   "observed": 486,
+   "delta": 1
+  },
+  {
+   "key": "pekka",
+   "label": 502,
+   "observed": 502,
+   "delta": 0
+  },
+  {
+   "key": "electro-wizard",
+   "label": 521,
+   "observed": 521,
+   "delta": 0
+  },
+  {
+   "key": "royal-ghost",
+   "label": 568,
+   "observed": 569,
+   "delta": 1
+  },
+  {
+   "key": "bandit",
+   "label": 589,
+   "observed": 589,
+   "delta": 0
+  },
+  {
+   "key": "minions",
+   "label": 600,
+   "observed": 600,
+   "delta": 0
+  },
+  {
+   "key": "pekka",
+   "label": 613,
+   "observed": 613,
+   "delta": 0
+  },
+  {
+   "key": "electro-wizard",
+   "label": 629,
+   "observed": 630,
+   "delta": 1
+  },
+  {
+   "key": "royal-ghost",
+   "label": 641,
+   "observed": 642,
+   "delta": 1
+  },
+  {
+   "key": "battle-ram",
+   "label": 668,
+   "observed": 669,
+   "delta": 1
+  },
+  {
+   "key": "minions",
+   "label": 680,
+   "observed": 681,
+   "delta": 1
+  },
+  {
+   "key": "zap",
+   "label": 710,
+   "observed": 710,
+   "delta": 0
+  },
+  {
+   "key": "bandit",
+   "label": 733,
+   "observed": 733,
+   "delta": 0
+  },
+  {
+   "key": "pekka",
+   "label": 742,
+   "observed": 742,
+   "delta": 0
+  },
+  {
+   "key": "battle-ram",
+   "label": 766,
+   "observed": 767,
+   "delta": 1
+  },
+  {
+   "key": "electro-wizard",
+   "label": 776,
+   "observed": 776,
+   "delta": 0
+  },
+  {
+   "key": "poison",
+   "label": 795,
+   "observed": 795,
+   "delta": 0
+  },
+  {
+   "key": "royal-ghost",
+   "label": 831,
+   "observed": 831,
+   "delta": 0
+  },
+  {
+   "key": "pekka",
+   "label": 846,
+   "observed": 847,
+   "delta": 1
+  },
+  {
+   "key": "zap",
+   "label": 853,
+   "observed": 854,
+   "delta": 1
+  },
+  {
+   "key": "bandit",
+   "label": 867,
+   "observed": 867,
+   "delta": 0
+  },
+  {
+   "key": "electro-wizard",
+   "label": 868,
+   "observed": 868,
+   "delta": 0
+  },
+  {
+   "key": "royal-ghost",
+   "label": 898,
+   "observed": 898,
+   "delta": 0
+  },
+  {
+   "key": "poison",
+   "label": 900,
+   "observed": 900,
+   "delta": 0
+  },
+  {
+   "key": "zap",
+   "label": 909,
+   "observed": 910,
+   "delta": 1
+  },
+  {
+   "key": "bandit",
+   "label": 921,
+   "observed": 922,
+   "delta": 1
+  },
+  {
+   "key": "minions",
+   "label": 926,
+   "observed": 927,
+   "delta": 1
+  },
+  {
+   "key": "electro-wizard",
+   "label": 935,
+   "observed": 935,
+   "delta": 0
+  },
+  {
+   "key": "royal-ghost",
+   "label": 956,
+   "observed": 957,
+   "delta": 1
+  },
+  {
+   "key": "zap",
+   "label": 971,
+   "observed": 971,
+   "delta": 0
+  },
+  {
+   "key": "poison",
+   "label": 976,
+   "observed": 977,
+   "delta": 1
+  },
+  {
+   "key": "bandit",
+   "label": 979,
+   "observed": 980,
+   "delta": 1
+  },
+  {
+   "key": "electro-wizard",
+   "label": 990,
+   "observed": 991,
+   "delta": 1
+  },
+  {
+   "key": "royal-ghost",
+   "label": 1003,
+   "observed": 1004,
+   "delta": 1
+  }
+ ],
+ "unmatched": [
+  [
+   796,
+   "mortar"
+  ]
+ ],
+ "failures": []
+}

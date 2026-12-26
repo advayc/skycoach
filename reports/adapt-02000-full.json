@@ -1,0 +1,307 @@
+[
+ {
+  "models": [
+   0
+  ],
+  "threshold": 0.3,
+  "clear": 82,
+  "hits": 39,
+  "either": 39,
+  "compatible": 656,
+  "wrong_team": 5,
+  "outside": 15,
+  "frames": 704,
+  "populated": 421,
+  "percent": 97.0
+ },
+ {
+  "models": [
+   2
+  ],
+  "threshold": 0.3,
+  "clear": 82,
+  "hits": 43,
+  "either": 43,
+  "compatible": 777,
+  "wrong_team": 7,
+  "outside": 12,
+  "frames": 704,
+  "populated": 470,
+  "percent": 97.6
+ },
+ {
+  "models": [
+   3
+  ],
+  "threshold": 0.3,
+  "clear": 82,
+  "hits": 49,
+  "either": 51,
+  "compatible": 915,
+  "wrong_team": 10,
+  "outside": 69,
+  "frames": 704,
+  "populated": 520,
+  "percent": 92.1
+ },
+ {
+  "models": [
+   0,
+   2
+  ],
+  "threshold": 0.26,
+  "clear": 82,
+  "hits": 51,
+  "either": 51,
+  "compatible": 1075,
+  "wrong_team": 10,
+  "outside": 24,
+  "frames": 704,
+  "populated": 563,
+  "percent": 96.9
+ },
+ {
+  "models": [
+   0,
+   2
+  ],
+  "threshold": 0.3,
+  "clear": 82,
+  "hits": 51,
+  "either": 51,
+  "compatible": 1029,
+  "wrong_team": 10,
+  "outside": 21,
+  "frames": 704,
+  "populated": 550,
+  "percent": 97.1
+ },
+ {
+  "models": [
+   0,
+   2
+  ],
+  "threshold": 0.35,
+  "clear": 82,
+  "hits": 50,
+  "either": 50,
+  "compatible": 974,
+  "wrong_team": 9,
+  "outside": 17,
+  "frames": 704,
+  "populated": 537,
+  "percent": 97.4
+ },
+ {
+  "models": [
+   0,
+   2
+  ],
+  "threshold": 0.4,
+  "clear": 82,
+  "hits": 47,
+  "either": 47,
+  "compatible": 918,
+  "wrong_team": 8,
+  "outside": 12,
+  "frames": 704,
+  "populated": 521,
+  "percent": 97.9
+ },
+ {
+  "models": [
+   0,
+   3
+  ],
+  "threshold": 0.26,
+  "clear": 82,
+  "hits": 59,
+  "either": 60,
+  "compatible": 1218,
+  "wrong_team": 16,
+  "outside": 76,
+  "frames": 704,
+  "populated": 589,
+  "percent": 93.0
+ },
+ {
+  "models": [
+   0,
+   3
+  ],
+  "threshold": 0.3,
+  "clear": 82,
+  "hits": 58,
+  "either": 59,
+  "compatible": 1175,
+  "wrong_team": 15,
+  "outside": 68,
+  "frames": 704,
+  "populated": 581,
+  "percent": 93.4
+ },
+ {
+  "models": [
+   0,
+   3
+  ],
+  "threshold": 0.35,
+  "clear": 82,
+  "hits": 54,
+  "either": 55,
+  "compatible": 1120,
+  "wrong_team": 12,
+  "outside": 54,
+  "frames": 704,
+  "populated": 574,
+  "percent": 94.4
+ },
+ {
+  "models": [
+   0,
+   3
+  ],
+  "threshold": 0.4,
+  "clear": 82,
+  "hits": 52,
+  "either": 53,
+  "compatible": 1056,
+  "wrong_team": 11,
+  "outside": 47,
+  "frames": 704,
+  "populated": 560,
+  "percent": 94.8
+ },
+ {
+  "models": [
+   2,
+   3
+  ],
+  "threshold": 0.26,
+  "clear": 82,
+  "hits": 63,
+  "either": 64,
+  "compatible": 1263,
+  "wrong_team": 12,
+  "outside": 73,
+  "frames": 704,
+  "populated": 598,
+  "percent": 93.7
+ },
+ {
+  "models": [
+   2,
+   3
+  ],
+  "threshold": 0.3,
+  "clear": 82,
+  "hits": 62,
+  "either": 63,
+  "compatible": 1225,
+  "wrong_team": 12,
+  "outside": 62,
+  "frames": 704,
+  "populated": 594,
+  "percent": 94.3
+ },
+ {
+  "models": [
+   2,
+   3
+  ],
+  "threshold": 0.35,
+  "clear": 82,
+  "hits": 60,
+  "either": 61,
+  "compatible": 1182,
+  "wrong_team": 8,
+  "outside": 49,
+  "frames": 704,
+  "populated": 587,
+  "percent": 95.4
+ },
+ {
+  "models": [
+   2,
+   3
+  ],
+  "threshold": 0.4,
+  "clear": 82,
+  "hits": 56,
+  "either": 57,
+  "compatible": 1115,
+  "wrong_team": 6,
+  "outside": 44,
+  "frames": 704,
+  "populated": 573,
+  "percent": 95.7
+ },
+ {
+  "models": [
+   0,
+   2,
+   3
+  ],
+  "threshold": 0.26,
+  "clear": 82,
+  "hits": 63,
+  "either": 64,
+  "compatible": 1321,
+  "wrong_team": 15,
+  "outside": 73,
+  "frames": 704,
+  "populated": 612,
+  "percent": 93.8
+ },
+ {
+  "models": [
+   0,
+   2,
+   3
+  ],
+  "threshold": 0.3,
+  "clear": 82,
+  "hits": 62,
+  "either": 63,
+  "compatible": 1276,
+  "wrong_team": 15,
+  "outside": 65,
+  "frames": 704,
+  "populated": 608,
+  "percent": 94.1
+ },
+ {
+  "models": [
+   0,
+   2,
+   3
+  ],
+  "threshold": 0.35,
+  "clear": 82,
+  "hits": 60,
+  "either": 61,
+  "compatible": 1226,
+  "wrong_team": 11,
+  "outside": 52,
+  "frames": 704,
+  "populated": 601,
+  "percent": 95.1
+ },
+ {
+  "models": [
+   0,
+   2,
+   3
+  ],
+  "threshold": 0.4,
+  "clear": 82,
+  "hits": 56,
+  "either": 57,
+  "compatible": 1160,
+  "wrong_team": 9,
+  "outside": 46,
+  "frames": 704,
+  "populated": 589,
+  "percent": 95.5
+ }
+]

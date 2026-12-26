@@ -1,0 +1,593 @@
+{
+ "summary": {
+  "screens": 21,
+  "primary": 8,
+  "accepted": 10,
+  "active": 21,
+  "wait": 7,
+  "unaffordable": 4,
+  "negative": 4,
+  "negative_suppressed": 4,
+  "scope": "houseworthe/claude-royale eval. Development only. Single frames, no history. Primary or named acceptable/optimal alternative. Card choice only, no placement score."
+ },
+ "frames": [
+  {
+   "id": 1,
+   "primary": "valkyrie",
+   "acceptable": [
+    "mega-minion",
+    "valkyrie"
+   ],
+   "observed": "valkyrie",
+   "matched": true,
+   "active": true,
+   "label_elixir": 10,
+   "read_elixir": 10.0,
+   "label_cost": 4,
+   "hand": [
+    "valkyrie",
+    "bomber",
+    "mega-minion",
+    "wizard"
+   ],
+   "threats": [
+    "musketeer",
+    null
+   ],
+   "note": "Catch the group with splash while your tower helps on defense.",
+   "position": "In front of the left tower"
+  },
+  {
+   "id": 2,
+   "primary": "",
+   "acceptable": [],
+   "observed": "",
+   "matched": false,
+   "active": false,
+   "label_elixir": null,
+   "read_elixir": null,
+   "label_cost": null,
+   "hand": [],
+   "threats": [],
+   "note": "Show the full battle, including the clock and hand.",
+   "position": null
+  },
+  {
+   "id": 3,
+   "primary": "giant",
+   "acceptable": [
+    "bomber",
+    "giant"
+   ],
+   "observed": "wait",
+   "matched": false,
+   "active": true,
+   "label_elixir": 7,
+   "read_elixir": 7.07,
+   "label_cost": 5,
+   "hand": [
+    "mega-minion",
+    "giant",
+    "wizard",
+    "bomber"
+   ],
+   "threats": [],
+   "note": "No immediate threat is visible. Keep your options open until they commit.",
+   "position": ""
+  },
+  {
+   "id": 4,
+   "primary": "mega-minion",
+   "acceptable": [
+    "archers",
+    "mega-minion",
+    "wait"
+   ],
+   "observed": "wait",
+   "matched": true,
+   "active": true,
+   "label_elixir": 2,
+   "read_elixir": 2.16,
+   "label_cost": 3,
+   "hand": [
+    "mega-minion",
+    "archers",
+    "valkyrie",
+    "bomber"
+   ],
+   "threats": [],
+   "note": "No immediate threat is visible. Keep your options open until they commit.",
+   "position": ""
+  },
+  {
+   "id": 5,
+   "primary": "wait",
+   "acceptable": [
+    "wait"
+   ],
+   "observed": "wait",
+   "matched": true,
+   "active": true,
+   "label_elixir": 8,
+   "read_elixir": 8.05,
+   "label_cost": null,
+   "hand": [
+    "mega-minion",
+    "archers",
+    "valkyrie",
+    "bomber"
+   ],
+   "threats": [],
+   "note": "No immediate threat is visible. Keep your options open until they commit.",
+   "position": ""
+  },
+  {
+   "id": 6,
+   "primary": "wait",
+   "acceptable": [
+    "wait"
+   ],
+   "observed": "wait",
+   "matched": true,
+   "active": true,
+   "label_elixir": 0,
+   "read_elixir": 0.0,
+   "label_cost": null,
+   "hand": [
+    "mega-minion",
+    "archers",
+    "giant",
+    null
+   ],
+   "threats": [
+    "mini-pekka"
+   ],
+   "note": "No confidently identified card in hand is affordable yet.",
+   "position": ""
+  },
+  {
+   "id": 7,
+   "primary": "giant",
+   "acceptable": [
+    "giant",
+    "wizard"
+   ],
+   "observed": "wait",
+   "matched": false,
+   "active": true,
+   "label_elixir": 6,
+   "read_elixir": 6.09,
+   "label_cost": 5,
+   "hand": [
+    "mega-minion",
+    "archers",
+    "giant",
+    "wizard"
+   ],
+   "threats": [],
+   "note": "No immediate threat is visible. Keep your options open until they commit.",
+   "position": ""
+  },
+  {
+   "id": 8,
+   "primary": "mini-pekka",
+   "acceptable": [
+    "mega-minion",
+    "mini-pekka"
+   ],
+   "observed": "wait",
+   "matched": false,
+   "active": true,
+   "label_elixir": 3,
+   "read_elixir": 3.14,
+   "label_cost": 4,
+   "hand": [
+    "mega-minion",
+    "valkyrie",
+    "mini-pekka",
+    "wizard"
+   ],
+   "threats": [
+    "giant"
+   ],
+   "note": "Your defender is in range. Hold the next card until the exchange resolves.",
+   "position": ""
+  },
+  {
+   "id": 9,
+   "primary": "mini-pekka",
+   "acceptable": [
+    "mini-pekka",
+    "wizard"
+   ],
+   "observed": "valkyrie",
+   "matched": false,
+   "active": true,
+   "label_elixir": 9,
+   "read_elixir": 9.02,
+   "label_cost": 4,
+   "hand": [
+    "mega-minion",
+    "valkyrie",
+    "mini-pekka",
+    "wizard"
+   ],
+   "threats": [
+    "bomb-tower"
+   ],
+   "note": "Start in the back to rebuild elixir before Valkyrie reaches the river.",
+   "position": "Behind the left tower"
+  },
+  {
+   "id": 10,
+   "primary": "archers",
+   "acceptable": [
+    "archers",
+    "bomber"
+   ],
+   "observed": "wait",
+   "matched": false,
+   "active": true,
+   "label_elixir": 4,
+   "read_elixir": 4.12,
+   "label_cost": 3,
+   "hand": [
+    "mega-minion",
+    "valkyrie",
+    "archers",
+    "bomber"
+   ],
+   "threats": [
+    "giant",
+    "musketeer"
+   ],
+   "note": "Your defender is in range. Hold the next card until the exchange resolves.",
+   "position": ""
+  },
+  {
+   "id": 11,
+   "primary": "mini-pekka",
+   "acceptable": [
+    "mega-minion",
+    "mini-pekka"
+   ],
+   "observed": "wait",
+   "matched": false,
+   "active": true,
+   "label_elixir": 3,
+   "read_elixir": 3.14,
+   "label_cost": 4,
+   "hand": [
+    "mega-minion",
+    "giant",
+    "mini-pekka",
+    "wizard"
+   ],
+   "threats": [
+    "arrows"
+   ],
+   "note": "No immediate threat is visible. Keep your options open until they commit.",
+   "position": ""
+  },
+  {
+   "id": 12,
+   "primary": "",
+   "acceptable": [],
+   "observed": "",
+   "matched": false,
+   "active": false,
+   "label_elixir": null,
+   "read_elixir": null,
+   "label_cost": null,
+   "hand": [],
+   "threats": [],
+   "note": "Show the full battle, including the clock and hand.",
+   "position": null
+  },
+  {
+   "id": 13,
+   "primary": "",
+   "acceptable": [],
+   "observed": "",
+   "matched": false,
+   "active": false,
+   "label_elixir": null,
+   "read_elixir": null,
+   "label_cost": null,
+   "hand": [],
+   "threats": [],
+   "note": "Show the full battle, including the clock and hand.",
+   "position": null
+  },
+  {
+   "id": 14,
+   "primary": "valkyrie",
+   "acceptable": [
+    "mega-minion",
+    "tombstone",
+    "valkyrie"
+   ],
+   "observed": "valkyrie",
+   "matched": true,
+   "active": true,
+   "label_elixir": 9,
+   "read_elixir": 9.02,
+   "label_cost": 4,
+   "hand": [
+    "giant",
+    null,
+    "mega-minion",
+    "valkyrie"
+   ],
+   "threats": [
+    "giant"
+   ],
+   "note": "Catch the group with splash while your tower helps on defense.",
+   "position": "Left bridge, 2 tiles back"
+  },
+  {
+   "id": 15,
+   "primary": "archers",
+   "acceptable": [
+    "archers"
+   ],
+   "observed": "wait",
+   "matched": false,
+   "active": true,
+   "label_elixir": 2,
+   "read_elixir": 2.16,
+   "label_cost": 3,
+   "hand": [
+    "mini-pekka",
+    "wizard",
+    null,
+    "archers"
+   ],
+   "threats": [
+    "barbarians",
+    "barbarians",
+    "barbarians",
+    "mega-minion"
+   ],
+   "note": "No confidently identified card in hand is affordable yet.",
+   "position": ""
+  },
+  {
+   "id": 16,
+   "primary": "mega-minion",
+   "acceptable": [
+    "mega-minion",
+    "mini-pekka"
+   ],
+   "observed": "mini-pekka",
+   "matched": true,
+   "active": true,
+   "label_elixir": 5,
+   "read_elixir": 5.07,
+   "label_cost": 3,
+   "hand": [
+    "mini-pekka",
+    "wizard",
+    "mega-minion",
+    "bomber"
+   ],
+   "threats": [
+    "goblin-hut",
+    "mega-minion",
+    "firecracker"
+   ],
+   "note": "Support the surviving defender as it moves up the lane.",
+   "position": "In front of the right tower"
+  },
+  {
+   "id": 17,
+   "primary": "bomber",
+   "acceptable": [
+    "bomber",
+    "wizard"
+   ],
+   "observed": "tombstone",
+   "matched": false,
+   "active": true,
+   "label_elixir": 3,
+   "read_elixir": 3.14,
+   "label_cost": 2,
+   "hand": [
+    null,
+    "wizard",
+    "tombstone",
+    "bomber"
+   ],
+   "threats": [
+    "battle-ram"
+   ],
+   "note": "Pull Battle Ram toward the middle and give your towers more time to fire.",
+   "position": "Center, 6 tiles below the river"
+  },
+  {
+   "id": 18,
+   "primary": "wait",
+   "acceptable": [
+    "wait"
+   ],
+   "observed": "wait",
+   "matched": true,
+   "active": true,
+   "label_elixir": 2,
+   "read_elixir": 2.11,
+   "label_cost": null,
+   "hand": [
+    "valkyrie",
+    "wizard",
+    "tombstone",
+    "archers"
+   ],
+   "threats": [
+    "barbarians"
+   ],
+   "note": "No confidently identified card in hand is affordable yet.",
+   "position": ""
+  },
+  {
+   "id": 19,
+   "primary": "wait",
+   "acceptable": [
+    "wait",
+    "wizard"
+   ],
+   "observed": "wait",
+   "matched": true,
+   "active": true,
+   "label_elixir": 7,
+   "read_elixir": 7.07,
+   "label_cost": null,
+   "hand": [
+    "valkyrie",
+    "wizard",
+    "tombstone",
+    "archers"
+   ],
+   "threats": [
+    null,
+    "elixir-golem"
+   ],
+   "note": "No immediate threat is visible. Keep your options open until they commit.",
+   "position": ""
+  },
+  {
+   "id": 20,
+   "primary": "wizard",
+   "acceptable": [
+    "wait",
+    "wizard"
+   ],
+   "observed": "archers",
+   "matched": false,
+   "active": true,
+   "label_elixir": 7,
+   "read_elixir": 7.07,
+   "label_cost": 5,
+   "hand": [
+    "valkyrie",
+    "wizard",
+    "mega-minion",
+    "archers"
+   ],
+   "threats": [
+    "giant"
+   ],
+   "note": "Meet Giant on your side so your tower can help.",
+   "position": "Beside the left tower"
+  },
+  {
+   "id": 21,
+   "primary": "giant",
+   "acceptable": [
+    "giant"
+   ],
+   "observed": "wait",
+   "matched": false,
+   "active": true,
+   "label_elixir": 5,
+   "read_elixir": 5.07,
+   "label_cost": 5,
+   "hand": [
+    "valkyrie",
+    "giant",
+    "mega-minion",
+    "archers"
+   ],
+   "threats": [
+    "mega-minion"
+   ],
+   "note": "Your defender is in range. Hold the next card until the exchange resolves.",
+   "position": ""
+  },
+  {
+   "id": 22,
+   "primary": "giant",
+   "acceptable": [
+    "giant",
+    "valkyrie"
+   ],
+   "observed": "archers",
+   "matched": false,
+   "active": true,
+   "label_elixir": 10,
+   "read_elixir": 10.0,
+   "label_cost": 5,
+   "hand": [
+    "valkyrie",
+    "giant",
+    "mega-minion",
+    "archers"
+   ],
+   "threats": [],
+   "note": "Start in the back to rebuild elixir before Archers reaches the river.",
+   "position": "Behind the King Tower"
+  },
+  {
+   "id": 23,
+   "primary": "giant",
+   "acceptable": [
+    "bomber",
+    "giant"
+   ],
+   "observed": "giant",
+   "matched": true,
+   "active": true,
+   "label_elixir": 7,
+   "read_elixir": 7.07,
+   "label_cost": 5,
+   "hand": [
+    "valkyrie",
+    "giant",
+    "tombstone",
+    "bomber"
+   ],
+   "threats": [
+    "mega-minion"
+   ],
+   "note": "Support the surviving defender as it moves up the lane.",
+   "position": "Right bridge"
+  },
+  {
+   "id": 24,
+   "primary": "wait",
+   "acceptable": [
+    "tombstone",
+    "wait"
+   ],
+   "observed": "wait",
+   "matched": true,
+   "active": true,
+   "label_elixir": 2,
+   "read_elixir": 2.16,
+   "label_cost": null,
+   "hand": [
+    "archers",
+    "mini-pekka",
+    "tombstone",
+    null
+   ],
+   "threats": [],
+   "note": "No confidently identified card in hand is affordable yet.",
+   "position": ""
+  },
+  {
+   "id": 25,
+   "primary": "",
+   "acceptable": [],
+   "observed": "",
+   "matched": false,
+   "active": false,
+   "label_elixir": null,
+   "read_elixir": null,
+   "label_cost": null,
+   "hand": [],
+   "threats": [],
+   "note": "Show the full battle, including the clock and hand.",
+   "position": null
+  }
+ ]
+}
